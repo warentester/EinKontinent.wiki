@@ -17,3 +17,9 @@ Klasse:
 19 Heiler  
 20* Schwarzmagier / Spruchmagier  
 
+Gender:
+1 - 14 Straigt  
+15 - 16 Bi  
+17 - 18 Homosexuell  
+19 - 20 Others  
+
