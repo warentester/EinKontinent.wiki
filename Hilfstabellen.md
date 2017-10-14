@@ -8,3 +8,12 @@ Rassen in der Hafenstadt:
 16 - 18 Elf  
 19 - 20 Other
 
+Level: 
+50/50 für Level up  
+
+Klasse:  
+1 - 9 Krieger
+10 - 18 Fährtenleser  
+19 Heiler
+20* Schwarzmagier / Spruchmagier  
+
