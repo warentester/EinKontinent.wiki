@@ -1,1 +1,12 @@
-test
+Mensch, Mann, Krieger, Homosexuell
+Basislevel 6:
+Bonuslevel:+1
+Level: 7
+
+Nachdem es im ersten Jahr nach der Ankunft zu einem Lebensmittelengpass kam forderte Conjar, zweiter Offizier der Truppen für sich und seine Männer mehr Lebensmittel und Privilegien. (Weniger Arbeitsdienst, mehr Wein etc.) Die "Stadthalterin Venja (Frau, Mensch, Fährtenleser, Level 3)" verweigerte das, es kam zu einem Aufstand, und Conjar und etwa 10 Gardisten flohen nachdem Sie es nicht geschafft haben Venja zu töten. 
+Die Truppe von Conjar ist inzwischen aufgestockt durch weitere Ankömmlinge aus der Stadt aber auch von Katzenmenschen und Orks.
+
+Geheimnis:
+- Ist abhängig nach einem Opium und hat dazu auch schon ein paar Sklaven genommen die Felder dazu angelegt haben.
+- Will Venja töten und die Stadt übernehmen, lotet nach dem Neuankommen der Boote seine Möglichkeiten aus um neue Allianzen zu schmieden
+- Kennt eine ziemlich gefährlichen Dungeon den seine Männer nicht geschafft haben, Untote und Monster aus einer anderen Sphere 
