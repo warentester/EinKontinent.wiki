@@ -18,8 +18,12 @@ Klasse:
 20* Schwarzmagier / Spruchmagier  
 
 Gender:  
-1 - 14 Straigt  
-15 - 16 Bi  
-17 - 18 Homosexuell  
-19 - 20 Others  
+1 - 18 Straigt  
+19 - 20 LBGT*
+
+1 - 5 Bi
+6 - 10 Homosexuell
+11 - 15 Transsexuell
+16 - 20 Asexuell  
+
 
