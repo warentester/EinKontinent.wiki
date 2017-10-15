@@ -1,4 +1,4 @@
-[Conjar](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Conjar.pdf)Mensch, Mann, Krieger, Homosexuell
+Mensch, Mann, Krieger, Homosexuell
 Basislevel 6:
 Bonuslevel:+1
 Level: 7
@@ -10,3 +10,6 @@ Geheimnis:
 - Ist abhängig nach einem Opium und hat dazu auch schon ein paar Sklaven genommen die Felder dazu angelegt haben.
 - Will Venja töten und die Stadt übernehmen, lotet nach dem Neuankommen der Boote seine Möglichkeiten aus um neue Allianzen zu schmieden
 - Kennt eine ziemlich gefährlichen Dungeon den seine Männer nicht geschafft haben, Untote und Monster aus einer anderen Sphere 
+
+Charakterbogen:  
+[Conjar](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Conjar.pdf)
