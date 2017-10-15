@@ -18,4 +18,4 @@ EP 71
 
 Conjars Truppe:
 Level: 4, 1, 5, 2, 1, 1, 1, 1, 2, 5
-Rassen: 
+Rassen: M, O, O, O, M, M, M, O, O, O
