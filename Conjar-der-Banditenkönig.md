@@ -17,5 +17,6 @@ Charakterbogen:
 EP 71
 
 Conjars Truppe:
-Level: 4, 1, 5, 2, 1, 1, 1, 1, 2, 5
-Rassen: M, O, O, O, M, M, M, O, O, O
+Level: 4, 1, 5, 2, 1, 1, 1, 1, 2, 5  
+Rassen: M, O, O, O, M, M, M, O, O, O  
+Klassen: F, F, F, F, K, F, K, F, K, K 
