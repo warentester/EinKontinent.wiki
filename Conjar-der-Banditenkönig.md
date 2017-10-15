@@ -15,3 +15,7 @@ Charakterbogen:
 [Conjar](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Conjar.pdf)
 
 EP 71
+
+Conjars Truppe:
+Level: 4, 1, 5, 2, 1, 1, 1, 1, 2, 5
+Rassen: 
