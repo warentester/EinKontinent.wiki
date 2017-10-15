@@ -26,4 +26,8 @@ Gender:
 11 - 15 Transsexuell
 16 - 20 Asexuell  
 
+Rassenbonus:
+Orks:
+Stärke, Härte oder Bewegung +1
+
 
