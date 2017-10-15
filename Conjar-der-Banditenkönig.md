@@ -1,4 +1,4 @@
-Mensch, Mann, Krieger, Homosexuell
+[Conjar](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Conjar.pdf)Mensch, Mann, Krieger, Homosexuell
 Basislevel 6:
 Bonuslevel:+1
 Level: 7
