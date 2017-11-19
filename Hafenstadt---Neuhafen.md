@@ -23,9 +23,10 @@ Geheimnis:
 Die Mine:
 - Eine Gold und Silbermine, die Arbeitsbedingen sind katastrophal, Arbeiter sterben, kaum jemand will die Arbeit frewillig machen.  
 - In Uturien selbst gibt es keine Sklaverei, aber die Orks und anderen Ureinwohner fallen nicht unter diesen Schutz.   
-Geheimnisse der Mine:
+**Geheimnisse der Mine:**
 - Jeden Spielabend gibt es die 1 auf 20 Chance das ein riesiger Goldnugget gefunden wird (Wert 5000 GM) der alle mit Gold zu motivierenden NSC's auf den Plan ruf.
 - Jeden Spielabend 1 auf 20 dass eine Dimensionssportal gefunden wird, es kann mit dem roten Edelstein mit Hundekopf geöffnet werden.
+- Jeden Spielabend 1 auf 20 Chance für einen Sklavenaufstand.
 
 
 [Zurück zu Home](https://github.com/warentester/EinKontinent/wiki)
