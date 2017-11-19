@@ -1,5 +1,12 @@
 Geheimnisse der Stadt selbst:  
 
+Hintergrund:  
+Neuhafen wurde vor 5 Jahren gegründet.
+Es soll die Speerspitze der Erforschung und Kolonialisierung des neuen Kontinents sein.  
+Die Überfahrt ist gefährlich und dauert ca. einen Monat, insgesamt sind ca 6000 Personen bisher angekommen.  
+Darunter viele Bauern die sich ein neues Leben erhoffen und denen Land geschenkt wurde.
+Seit 4 Jahren gibt es eine Silber und Goldmine, die Im Besitz des Königreichs Utarien ist.
+
 Bewohner / Wichtige Orte  
 
 Das Gasthaus:
