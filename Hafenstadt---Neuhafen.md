@@ -28,7 +28,7 @@ Die Mine wird von
 - Jeden Spielabend gibt es die 1 auf 20 Chance das ein riesiger Goldnugget gefunden wird (Wert 5000 GM) der alle mit Gold zu motivierenden NSC's auf den Plan ruf.
 - Jeden Spielabend 1 auf 20 dass eine Dimensionssportal gefunden wird, es kann mit dem roten Edelstein mit Hundekopf geöffnet werden.
 - Jeden Spielabend 1 auf 20 Chance für einen Sklavenaufstand.
-Die Mine wird von Varus, Zwerg, Level 2, männlich Krieger geführt.
+Die Mine wird von Varus, Zwerg, Level 2, männlich Krieger geführt, der auch vom Uturischen Königshaus angestellt ist.
 Aussehen: Sehr gepflegt, Glatze, viele Zöpfe im Bart mit goldenen Schmuck
 Er hat 10 Mann unter sich.
 Level 1 - 3 Krieger
@@ -47,6 +47,17 @@ Schild am Stadtplatz:
 - Verkauf von Arbeitssklaven an Varus, Besitzer der Goldmine, stattliche 10 GM.
 
 
+**Der Stadthalter:**
+Sarana von Falkenfels, Adelig
+Heilerin, Level 2, Frau, Homosexuell, Mensch
+
+Wurde vor 4 Jahren nach Neuhafen geschickt nachdem Neuhafen geschickt nachdem die Stadt kurz vor dem Kollabieren war (Hungersnot die die Stadtwachen zur Meuterei gebracht hat, Absicherung der Mine).
+Sie hat die Stadt zurück in die Erfolgsspur gebracht.
+Das ist auch Ihr oberstes Ziel, die Stadt soll erfolgreich sein, damit Sie und Ihre Adelsfamilie an macht gewinnt.
+
+Geheimnisse:
+- Weiß das Varus sie loswerden will und der Hauptmann der Wache geschmiert ist, das Machtgleichgewicht ist zu Ihren ungunsten verschoben,wenn Sie die Möglichkeit hat wird Sie versuchen beide loszuwerden.
+- Leidet an einer Verzauberung, ausgelöst durch einen Blauen Edelstein mit Falkenkopf, dadurch hat Sie Träume dass Sie die Türe zu einem Dimensionsgefängnis öffnen muss. Allerdings weiß Sie nicht wo das Gefängnis ist. 
 
 
 
