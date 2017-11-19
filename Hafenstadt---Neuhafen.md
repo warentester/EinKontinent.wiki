@@ -42,6 +42,12 @@ Geheimnis von Varus:
 - Besticht die Wache damit dass alles was an unmenschlicher Behandlung gegenüber seinen Sklaven angeht nicht geahndet wird.  
 - Versucht Macht zu sammeln um das Kommando über Neuhaufen zu bekommen.  
 
+**Offensichtliche Hooks in der Stadt:**
+Schild am Stadtplatz:
+- Verkauf von Arbeitssklaven an Varus, Besitzer der Goldmine, stattliche 10 GM.
+
+
+
 
 
 [Zurück zu Home](https://github.com/warentester/EinKontinent/wiki)
