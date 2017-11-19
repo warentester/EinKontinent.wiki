@@ -28,6 +28,7 @@ Gender:
 
 Rassenbonus:
 Orks:
-Stärke, Härte oder Bewegung +1
+Stärke, Härte oder Bewegung +1  
+Dunkelsicht wie Zwerge
 
 
