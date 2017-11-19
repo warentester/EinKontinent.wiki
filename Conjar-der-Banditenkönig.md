@@ -14,7 +14,7 @@ Geheimnis:
 Charakterbogen:  
 [Conjar](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Conjar.pdf)
 
-Conjars Truppe:
+Conjars Truppe:  
 [Kathos](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Kathos.pdf)
 
 EP 71
