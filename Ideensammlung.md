@@ -3,3 +3,5 @@ Ein Geheimnis ist dass eine Person aus der Stadt eine größere Menge Gold und m
 Eine Spionin  
 
 In einem Grab vergrabene Schriftrollen die Zaubersprüche enthalten aber auch von einem fiesen Geist bewacht werden.
+
+Es gibt "Vaal Side Areas" , Bauwerke wie z.B. ein halb Verfallener Paviolion die ein "Schlüsselloch haben" z.B. dass man einen Runenstein einlegen kann, für gefährlichere Side-Areas auch mehrere, das öffnen einen Eingang in eine extraplanere Dimenison und zwar ein Gefängnis in dem die mythischen Gestalten Leute mit denen Sie nicht klar gekommen sind (Dämonen, Konkurenten etc. eingesperrt haben) Die eingesperrten Wesen sind in der Regel ziemlich mächtig (Level 10+) und können so das Gleichgewicht der Gegend schön durcheinander wirbeln
