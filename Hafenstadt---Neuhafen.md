@@ -23,10 +23,22 @@ Geheimnis:
 Die Mine:
 - Eine Gold und Silbermine, die Arbeitsbedingen sind katastrophal, Arbeiter sterben, kaum jemand will die Arbeit frewillig machen.  
 - In Uturien selbst gibt es keine Sklaverei, aber die Orks und anderen Ureinwohner fallen nicht unter diesen Schutz.   
+Die Mine wird von 
 **Geheimnisse der Mine:**
 - Jeden Spielabend gibt es die 1 auf 20 Chance das ein riesiger Goldnugget gefunden wird (Wert 5000 GM) der alle mit Gold zu motivierenden NSC's auf den Plan ruf.
 - Jeden Spielabend 1 auf 20 dass eine Dimensionssportal gefunden wird, es kann mit dem roten Edelstein mit Hundekopf geöffnet werden.
 - Jeden Spielabend 1 auf 20 Chance für einen Sklavenaufstand.
+Die Mine wird von Varus, Zwerg, Level 2, männlich Krieger geführt.
+Aussehen: Sehr gepflegt, Glatze, viele Zöpfe im Bart mit goldenen Schmuck
+Er hat 10 Mann unter sich.
+Level 1 - 3 Krieger
+
+Geheimnis von Varus:
+- Nach aussen immer sehr ruhig und freundlich aber in Wirklichkeit ein Schwein,  
+- sexuell übergriffig gegen Sklavinnen  
+- Besticht die Wache damit dass alles was an unmenschlicher Behandlung gegenüber seinen Sklaven angeht nicht geahndet wird.  
+- Versucht Macht zu sammeln um das Kommando über Neuhaufen zu bekommen.  
+
 
 
 [Zurück zu Home](https://github.com/warentester/EinKontinent/wiki)
