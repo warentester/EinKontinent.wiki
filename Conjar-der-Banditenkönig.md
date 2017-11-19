@@ -16,7 +16,8 @@ Charakterbogen:
 
 Conjars Truppe:  
 [Kathos](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Kathos.pdf)  
-[Karja](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Karja.pdf)
+[Karja](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Karja.pdf)  
+[Rajana](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Rajana.pdf)
 
 EP 71
 
