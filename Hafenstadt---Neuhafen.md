@@ -33,6 +33,9 @@ Aussehen: Sehr gepflegt, Glatze, viele Zöpfe im Bart mit goldenen Schmuck
 Er hat 10 Mann unter sich.
 Level 1 - 3 Krieger
 
+Direkt neben der Mine hat er ein großes Haus in dem er und seine Söldner leben.  
+Als Auftraggeber: Für jeden Sklaven bietet er 10 GM.
+
 Geheimnis von Varus:
 - Nach aussen immer sehr ruhig und freundlich aber in Wirklichkeit ein Schwein,  
 - sexuell übergriffig gegen Sklavinnen  
