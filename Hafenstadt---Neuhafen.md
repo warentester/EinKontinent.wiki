@@ -47,7 +47,7 @@ Schild am Stadtplatz:
 - Verkauf von Arbeitssklaven an Varus, Besitzer der Goldmine, stattliche 10 GM.
 
 
-**Der Stadthalter:**
+**Die Stadthalterin:**
 Sarana von Falkenfels, Adelig
 Heilerin, Level 2, Frau, Homosexuell, Mensch
 
