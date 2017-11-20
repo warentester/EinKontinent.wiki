@@ -60,6 +60,16 @@ Geheimnisse:
 - Leidet an einer Verzauberung, ausgelöst durch einen Blauen Edelstein mit Falkenkopf, dadurch hat Sie Träume dass Sie die Türe zu einem Dimensionsgefängnis öffnen muss. Allerdings weiß Sie nicht wo das Gefängnis ist. 
 
 **Der Händler:**  
+Zuri, Zwerg, Krieger Level 1, Straight,   
+Hat einen gut laufenden Laden in dem er Waren aus der alten Heimat anbietet. 
+Er ist Monopolist und hat so ziemlich alles von Waffen, Rüstungen über Tiere und Saatgut.  
+Er ist für Import und Export zuständig, das heißt er kauft auch alles was Lukrativ ist.
+
+Geheimnisse:
+- Hat Dorinor (Elf, Fährtenleser, Level 3, Straigth) den Waffenschmied in den Ruin getrieben indem er seine Schmiede von Conjar anzünden hat lassen. Dorinor hat sich daraufhin Geld von Zuri Geld geliehen um die Schmiede wieder aufzumachen, gleichzeitig hat Zuri den (eh bescheidenen Markt) mit billigen Waffen überflutet.
+Dorinor konnte nicht zurückzahlen und muss nun für Zuri arbeiten. Während er nicht weiß dass er die Schmiede hat anzünden lassen sieht er natürlich genau dass Zuri zum zweiten Mal in den Ruin getrieben hat
+- Stellt einen Track zusammen um neues Land in Besitz zu nehmen und Dort Tabak anzubauen
+- Würde zu gerne die Mine übernehmen statt nur mit Varus zu arbeiten, plant entweder Conjar zu beauftragen, wenn die Helden allzu Gutmenschlich sind wird er versuchen das Auszunutzen.
 
 
 [Zurück zu Home](https://github.com/warentester/EinKontinent/wiki)
