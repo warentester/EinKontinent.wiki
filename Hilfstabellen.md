@@ -1,3 +1,4 @@
+Namen:https://donjon.bin.sh/fantasy/name/#type=common;common=Elvish%20Male  
 Biologisches Geschlecht  
 1 - 10 Mann  
 11 - 20 Frau  
