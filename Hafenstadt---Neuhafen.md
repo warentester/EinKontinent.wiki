@@ -59,6 +59,8 @@ Geheimnisse:
 - Weiß das Varus sie loswerden will und der Hauptmann der Wache geschmiert ist, das Machtgleichgewicht ist zu Ihren ungunsten verschoben,wenn Sie die Möglichkeit hat wird Sie versuchen beide loszuwerden.
 - Leidet an einer Verzauberung, ausgelöst durch einen Blauen Edelstein mit Falkenkopf, dadurch hat Sie Träume dass Sie die Türe zu einem Dimensionsgefängnis öffnen muss. Allerdings weiß Sie nicht wo das Gefängnis ist. 
 
+**Der Händler:**  
 
 
 [Zurück zu Home](https://github.com/warentester/EinKontinent/wiki)
+
