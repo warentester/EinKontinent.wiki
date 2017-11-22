@@ -13,3 +13,5 @@
 13. Priesterin - Dungeon2Go3.pdf  
 14. Leopard - Dungeon2Go3.pdf  
 15. Mutterschlange - Dungeon2Go3.pdf  
+16. Tintenkraken - Dungeon2Go4.pdf 
+17. Riesenaffe - Dugneon2Go4.pdf 
