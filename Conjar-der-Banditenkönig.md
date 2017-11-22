@@ -20,6 +20,7 @@ Conjars Truppe:
 [Rajana](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Rajana.pdf)  
 [Kyra](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Kyra.pdf)  
 [Herkun](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Herkun.pdf)  
+[Ealburh](https://github.com/warentester/EinKontinent/blob/master/DSCharakterbogenInteraktiv_Ealburh.pdf)  
 EP 71
 
 Conjars Truppe:
