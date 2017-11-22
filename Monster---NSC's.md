@@ -9,3 +9,7 @@
 9. Trommelgolem - Zantalus S. 7  
 10. Räuber - Dungeon2Go1.pdf S. 1  
 11. VUNDRAZIELS SCHATTEN - Dungeon2Go2.pdf S.1
+12. Kultist - Dungeon2Go3.pdf  
+13. Priesterin - Dungeon2Go3.pdf  
+14. Leopard - Dungeon2Go3.pdf  
+15. Mutterschlange - Dungeon2Go3.pdf  
