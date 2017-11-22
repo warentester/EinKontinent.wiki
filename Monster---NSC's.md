@@ -1,0 +1,9 @@
+1. Monsterspinne - Zantalus S. 7  
+2. Ransyrs Skelett - Zantals S. 7  
+3. Riesenratten - Zantalus S.7  
+4. Skeletthände - Zantalus S.7  
+5. Wildorks - Zantalus S. 7  
+6. Lebkuchengolem - Zantalus S. 7  
+7. Nussknackergolum - Zantalus S. 7  
+8. Schiffchengolem - Zantalus S. 7  
+9. Trommelgolem - Zantalus S. 7  
