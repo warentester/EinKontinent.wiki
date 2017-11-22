@@ -15,3 +15,6 @@
 15. Mutterschlange - Dungeon2Go3.pdf  
 16. Tintenkraken - Dungeon2Go4.pdf 
 17. Riesenaffe - Dugneon2Go4.pdf 
+18. Geist des Rattenpriesters - Dungeon2Go5.pdf  
+19. Mutierte Riesenratte - Dungeon2Go5.pdf  
+
