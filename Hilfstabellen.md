@@ -32,5 +32,6 @@ Orks:
 Stärke, Härte oder Bewegung +1  
 Dunkelsicht wie Zwerge
 
-http://www.dungeonslayers.net/page/79
+
+http://www.dungeonslayers.net/page/73/
 
