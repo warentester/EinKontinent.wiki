@@ -12,3 +12,5 @@ Finden die Dämonenmaden einen Wirt saugen Sie sich daran fest und und der Wirt 
 Hier leben mehrere Bauern
 Diese haben Streit mit dem Müller (H4) da dieser Sie laut eigener Aussage betrügt
 Die Kinder der Bauern treiben sich oft als Mutprobe beim Pavillion herum
+
+Es gibt eine Wildschweinplage mit sehr aggresiven Tieren
