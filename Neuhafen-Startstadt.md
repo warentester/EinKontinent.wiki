@@ -1,4 +1,4 @@
-Neuhafen:
+Neuhafen: 
 
 Vorstand: Fiona Dämmerschwinge:
 
