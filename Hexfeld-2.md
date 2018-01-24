@@ -8,3 +8,7 @@ In der Mitte des Tempels ist eine eine Säule die nur etwa 1,2 m hoch ist, diese
 
 Bei 1 - 5 werden 1w6 Dämonenmaden (temporär Werte von Ratten) gespawnt eine Ausdünstung.
 Finden die Dämonenmaden einen Wirt saugen Sie sich daran fest und und der Wirt verwandelt sich in eine gefährlichen Dämon (der wieder eine Verwandlung durchmacht)
+
+Hier leben mehrere Bauern
+Diese haben Streit mit dem Müller (H4) da dieser Sie laut eigener Aussage betrügt
+Die Kinder der Bauern treiben sich oft als Mutprobe beim Pavillion herum
