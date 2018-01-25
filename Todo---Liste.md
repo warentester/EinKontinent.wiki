@@ -9,7 +9,13 @@ Die Dämonenmaden mit Werten usw. bestücken.
 
 - Die Bärenmenschen ausarbeiten (H5)
 
-- Den Bärenmenschen Dungeon ausarbeiten (H6)
+- Den Bärenmenschen Dungeon ausarbeiten (H5)
 
-- Den Bärenkönig ausarbeiten (H7)
+- Den Bärenkönig ausarbeiten (H5)
+
+- Die Goblins ausarbeiten (H6)
+
+- Den Turm ausarbeiten (H6) (mit Untoten)
+
+- Den Neuhafen Plot weiter ausarbeitne und um die Handlungsmaschine erweitern, das sollte auch das Top todo sein (H1)
 
