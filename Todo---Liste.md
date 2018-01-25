@@ -12,3 +12,4 @@ Die Dämonenmaden mit Werten usw. bestücken.
 - Den Bärenmenschen Dungeon ausarbeiten (H6)
 
 - Den Bärenkönig ausarbeiten (H7)
+
