@@ -17,5 +17,8 @@ Die Dämonenmaden mit Werten usw. bestücken.
 
 - Den Turm ausarbeiten (H6) (mit Untoten)
 
-- Den Neuhafen Plot weiter ausarbeitne und um die Handlungsmaschine erweitern, das sollte auch das Top todo sein (H1)
+- Die Rift Dämonin (H1) ausarbeiten inklusive Lair
+
+- Die Eltern von Fiona Dämmerschwinge ausarbeiten inklusive Lair (H1)
+
 
