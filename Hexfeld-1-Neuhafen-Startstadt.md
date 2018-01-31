@@ -29,3 +29,14 @@ In der Stadt gibt es den Goldminenbesitzer Erat, Level 2, männlich, Zwerg, Hete
 Jonah der Köhler:
 
 Brennt auch Alkohol, wird von Tulyien dem Räuberhauptmann bedroht:
+
+Die Ursupation:
+
+Die Anführerin Mannmarma (Frau des Alten Reichs versucht die Kontrolle über die Stadt an sich zu reißen und die Stadthalterin abzusetzen. Hintergrund ist dass die Eltern von Fiona Dämmerschwinge gestorben sind.
+Diese sind aber von Jenica einer Rift-Dämonin zu Vampiren gemacht worden.
+Beim Kampf haben Jenica und die Eltern die Wachen des Alten Reichs stark dezimiert / geschwächt. 
+Hierzu gibt es Gerüchte sobald sich die Charaktere umhören.
+Auch Tulyien der Räuberhauptmann hat das mitbekommen und zögert deswegen mit dem Angriff.
+
+Die Vampire sind in einer Gruft unter dem Haus von Fiona.
+Der Lair der Rift-Dämonin liegt weiter darunter.
