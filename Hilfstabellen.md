@@ -27,10 +27,10 @@ Gender:
 11 - 15 Transsexuell
 16 - 20 Asexuell  
 
-1 - 5 Hispanic
-6 - 10 Caucasian
-11 - 15 Black
-16 - 20 Asian 
+1 - 5 Hispanic  
+6 - 10 Caucasian  
+11 - 15 Black  
+16 - 20 Asian   
 
 
 Rassenbonus:
