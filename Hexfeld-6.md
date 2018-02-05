@@ -15,4 +15,8 @@ Die Goblins sind nicht bösartig oder ähnliches, es ist eine Jäger und Sammler
 
 Sie bewohnen auch die obersten Stockwerke des Turms, weiter sind sie nicht vorgedrungen da dort Untote lauern die den Turm verteidigen.
 
+Der Turm:  
+  
+1) In einem kaputten Tabenkäfig (Style Amerikanische Großstadt Dach) befinden sich 6 gezähmte Flugratten (ja Ratten mit Flügeln) und L2,S,M, Goblin der Sie trainiert und im Zweifelsfall auf die Helden hetzt. Anders als zu erwarten wird er die Zugbrücke nicht zerstören, Sie ist einfach zu wichtig. Er ruft Alarm was in 1 - 15 klappt.
+
 
