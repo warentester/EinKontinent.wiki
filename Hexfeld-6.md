@@ -58,6 +58,16 @@ Skelett: Level 6, Male, Zwerg, große Axt,
 11) Gästezimmer  
 Ehemals luxuriöse Zimmer, jetzt alles sehr heruntergekommen. In 11b befinden sich 4 normale Ratten
 11b ist mit einem Spiegel ausgestattet der den Betrachter von Staub und Schmutz befreit sobald er hineingeschaut hat
-In 11a ist ein hölzerner Humpen, wenn man laut "Bier" ruft füllt er sich mit Bier (3x am Tag)
+In 11a ist ein hölzerner Humpen, wenn man laut "Bier" ruft füllt er sich mit Bier (3x am Tag)  
+  
+12) Die Bibliothek
+Hier befinden sich große Regalreihen mit Büchern, die Inhalte sind fast alle zu Staub zuerfallen ,die Rücken aus brüchigen Leder, kaum ist noch etwas darin zu finden, In der Mitte ein großer Sessel, und ein Kamin, vor dem Kamin ein Tigerfell, auf einer extr Ablage befindet sich ein kleines Büchlein, das die Zeit unbeschadet überstanden hat, es ist aufgeschlagen und es steht "Keydans kleines Büchlein"(siehe Glossary) darauf.   
+Zauber:  
+Verwirren(5):
+Giftschutz(2):  
+Feuerstrahl(1)
+Magische Waffe(1)  
+Zaubertrick(1)  
+
 
 
