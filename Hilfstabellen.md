@@ -39,5 +39,17 @@ Stärke, Härte oder Bewegung +1
 Dunkelsicht wie Zwerge
 
 
-http://www.dungeonslayers.net/page/73/
+http://www.dungeonslayers.net/page/73/  
+
+Zufallsbegegnungen Hex 2 - 6
+1 - 15 potentieller Nicht-Kampf   
+16 - 20 Vermutlich nicht ausweichbarer Kampf  
+  
+  
+Potentieller Nicht-Kampf
+1 Eine Urkuh mit 14 - 19 auf w20 Kalb, bei 20 2 Kälber
+
+
+
+
 
