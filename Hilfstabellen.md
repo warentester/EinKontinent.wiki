@@ -46,7 +46,7 @@ Zufallsbegegnungen Hex 2 - 6
 16 - 20 Vermutlich nicht ausweichbarer Kampf  
   
   
-Potentieller Nicht-Kampf
+Potentieller Nicht-Kampf  
 1 Eine Urkuh mit 14 - 19 auf w20 Kalb, bei 20 2 Kälber   
 2 1w4 Bauern auf dem Weg zum Feld  
 3 Vogelschwarm der hochsteigt  
