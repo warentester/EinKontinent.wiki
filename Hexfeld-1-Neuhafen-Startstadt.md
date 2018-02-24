@@ -50,3 +50,4 @@ Gerüchte nach dem Kampf:
 6) Wie können wir das nur erklären, was wird aus uns werden ohne die Versorgung durch das Reich  
 8) Ein Wunder das Tulyien der Räuberhauptmann noch nicht angegriffen hat
 9) Ich habe gehört Erhat der Minenbesitzer will neues Haupt der Stadt werden  
+10) Wer hat das Schiff angezündet und warum ? Niemand weiß etwas, es ist einfach in Flammen aufgegangen
