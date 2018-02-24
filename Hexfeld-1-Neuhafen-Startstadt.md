@@ -40,3 +40,13 @@ Auch Tulyien der Räuberhauptmann hat das mitbekommen und zögert deswegen mit d
 
 Die Vampire sind in einer Gruft unter dem Haus von Fiona.
 Der Lair der Rift-Dämonin liegt weiter darunter.
+
+Gerüchte nach dem Kampf:  
+1) Die Männer waren wirklich einfach zu besiegen  
+2) Warum hat Mannmarma nur so einfach angegriffen statt zu verhandeln  
+3) Die Mannmarma war von Sinnen
+4) Ob es eine Seuche gibt ? Die Männer und Frauen an Ihrer Seite sahen krank aus
+5) Ich habe gesehen wie 3 Personen bei einer Gruppe von Wachen waren und auf Sei eingeredet haben, einer hat dann laut aufgeschrieen und die 3 Personen sind weggelaufen
+6) Wie können wir das nur erklären, was wird aus uns werden ohne die Versorgung durch das Reich  
+8) Ein Wunder das Tulyien der Räuberhauptmann noch nicht angegriffen hat
+9) Ich habe gehört Erhat der Minenbesitzer will neues Haupt der Stadt werden  
