@@ -6,7 +6,7 @@ I1)
 - Treibholz, am Strand, wertlos, wenn man es sich genau ansieht findet man eine Skeletthand die immer noch den Baum umklammert hält
 
 I2) ein Fass, anscheinend von eurem Schiff, darin Pökelfisch das angespühlt wurde
-eine Horde Hundeskorpionen w20/4+1 tollt am Strand entlang, zu sehen, auf der Suche nach essbaren
+eine Horde Hundeskorpionen w20/4+1 (4 Stück, 3, 3, 3, 3) tollt am Strand entlang, zu sehen, auf der Suche nach essbaren
 
 I3) eine große hölzerne Figur, etwa 4 Meter groß und Sand begraben, die augen der Figur sind aus großen Tigeraugen (Wert 20 GM für beide) sollte man sich die Augen schnappen explodiert die State und (Angreifen 18) und ein niederer Dämon kommt hervor, er lacht, war er doch Gefangen, sollten die Abenteurer Ihn angreifen wird er entsprechend versuchen Ihnen den Gar aus zu machen.
 Auf dem Weg ins Innere seht ihr einen Tümpel mit einer riesigen Seerose
