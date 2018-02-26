@@ -23,9 +23,16 @@ I6) Einige äußert schmackhafte wilde Apfelbäume und Beeren, aber gar nicht so
 
 I7) ein steiles Riff ist hier vor der Küste aufgebaut, auf dem Riff sieht man Personen mit Krabbenscheren, Köpfen und Leibern im Wasser und vom Riff her Fische fangen. sobald Sie das Schiff sehen sind sie zunächst unentschlossen und verbergen sich, sollte sich eine Gelegenheit bieten greifen Sie an
 
-Weiter drinnen im Land findet sich ein Buch mit magischen Runen, leider ist es völlig zerfetzt und nicht mehr zu gebrauchen
+Weiter drinnen im Land findet sich ein Buch mit magischen Runen, leider ist es völlig zerfetzt und nicht mehr zu gebrauchen Auch hier führt eine Straße ins Zentrum.
 
-I8
+I8) eine Schafherde mit 2 Krabbenschäfern im Weideland, die tiere sind in einer Umzäunung, was auch gut ist, denn sie haben 2 Mäuler und schnappen nach allem was sich bewegt.
+Eine kleine Kapelle mit einer Quelle, dort lebt der Wassergeist der Quelle, er hütet eifersüchtig sein Wasser, könnte das ein oder andere erzählen, gegen Getränke, wen man sich mit Ihm anlegt kann er ziemlich gefährlich werdne Level 5
+
+I9) dieses Gebiet scheint völlig verbrannt zu sein, und bietet einen krassen Gegensatz, jede Nacht beginnt der Boden an zu glühen und zu brennen. Nachts springen Feuerteufel und Salamander aus dem Gebiet und greifen jeden an der sich dort befindet.
+
+I10) 
+
+
 
 
 
