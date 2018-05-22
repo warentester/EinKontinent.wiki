@@ -1,5 +1,10 @@
+K:  
 Keydan: Magier, Elf, Schwarze Haut, Schwarzmagier, eine prägende Gestallt die vor Jahrhunderten hier einiges angestellt hat. Der Magierturm in Hexfeld 6 gehört ihm.  
 https://github.com/warentester/EinKontinent/wiki/Hexfeld-6/_edit
+
+
+M:
+Mutter, Monothestische Haupt-Göttin von Utarien die als Erschafferin von allem gilt. Ihr Auftreten ist streng calvinistisch, arbeite hart werde reich und zeig was du hast, tue nichts und ende in Leibeigenschaft (auf Zeit).
 
   
 N:  
@@ -7,5 +12,7 @@ Neuhafen - Ausgangspunkt der Helden, Hafenstadt auf dem neuen Kontinent.
 https://github.com/warentester/EinKontinent/wiki/Hafenstadt---Neuhafen
 
 U:
-Utarien: - Das Königreich dessen Kolonie Neuhaufen ist:
+Utarien: - Das Königreich dessen Kolonie Neuhaufen ist:  
+Utarien ist so groß wie das römische Reich, seine Hauptstadt Arcton ein Melting Pot mit 1.000.000 alle irdische Rassen sowie die typischen Fantasy Wesen sind in der Hauptstadt vertreten. In den Stammgebieten und Kolonien finden diese sich ebenfalls. Es herrscht der Monotheismus an die Mutter.
+
 
