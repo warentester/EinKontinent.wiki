@@ -1,3 +1,8 @@
+A:
+Alkaza
+Ziegendämon dessen Palast über die Höhle in Hexfeld 8 betreten werden kann
+Alkaza ist sehr mächtig und war früher sehr verehrt, heute ist er kaum bekannt. Im Gegensatz zu den eingesperrten Riftdämonen könnte er wieder auf die Welt kommen. Jedoch ist er ziemlich lakonisch und sieht keinen rechten Grund.
+
 K:  
 Keydan: Magier, Elf, Schwarze Haut, Schwarzmagier, eine prägende Gestallt die vor Jahrhunderten hier einiges angestellt hat. Der Magierturm in Hexfeld 6 gehört ihm.  
 https://github.com/warentester/EinKontinent/wiki/Hexfeld-6/_edit
