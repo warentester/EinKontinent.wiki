@@ -3,5 +3,8 @@
 - Die Bürgermeisterin hat einen blauen Edelstein mit Falkenkopf der ein Dimensionsgefängnis öffnet.
 
 (2) https://github.com/warentester/EinKontinent/wiki/Hexfeld-2 ein blauer Stein mit Glyphen öffnet diesen Rift im Pavillion  
+- Hexfeld H8 die Höhle https://github.com/warentester/EinKontinent/wiki/Hexfeld-8/ hier findet sich unter 10) der Stein zum Rift des Pavillions.
 
 - H7 das Gefängnis dort wird von dem goldenen Würfel geöffnet den der Bettler in H1 hat.
+
+
