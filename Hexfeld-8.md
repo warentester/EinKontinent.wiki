@@ -18,7 +18,14 @@ angeworbenen Blattläusen
 
 1) Ein schmaler gewundener Gang durch den man sich quetschen muss, mehr ein Riss im Erdreich, ein paar Wurzeln, sonst findet sich hier nichts.
 
-2) ..
+2) Eines der Zucthfelder der Blattläuse.
+Hier ist ein schwach phosphoriszierendes Blattgewächs, gräulich Lila und darauf eifrige Blattläuse
+4  Riesen-Blattläuse
+2 Riesenameisen
+Die Ameisen bewachen die Blattläuse und melken sie gleichzeitig,beobachtet man sie lange genug bewegen sich die Ameisen nach etwa einer halben stunde Weg und bringen die Ausbeute zur Königin.
+Die Blattlauspaste setzt einen leichten Rausch aus, beim ersten mal nehmen regeneriert man 5 LP und bekommt für 1 Stunde +1 auf alles, diese Wirkung gibt es nur einmalig.
+
+3) Die Zuchtstation der Blattläuse hier ist ein Knäul an jungen Blattläusen, inklusive einer Blattlaus die Nahrung bringt. Mit den Blattläusen könnte man seine eigene Zucht eröffnen. An der Felswand an ein glattes Stück auf dem ein riesiger Ziegenbock auf 2 Beinen abgebildet ist der von Feuer umgeben ist. (Alkaza)
 
 5) Das Nest der Riesenhummel-Königin 			   
 Hier findet sich die Riesenhummelkönigin umsort von
@@ -40,7 +47,17 @@ In der Erde vor der Säule finden sich 12 Goldmünzen auf dem Boden verstreut.
 
 7) Hier sind die Larven der weiteren Riesenhummeln, sie sind absolut ungefährlich, hässlich, weiß, sich windend.. und doch.. Leben, des Todes nachdem alle dahingeschlachtet sind.
 
-8) 
+8) Hier ist ebenfalls Honig, im Honig selbst ist eine vollskeletierte Leiche, weiblich, vom Knochenbau vermutlich ein Ork, an Ihr kleben Rüstungsfetzen, die Leiche muss hier schon seit Jahrhunderten liegen, in Ihrer Brust steckt ein großer schwarzer Pfeil, Seelenbann, Pfeil+3 wer von Ihm getötet wurde geht in den Pfeil ein, wann immer er abgeschossen wird seufzt die Seele darin.
+
+9) In dieser Höhle ist ein kleiner Wasserfall der von oben in die Höhle aus 20 Metern stürtz, die Wände sind aus feuchtem Stein, unten ist ein kleiner Teich mit Seerosen bedeckt. dieser bereich wird als Startbahn für die Riesenhummeln benutzt um in das umliegende Land aufzubrechen, mit einer Kletternprobe um 5 erschwert kann man hier herausklettern. Der kleine See hat einen unterirdischen Abfluss dem man folgen kann, der sich jedoch bald verengt, es gibt eine kleine Nebenhöhle in dem ein großer Zitteraal lebt hier befindet sich ein angespühlter großer Malachit (Wert 8 SM)
+
+10) Ein weiterer Gang der sich verengt und dann im nichts zu Enden scheint, hier findet sich unter dreck und Schlamm ein blauer Stein Glypen der den Rift im Pavillion öffnet. Die Charaktere sollten deutlich sagen dass Sie bis zum ende gehen um den Stein zu finden. (Und entsprechend gefragt wreden)
+
+
+
+
+
+10) 
 
 
 
