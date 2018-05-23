@@ -20,25 +20,29 @@ angeworbenen Blattläusen
 
 2) ..
 
-5) Das Nest der Riesenhummel-Königin 
-Name:	Riesenhummel-Königin						
-							
-KÖR	9	AGI	6	GEI	3		
-ST	9	BE	12	VE	1		
-HÄ	3	GE	0	AU	0		
-							
-Lebenskraft	32	Abwehr	12	Initiative	18	LK Bonus	20
-Laufen	4	Schlagen	18	Schießen	0	XP Bonus	30
-Zaubern		Zielzauber	0				
-							
-Waffen:	Waffenbonus	Gesamt:			EP:	114	
-Stich	0	18					
-Gift, automatisch 6 Schadenspunkte pro Treffer für 5 Runden							
-							
-Rüstunng:	Rüstungsbonus	Gesamt:					
-Chitinpanzer	9	21					
+5) Das Nest der Riesenhummel-Königin 			   
+Hier findet sich die Riesenhummelkönigin umsort von
+3 Riesenhummeln
+Am Rande der Höhle wie Wachen aufgestellt sind 
+4 Riesenameisen
+Die Riesenhummel versucht zunächst nicht zu kämpfen, zu wichtig ist sie, sobald 2 Hummeln gefallen sind greift Sie jedoch in den Kampf ein.
 
-Hier findet sich die Riesenhummelkönigin umsort v
+Die Höhle ist recht groß, im linken teil befindet sich eine etwa 1,20 m hohe Säule die mit magischen Schriftzeichen beschrieben ist:
+Zauberspruch: Magie entdecken / Identifizieren zum lernen.
+Oben auf der Säule ist etwa 50 cm durchmessendere Ziegenschädel der so in die Säule eingelassen ist als wäre er aus dieser herausgeschlagen worden, die Schädeldecke ist grob eingeschlagen, darin findet sich eine rote Schicht, wie Blut das Jahrhunderte alt ist und doch nicht gehen wollte.
+Darunter in Alter Sprache:
+Gib dein Blut und Betritt das Reich Alkazas, Ruhm, Reichtum und Tod erwarten Dich.
+Der Palast Hat Grundlevel 12+, Der Ausgang des Palasts ist bewacht. 
+
+In der Erde vor der Säule finden sich 12 Goldmünzen auf dem Boden verstreut.
+
+6) Honigeinlagerungen, goldgelbe Waben mit köstlichen Honig, klebrig zähl, Chance 1 auf W 20 dass ein winziger Topaz dabei ist, (5GM)
+
+7) Hier sind die Larven der weiteren Riesenhummeln, sie sind absolut ungefährlich, hässlich, weiß, sich windend.. und doch.. Leben, des Todes nachdem alle dahingeschlachtet sind.
+
+8) 
+
+
 
 
 
