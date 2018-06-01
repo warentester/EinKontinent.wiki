@@ -25,7 +25,9 @@ Hier ist ein schwach phosphoriszierendes Blattgewächs, gräulich Lila und darau
 Die Ameisen bewachen die Blattläuse und melken sie gleichzeitig,beobachtet man sie lange genug bewegen sich die Ameisen nach etwa einer halben stunde Weg und bringen die Ausbeute zur Königin.
 Die Blattlauspaste setzt einen leichten Rausch aus, beim ersten mal nehmen regeneriert man 5 LP und bekommt für 1 Stunde +1 auf alles, diese Wirkung gibt es nur einmalig.
 
-3) Die Zuchtstation der Blattläuse hier ist ein Knäul an jungen Blattläusen, inklusive einer Blattlaus die Nahrung bringt. Mit den Blattläusen könnte man seine eigene Zucht eröffnen. An der Felswand an ein glattes Stück auf dem ein riesiger Ziegenbock auf 2 Beinen abgebildet ist der von Feuer umgeben ist. (Alkaza)
+3) Die Zuchtstation der Blattläuse hier ist ein Knäul an jungen Blattläusen, inklusive einer Blattlaus die Nahrung bringt. Mit den Blattläusen könnte man seine eigene Zucht eröffnen. An der Felswand an ein glattes Stück auf dem ein riesiger Ziegenbock auf 2 Beinen abgebildet ist der von Feuer umgeben ist. (Alkaza)  
+  
+4) Nest und Rückzugsort der Riesen-Ameisen, im rechten Bereich findet sich eine zähe Masse, das geernete "Mana" der Riesenblattläuse. Links ruhen sich 2 Riesen-Ameisen gerade aus, eine Ameise hat nur noch 5 Beine eines davon wurde Ihr abgerissen. (Laufen -1) Beim Betreten von 4 kommt aus 11 ein modriger Geruch.
 
 5) Das Nest der Riesenhummel-Königin 			   
 Hier findet sich die Riesenhummelkönigin umsort von
@@ -53,11 +55,15 @@ In der Erde vor der Säule finden sich 12 Goldmünzen auf dem Boden verstreut.
 
 10) Ein weiterer Gang der sich verengt und dann im nichts zu Enden scheint, hier findet sich unter dreck und Schlamm ein blauer Stein Glypen der den Rift im Pavillion öffnet. Die Charaktere sollten deutlich sagen dass Sie bis zum ende gehen um den Stein zu finden. (Und entsprechend gefragt wreden)
 
+11) Der Gang ist mit seltsam klebriger Flüssigkeit bedeckt, beim Betreten von 11 muss man Spinnweben wegwischen, in 11 findet man 4 verdorrt wirkende Riesen-Ameisen-Körper, ausgesaugt von jeglichem Leben. Immer wieder entdeckt man Spinnweben, Im Zentrum des Raums ist ein Pilzartiges Gebilde, greift man es an stößt es giftige Pollen aus, Es hat Abwehr 2 und 60 LP,findige Charaktere sollten daraus Gift herstellen können.
+Geheimnis: Fällt man den Pilz komplett wird man als seine Wurzel den Körper eines Kindes finden (Dämon, Mensch, Mann, weiße Haut, aus dem Bauchnabel des Kindes wächst der Pilz)
+
+12) Ein sehr enger Gang, an beiden Seiten Wurzeln und Ranken, die scheinbar an eurer Kleidung zerren, der Boden scheint mit Morast bedeckt zu sein, in wirklichkeit sind es die Eierschalen der kleinen Spinnenkinder und deren Flüssigkeit. Die Riesenspinne legt die Eier im Gang ab die Kinder kämpfen sich bis zur Höhle 13 durch und Kanibalisieren sich dort, die Kräftigsten schließen Sich im Anschluss der Mutter an die einen neuen Angriff gegen die Ameisen führt: Zyklus: Endstadion
+Hier befinden sich 3 Baby-Monster Spinnen bereit zuzuschlagen.  
 
 
 
-
-10) 
+ 
 
 
 
