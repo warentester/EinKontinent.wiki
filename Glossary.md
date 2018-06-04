@@ -18,6 +18,9 @@ https://github.com/warentester/EinKontinent/wiki/Hafenstadt---Neuhafen
 
 U:
 Utarien: - Das Königreich dessen Kolonie Neuhaufen ist:  
-Utarien ist so groß wie das römische Reich, seine Hauptstadt Arcton ein Melting Pot mit 1.000.000 alle irdische Rassen sowie die typischen Fantasy Wesen sind in der Hauptstadt vertreten. In den Stammgebieten und Kolonien finden diese sich ebenfalls. Es herrscht der Monotheismus an die Mutter.
+Utarien ist so groß wie das römische Reich, seine Hauptstadt Arcton ein Melting Pot mit 1.000.000 alle irdische Rassen sowie die typischen Fantasy Wesen sind in der Hauptstadt vertreten. In den Stammgebieten und Kolonien finden diese sich ebenfalls. Es herrscht der Monotheismus an die Mutter.  
 
+Z:
+Zeyna, mächtige Schwarzmagierin mit Dämonenblut, asiatin, immer begleitet von Untoten Dienern, wird mit 2 Dolchen Dargestellt die myhthische Kräfte hatten, aus dem Zeitalter der Magier, Statue von Ihr im Dungeon von Hexfeld 8, wird noch verehrt, sie soll hart, ausschweifend aber immer mit einem Gerechtigkeitssinn gewesen sein.
+ 
 
