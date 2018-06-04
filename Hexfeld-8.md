@@ -58,8 +58,19 @@ In der Erde vor der Säule finden sich 12 Goldmünzen auf dem Boden verstreut.
 11) Der Gang ist mit seltsam klebriger Flüssigkeit bedeckt, beim Betreten von 11 muss man Spinnweben wegwischen, in 11 findet man 4 verdorrt wirkende Riesen-Ameisen-Körper, ausgesaugt von jeglichem Leben. Immer wieder entdeckt man Spinnweben, Im Zentrum des Raums ist ein Pilzartiges Gebilde, greift man es an stößt es giftige Pollen aus, Es hat Abwehr 2 und 60 LP,findige Charaktere sollten daraus Gift herstellen können.
 Geheimnis: Fällt man den Pilz komplett wird man als seine Wurzel den Körper eines Kindes finden (Dämon, Mensch, Mann, weiße Haut, aus dem Bauchnabel des Kindes wächst der Pilz)
 
-12) Ein sehr enger Gang, an beiden Seiten Wurzeln und Ranken, die scheinbar an eurer Kleidung zerren, der Boden scheint mit Morast bedeckt zu sein, in wirklichkeit sind es die Eierschalen der kleinen Spinnenkinder und deren Flüssigkeit. Die Riesenspinne legt die Eier im Gang ab die Kinder kämpfen sich bis zur Höhle 13 durch und Kanibalisieren sich dort, die Kräftigsten schließen Sich im Anschluss der Mutter an die einen neuen Angriff gegen die Ameisen führt: Zyklus: Endstadion
-Hier befinden sich 3 Baby-Monster Spinnen bereit zuzuschlagen.  
+12) Ein sehr enger Gang, an beiden Seiten Wurzeln und Ranken, die scheinbar an eurer Kleidung zerren, der Boden scheint mit Morast bedeckt zu sein, in wirklichkeit sind es die Eierschalen der kleinen Spinnenkinder und deren Flüssigkeit. Die Riesenspinne legt die Eier im Gang ab die Kinder kämpfen sich bis zur Höhle 13 durch und Kanibalisieren sich dort, die Kräftigsten schließen Sich im Anschluss der Mutter an die einen neuen Angriff gegen die Ameisen führt: Zyklus: Endstadion  
+
+13) Hier befinden sich 3 Baby-Monster Spinnen bereit zuzuschlagen.  
+Sie sind gegenüber und Ihrer Mutter Loyal bis zu dem Zeitpunkt an dem Sie eine Chance wittern Spinnenwesir statt des Spinnenwesirs zu werden.
+
+Im Staub der Höhle zwischen den Spinnweben finden sich von Pflanzen zugewucherte und stark angeschlagene Bücher, als die Charaktere Sie berühren zerfallen Sie zu Staub, einzig eine Steintafel ist geblieben mit einem Zauberspruch, "Duftnote"(Level 1)  außerdem die Statue einer Menschenfrau, asiatische Gesichtszüge, zwei Dolche in beiden Händen, weite Robe, 3 Totenschädel auf dem Boden, Zeyna, Figur aus Holz mit Silberlegierung, unbemalt, ca 30 cm groß, Wert 20 GM für jemand der es haben will.
+
+14) Die Riesenspinnen
+Seite 127 Handbuch
+In der Spinne hockt diese Monstrosität die durchaus einen TPK auslösen kann, die ganze Höhle ist mit Spinnweben bedeckt, Laufen -1m pro Kampfrunde, natürlich nicht für die Spinne, die Spinne tritt nur in Aktion wenn Sie gereizt wird, von sich aus ist Sie träge, in der Höhle finden sich viele Chitinpanzer von Ameisen, Blattläusen und Hummeln, ausgesaugt, aber auch Skelette, Wildschweine, aber auch wesen die Ihr noch nicht gesehen habt, längliche Schädel, spizze Zähne, kleine Hände die wie Klauen wirken, Sprungelenken (T-Rex, klein), die Wesen schienen vor langer Zeit (Zeit der Menschen) Kleidung zu tragen die aber bis zur Unkenntlichkeit verwest ist, neben einem Schädel findet Ihr jedoch einen Muschelohring, der leicht bläulich leuchtet, Einstecker 1  
+Geht die Spinne auf 10 LP herunter reißt plötzlich ein unerfindlicher Wind an den Charaktere und Ihr hört eine Stimme "Tötet nicht mein Kind, eine männliche Stimme, man hört Sie nur einmal kurz, die Stimme Spinne hält inne und greift nicht mehr an.  
+Gräbt man unter der Spinne, Grab wird offenbart bei aktiver Nachfrage, findet man das Skelett eines Zwergen, seine Rüstung ist zerstört, aber er hat eine beutel mit 53 antiken Goldmünzen, dazu ein Kurzbogen (Immertreff), raubt man den Zwerg aus wird er sich nach 10 Zeitenheiten erholt haben und die Charaktere heimsuchen, je nachdem wie Sie sich verhalten haben.
+
 
 
 
