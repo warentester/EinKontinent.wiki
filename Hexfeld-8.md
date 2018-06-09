@@ -5,7 +5,13 @@ Rickwolds
 Angeführt von Ansgar Rickwold, Mensch Level 1, Krieger, Straight, Caucasian,    
 Seiner Frau Carlina Frau,Mensch,Level 2,Hetero,Caucasian,
 Sie haben 4 Kinder im Alter von 18 bis 1 und sind oberflächlich das Muster der hart arbeitenden Bauern.  
-Geheimnis:  
+Geheimnis:   
+
+Bauer Soltan,
+Mensch, Mann, weiß, Level 1 Krieger, Straigth,
+Er hat keine Probleme jedem der es hören will von der Höhle zu erzählen.
+
+ 
 
 Die Höhle:
 Zu finden in Roll20 als "Die Höhle"
