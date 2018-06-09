@@ -92,8 +92,14 @@ Allgemein: Sumpfiges ekliges Land da gibt es nichts Geheim: Da sollen sich selts
 H2:
 Allgemein: Der riesige Pavillion ist ja nicht zu übersehen, Uncommen: Irgendetwas böses ist da, es gibt seltsame Vorkommnisse und Kreaturen, Maden habe ich gehört,
 Allgemein: Da herrscht echt eine Wildschweinplage
-Allgemein: Die Großbäuerin Knottley ist dort am Erfolgreichsten, Uncommen: Ihre Tochter ist eine mächtige Heilerin, und auch noch Hübsch
+Allgemein: Die Großbäuerin Knottley ist dort am Erfolgreichsten, Uncommen: Ihre Tochter ist eine mächtige Heilerin, und auch noch Hübsch  
 
+H12:
+Allgemein: Da ist ganz viel Sumpf, Uncommon, da ist ein Gebäude, fast wie eine Pyramide:
+Geheim: Da leben Wesen darin
+
+H13:  
+Allgemein: Schöne Wälder, da könnte man die Schweine mal hinbringen, Uncommen: Ich glaube da leben seltsame Wesen, also lieber doch nicht hin
 
 
  
