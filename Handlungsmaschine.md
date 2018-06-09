@@ -5,3 +5,4 @@ Jeden Spielabend:
 - Vampire benötigen Blut -> Eine offene Anschuldigung bei 1 auf w 20 pro Spielabend
 - Jenica die Rift Dämonin attackiert den Tempel der Mutter und verwendet den Körper des Priesters Menschenpriesters (Level 1, Späher, Mann) als Opfer um einen Dienerdämon zu beschwören, das wird sie in Ihrem Lair machen, ggf. nimmt Sie die Vampire als Verstärkung. 2 auf W20 diese Chance steigt jeden Spielabend um 1
 - 1-5 auf W20, die Gerüchte dass die Tochter der Rickwolds eine Hexe ist und für diverse Unglücke (davon gibt es ja hoffentlich ein paar, sonst erfinden) werden den Charakteren zugetragen, ab jetzt 1 - 5 dass die Sitatuion eskaliert und Sie getötet wird.
+- 1-5 auf W20, die Bauern aus H2 sind so genervt dass Sie einen Marktschreier nach Neuhafen schicken der pro getöteter Wildschweinfamilie 5 Silber und Sattessen anbieten.
