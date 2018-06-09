@@ -88,8 +88,7 @@ Neuhafen, siehe Neuhafen, alles was allgemein ist ist bekannt
 
 H10: 
 Allgemein: Sumpfiges ekliges Land da gibt es nichts Geheim: Da sollen sich seltsame Kreaturen rumtreiben, und auch ein Haus ist da Geheim: Da sind so richtig primitive
-
-H2:  
+ 
 H2:
 Allgemein: Der riesige Pavillion ist ja nicht zu übersehen, Uncommen: Irgendetwas böses ist da, es gibt seltsame Vorkommnisse und Kreaturen, Maden habe ich gehört,
 Allgemein: Da herrscht echt eine Wildschweinplage
