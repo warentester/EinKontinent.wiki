@@ -24,6 +24,11 @@ Hätte gerne die Kette zurück die Sie Kara gegeben hat.
 
 In der Stadt gibt es den Goldminenbesitzer Erat, Level 2, männlich, Zwerg, Hetero, der gut für Sklaven zahlt.
 
+Uteck,Mann,Zwerg,Fährtenleser,Level 6,Trans,Caucasian,
+Baut hier gerade seine Brauerei auf, hat Hopfen und Gerste dabei und einen Hopfenbauern der diese Anbauen soll.
+Samkos Mann,Mensch,Fährtenleser,Level 2,Hetero,Caucasian, der Hopfenbauer
+Mit sich haben Sie eine größere Ladung Bier.
+Hiere Brauerei heißt Marderbräu
 
 
 Jonah der Köhler:
