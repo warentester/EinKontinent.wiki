@@ -77,6 +77,23 @@ In der Spinne hockt diese Monstrosität die durchaus einen TPK auslösen kann, d
 Geht die Spinne auf 10 LP herunter reißt plötzlich ein unerfindlicher Wind an den Charaktere und Ihr hört eine Stimme "Tötet nicht mein Kind, eine männliche Stimme, man hört Sie nur einmal kurz, die Stimme Spinne hält inne und greift nicht mehr an.  
 Gräbt man unter der Spinne, Grab wird offenbart bei aktiver Nachfrage, findet man das Skelett eines Zwergen, seine Rüstung ist zerstört, aber er hat eine beutel mit 53 antiken Goldmünzen, dazu ein Kurzbogen (Immertreff), raubt man den Zwerg aus wird er sich nach 10 Zeitenheiten erholt haben und die Charaktere heimsuchen, je nachdem wie Sie sich verhalten haben.
 
+**Umlandschau**
+H3:  
+Allgemein: Da gibt es einen großen See, Uncommon: Ich glaube da leben auch Leute
+Geheim: Da ist ein seltsames blaues Leuchten
+Geheim: Ihc bin nur um ein Haar einem riesigen Wolf entkommen.
+
+H1:  
+Neuhafen, siehe Neuhafen, alles was allgemein ist ist bekannt
+
+H10: 
+Allgemein: Sumpfiges ekliges Land da gibt es nichts Geheim: Da sollen sich seltsame Kreaturen rumtreiben, und auch ein Haus ist da Geheim: Da sind so richtig primitive
+
+H2:  
+H2:
+Allgemein: Der riesige Pavillion ist ja nicht zu übersehen, Uncommen: Irgendetwas böses ist da, es gibt seltsame Vorkommnisse und Kreaturen, Maden habe ich gehört,
+Allgemein: Da herrscht echt eine Wildschweinplage
+Allgemein: Die Großbäuerin Knottley ist dort am Erfolgreichsten, Uncommen: Ihre Tochter ist eine mächtige Heilerin, und auch noch Hübsch
 
 
 
