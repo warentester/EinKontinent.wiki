@@ -28,7 +28,9 @@ In der Stadt gibt es den Goldminenbesitzer Erat, Level 2, männlich, Zwerg, Hete
 
 Jonah der Köhler:
 
-Brennt auch Alkohol, wird von Tulyien dem Räuberhauptmann bedroht:
+Brennt auch Alkohol, wird von Tulyien dem Räuberhauptmann bedroht:  
+
+Der Tempel der Mutter Priesters Menschenpriesters (Level 1, Späher, Mann), Name Barden
 
 Die Ursupation:
 
