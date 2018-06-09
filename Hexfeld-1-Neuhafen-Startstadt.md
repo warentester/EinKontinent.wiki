@@ -62,3 +62,13 @@ Geheimnis: - Ist eine adelige, und hat ziemlich viel Gold dabei, hat Ihren ungel
 - Hat Heimsuchungen eines Riftdämons um Sie zu Ihm zu führen, könnte entsprechend nützlich sein  
 
 3) Neueröffnung einer großen Backstube in der Stadt
+
+**Umlandschau:**  
+H4:   
+Allgemein: Es gibt eine Mühle von Ciaven betrieben, Ciaven und die Bauern mögen sich nicht besonders, Geheim: Ich habe gehört es hat etwas mit Tulyien zu tu
+Uncommen: Es gibt da ein komisches Haus in der nähe der Mühle.
+
+H2:  
+Allgemein: Der riesige Pavillion ist ja nicht zu übersehen, Uncommen: Irgendetwas böses ist da, es gibt seltsame Vorkommnisse und Kreaturen, Maden habe ich gehört,   
+Allgemein: Da herrscht echt eine Wildschweinplage  
+Allgemein: Die Großbäuerin Knottley ist dort am Erfolgreichsten, Uncommen: Ihre Tochter ist eine mächtige Heilerin, und auch noch Hübsch
