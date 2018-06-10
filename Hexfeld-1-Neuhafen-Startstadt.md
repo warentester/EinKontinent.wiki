@@ -1,4 +1,6 @@
-Neuhafen: 
+Neuhafen:   
+Stadtkraft -2
+
 
 Vorstand: Fiona Dämmerschwinge:
 
@@ -35,7 +37,11 @@ Jonah der Köhler:
 
 Brennt auch Alkohol, wird von Tulyien dem Räuberhauptmann bedroht:  
 
-Der Tempel der Mutter Priesters Menschenpriesters (Level 1, Späher, Mann), Name Barden
+Der Tempel der Mutter Priesters Menschenpriesters (Level 1, Späher, Mann), Name Barden  
+
+Jenica die Riftdämonin, lebt unter dem Haus der Dämmerschwinges, 
+Hat einen Dienerdämon aus der Orkfrau die von der Dämonenmade befallen war.
+
 
 Die Ursupation:
 
@@ -48,16 +54,7 @@ Auch Tulyien der Räuberhauptmann hat das mitbekommen und zögert deswegen mit d
 Die Vampire sind in einer Gruft unter dem Haus von Fiona.
 Der Lair der Rift-Dämonin liegt weiter darunter.
 
-Gerüchte nach dem Kampf:  
-1) Die Männer waren wirklich einfach zu besiegen  
-2) Warum hat Mannmarma nur so einfach angegriffen statt zu verhandeln  
-3) Die Mannmarma war von Sinnen
-4) Ob es eine Seuche gibt ? Die Männer und Frauen an Ihrer Seite sahen krank aus
-5) Ich habe gesehen wie 3 Personen bei einer Gruppe von Wachen waren und auf Sei eingeredet haben, einer hat dann laut aufgeschrieen und die 3 Personen sind weggelaufen
-6) Wie können wir das nur erklären, was wird aus uns werden ohne die Versorgung durch das Reich  
-8) Ein Wunder das Tulyien der Räuberhauptmann noch nicht angegriffen hat
-9) Ich habe gehört Erhat der Minenbesitzer will neues Haupt der Stadt werden  
-10) Wer hat das Schiff angezündet und warum ? Niemand weiß etwas, es ist einfach in Flammen aufgegangen
+Gerüchte nac
 
 Random Encouters:
 1) Bettler, Ork, Lvl 2 Krieger, einäugig, ein Bein, Caucasian, nur ein Arm, Es gibt Sie, Dämonen, furchtbare Wesen, die Spass am Töten haben, sie lauern auf euch, eine Kleine Spende" Hintergrund: Er hat es in einen Rift geschafft, in H7, dort ist ein großer Brunnen in den man sich ablassen kann und Dort unten ein Eingang, sie waren zu 12t, er ist der einzige der Überlebt hat, ein goldener Würfel mit Runen übersäht, er hat den Würfel, aber er warnt jeden davor die Türe wieder zu öffnen, wenn jemand es doch will will der Ork dass seine Kameraden ehrenvoll bestattet werden und er ein Auskommen hat, natürlich kann man Ihm den Würfel wegnehmen.  
