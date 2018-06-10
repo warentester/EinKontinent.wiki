@@ -8,4 +8,6 @@ Jeden Spielabend:
 - 1-5 auf W20, die Bauern aus H2 sind so genervt dass Sie einen Marktschreier nach Neuhafen schicken der pro getöteter Wildschweinfamilie 5 Silber und Sattessen anbieten.
 - 1 auf W20 in H10 erscheint durch ein tragbaren Loch ein Extradimensionales Wesen, ob gut oder Böse, Schwach oder Mächtig wird sich herausstelen, explizit hat das keine sofortigen direkten Auswirkungen auf die Charaktere.  
 - Die Feen aus H3 wissen jetzt dass es Menschen gibt, bei 1-2 auf w20 beschließen Sie dass es sich A lohnt vorbeizuschauen und B dass sie den Menschen nochmal offiziell klar machen dass der Eichenhain taboo ist, weitere Begegnungen werden diesen Wert erhöhen, Jenica die Rift Dämonin findet das sicher nicht so gut, wichtig, zwischen Beschluss also Erscheinen und dass Sie in Neuhafen sind vergeht Zeit:
+- Der Honignachschub aus der Höhle in H8 ist versiegt, in 24 Tagen wird ein Stoßtrupp von H11 erscheinen um nachzufragen was hier los war.
+- Die Orkfrau mit der Dämonenmade ist von Jenica der Dämonen zu einem Dämon umgezüchtet worden, die Orks aus Ihrem Dorf kommen in 20 Tagen um nachzufragen ob Sie jemand gesehen hat.
 
