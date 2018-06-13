@@ -1,0 +1,17 @@
+Dieses Stück ist recht kultiviert.  
+  
+Hier ist ein Dorf von Einheimischen angeführt von  
+Frau,Zwerg,Krieger,Level 1,Bi,Caucasian,
+
+Die Zwerge hier sind als Viehirten von Ziegen und Schafen sehr erfolgreich.  
+Außerdem haben Sie große Manjokfelder und bauen Limetten an.  
+
+Sie haben eine Berbertracht und knüpfen wunderschöne Teppiche.  
+Sie haben einen Liefervertrag an H11 und Wissen das es den Drachen gibt.  
+
+Geheimnis:  
+Es gibt ein Monster, der Überrest eines Magier-Dämonen-Experiments wenn nicht Opfer gebracht werden wird das Dorf von diesem Tentakelbewährten Monster überrollt das in den Höhlen in der Nähe lebt.
+Geheimins: Das Monster wurde besiegt und gezähmt, eine Gruppe von Trollen lebt nun ganz gut von dem Monsterkult.
+Frau,Trolle,Fährtenleser,Level 2,Hetero,Black,
+
+In einem Wäldchen, ziemlich abgelegen, findet sich die Statue einer Frau, um das Handgelenk der Frau ein Goldarmreif mit blauem Stein.
