@@ -9,6 +9,8 @@
 
 - Die Glaskelche der Beschwörung:
 https://de.wikipedia.org/wiki/Glas_im_Alten_%C3%84gypten#/media/File:Glaskelch_Thutmosis_III.jpg
-Es ist eines von 6 weiteren Glaskelchen die sich sobald Sie in der nähe sind zu einem Verschmelzen, ist der letzte Verschmolzen muss in den Kelche ein Opfer (Blut?) dargebracht werden. Wenn das geschehen ist beschwört es einen Elementarsultan, mächtig Level20+, viele HP, der erstmal etwas erstaunt und belustigt ist, sich erinnert dass das schonmal passiert ist, er hört sich an was die Leute wollen, und wird dann wahrscheinlich anfangen hier sein Reich zu errichten, er kann Elementare nachrufen.
+Es ist eines von 6 weiteren Glaskelchen die sich sobald Sie in der nähe sind zu einem Verschmelzen, ist der letzte Verschmolzen muss in den Kelche ein Opfer (Blut?) dargebracht werden. Wenn das geschehen ist beschwört es einen Elementarsultan, mächtig Level20+, viele HP, der erstmal etwas erstaunt und belustigt ist, sich erinnert dass das schonmal passiert ist, er hört sich an was die Leute wollen, und wird dann wahrscheinlich anfangen hier sein Reich zu errichten, er kann Elementare nachrufen.  
+  
+- Hexfeld 21 enthält ein weiteres Riftgefängnis das mit einem roten runden Stein geöffnet wird.
 
 
