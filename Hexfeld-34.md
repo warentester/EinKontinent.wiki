@@ -1,0 +1,13 @@
+Hier findet sich ein weitere See in dem sich ein X1_Isle of Dread 22 S.13 Pleiosaur Manace herumtreibt.
+Entsprechend ist es wirklich gefährlich auf dem See.  
+
+Am Rand des Sees befinden sich viele Muscheln und versteinerte Abdrücke.
+Am Rand des Sees lebt eine Siedlung von Humanoiden mit Dämonenblut, jeder hat einen Zauberspruch den es automatisch beherrscht, dazu eine Dämonenabsonderbarkeit, Hörner, Schwänze, Flügel, besondere Haut, Augen aus Feuer.
+Anführer:
+Frau,sonstiges,Krieger,Level 2,Hetero,Caucasian  
+Die Gruppe hat den Kult der Muschel gegründet, Ihre Dämonengöttin lebt in einer riesigen Muschel am Seegrund und beschützt Sie, aber Sie ist auch grausam und will von Ihren Kindern ein Opfer und so müssen die Dämonensprößlinge immer auf die See zum Fischen immer mit der Gefahr sich dem Pleiosaur zum Opfer zu fallen.
+Die Anführerin hat einen wunderschönen Muschelohring der auch ihr Anführerstatus reprsentiert.
+Geheimnis:
+Wenn eine Truppe sich zeigt den göttlichen Pleiosaur zu töten würden die Leute sie feiern aber auch fürchten, das Glaubenssystem kommt ins Wanken.
+
+Die riesige Muschel gibt es wirklich auf dem Grund des Sees, ist aber ein Gefängnis für eine Dämonenfürstin, es kann mit dem Muschelohring geöffnet werden. Die Fürstin ist nach kurzer Ruhephase extrem mächtig (Level 20) und sehr rachsüchtig und Besitzergreifend. 
