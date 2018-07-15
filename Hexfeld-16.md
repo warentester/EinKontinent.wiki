@@ -15,3 +15,6 @@ Geheimins: Das Monster wurde besiegt und gezähmt, eine Gruppe von Trollen lebt 
 Frau,Trolle,Fährtenleser,Level 2,Hetero,Black,
 
 In einem Wäldchen, ziemlich abgelegen, findet sich die Statue einer Frau, um das Handgelenk der Frau ein Goldarmreif mit blauem Stein.
+
+Es gibt das Gerücht des ewigen Kriegers, ein Skelett das immer noch an einem längst zerfallenen Turm lehnt, davor sein Gold. Wenn man das Gold nimmt erwacht der Krieger und greift an.  
+Ransyrs Skelett Zanatalus.pdf S. 7
