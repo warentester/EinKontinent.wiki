@@ -1,7 +1,8 @@
 In diesem Gebiet ist ein Feenclan am Werke, diese haben einen permanenten Durchgang in Ihre Feenglobule.
 Das Gebiet selbst ist Wald aber im Zentrum des Waldes sind größere Flächen gerodet, und dort befindet sich eine große Fläche von Weinbergen, dazu eine Apfelplantage, süße Orangen, Zitronen, Wassermelonen.
 Ein vegetarisches Schlarafenland.  
-Bewacht wird das Gebiet von einer Truppe von befreundeten Trollen.  
+Bewacht wird das Gebiet von einer Truppe von befreundeten Trollen.   
+Die Trolle haben eine große Gruppe Riesenratten als Boten und Wächter die das ganze Feld bewachen und Ihnen Bescheid geben. Zanatalus.pdf S. 7 
 Anführerin:Frau,Fee,Krieger,Level 1,Hetero,Black
 
 Die Feen haben einen 
