@@ -8,5 +8,11 @@ Geheimnis: Die Anführerin ist in
 Mann,Zwerg,Krieger,Level 1,Hetero,Black, verliebt, der Anführer der Wache, dieser ist aber mit der Zwergenschwarzmagierin und Schamanin des Dorfes, ,Level 6, zusammen. 
 Diese Spannung sollte man spüren und ggf. ausnutzen können.
 
+Gerade ist eine Gruppe Wildorks angekommen 6, diese sind auf der Suche nach einem Neuen Zuhause und versuchen mit den Zwergen ins Gespräch zu kommen:
+Anführerin:
+Frau,Wildork,Krieger,Level 2,Hetero,Caucasian,
+Geheimnis: Die Orks sind gesuchte Verbrecher aber nur weil Sie einem Ungerechten Urteil nicht zugestimmt haben, die Familie sollte Sterben (Sippenhaft) weil Ihre Mutter den Stammesanführer im Streit um ein Stück Beute getötet hat.
+
+
 
 
