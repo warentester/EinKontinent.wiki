@@ -9,5 +9,7 @@ Frau,Mini-T-Rex,Krieger,Level 1,Hetero,Black,
 Geheimnis: Vielleicht gibt es ja ein Portal zurück, hier springen Sie auf jeden Strohhalm an.
 Geheimnis: Alle Begegnungen mit anderen Rassen sind nur bedingt gut gelaufen ob der Fremdartigkeit, Sie versuchen für sich zu bleiben.
 Geheimnis: Sie kennen einen umgstürzten Turm im Wald.
+In dem Turm soll es eine Allheilungskugel geben die dort einmal im Jahr erscheint, niemand weiß warum.
+Es ist gefährlich, denn gefährliche Pflanzen ranken sich um den Turm und greifen jeden an der versucht die Allhelungskugel (Zantalus Kugel Zantalus.pdf S.6) an sich zu nehmen.
 
 Der Wald wird von einer äußerst aggresiven Bärenart bewohnt, die Bären haben stehts Geschwüre, Nachkommen von Kriegsbären aus dem Krieg.
