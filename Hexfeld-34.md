@@ -4,7 +4,12 @@ Entsprechend ist es wirklich gefährlich auf dem See.
 Am Rand des Sees befinden sich viele Muscheln und versteinerte Abdrücke.
 Am Rand des Sees lebt eine Siedlung von Humanoiden mit Dämonenblut, jeder hat einen Zauberspruch den es automatisch beherrscht, dazu eine Dämonenabsonderbarkeit, Hörner, Schwänze, Flügel, besondere Haut, Augen aus Feuer.
 Anführer:
-Frau,sonstiges,Krieger,Level 2,Hetero,Caucasian  
+Frau,sonstiges,Krieger,Level 2,Hetero,Caucasian    
+Sie besitzt:
+Kundschafterpanzer  
+Diese mit braunen Fellschulterpolstern verzierte Kettenrüstung gewährt ihrem Träger +1 auf Bewegung.  
+Schmiedewerk S. 2  
+
 Die Gruppe hat den Kult der Muschel gegründet, Ihre Dämonengöttin lebt in einer riesigen Muschel am Seegrund und beschützt Sie, aber Sie ist auch grausam und will von Ihren Kindern ein Opfer und so müssen die Dämonensprößlinge immer auf die See zum Fischen immer mit der Gefahr sich dem Pleiosaur zum Opfer zu fallen.
 Die Anführerin hat einen wunderschönen Muschelohring der auch ihr Anführerstatus reprsentiert.
 Geheimnis:
