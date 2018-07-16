@@ -10,3 +10,9 @@ Glaskelch der Beschwörung
 Sie wissen dass damit keine guten Sachen ist, sie wissen nicht genau was es damit auf sich hat aber Sie erkennen dass ein Portal zu einer sehr fremden Welt geöffnet wird.  
 
 Außerdem ist in diesem Gebiet das Phantom Lair, S. 11 X1 The Isle of Dread  
+
+Im Gebiet lebt ein 
+Frau,Mensch, Hetero, Hispanic, die einen 
+Fellmantel des Heilers
+Diese meist aus weissen Fell geschneiderte Lederrüstung gewährt ihrem Träger +1 auf Heilzauber.
+Besitzt und Heilerin ist. Sie ist sehr zurückgezogen und berauscht sich meistens an Ihren Pilzen.
