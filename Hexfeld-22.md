@@ -9,3 +9,7 @@ Wenig überraschend ist hier kein gutes Verhältnis zu Tanaro
 Der Turm ist ein Magierturm aus dem 3. Zeitalter 
 Mann,Mensch,Spurchmagier,Black,3. Zeitalter, längts verlassen, jedoch hat der Magier etwas im Turm hinterlassen. Der ganze Turm ist durchdrungen von einer cthuloiden Aura, tentakel, aber vor allem spielt es mit dem Verstand der Besitzer, Illusionen, Blut, "Fallen", etwas unheimlich außerirdisches.
 Im Zentrum findet sich die rote Scheibe für Hexfeld 22, der Turm halt Level 8 und sollte durchaus gefährlich sein. Auch etwas das die Zwerge wissen, einer der Gründe warum Sie den Hippogriffen nicht zu nahe kommen.
+
+Am Rande des Turms findet sich die Leiche einer Frau, Mensch, Hispanic die die 
+Blutrüstung
+Die Nahkampfangriffe des Trägers dieser rotgefärbten Plattenrüstung senken die Abwehr des Gegners um 1. (Schmiedewerk S. 2) trägt.
