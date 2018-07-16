@@ -3,8 +3,8 @@ Anführerin: Frau,Mensch,Krieger,Level 1,Hetero,Caucasian
 Neandertaler heißt in dem Zusammenhang nur Steinzeitmensch, 
 Geheimnis, Sie haben eine uralte gefürchtetet Schamanin 
 Frau,Mensch,Fährtenleser,Level 7,Hetero,Asian 
-Ausrüstung:
-Gewänder des Adlers
+Ausrüstung:  
+Gewänder des Adlers  
 Diese oft hellbeige, mit Adlerfedern verzierte Lederrüstung gewährt ihrem Träger +1 auf Geist. (Schmiedewerk S.2)
 
 Die Sie aber nur in höchster Not anrufen, es gibt auch immer wieder Gerüchte dass Sie für den Tod der Kinder verantworltich ist, trotzdem wird Sie bei wichtigen Enscheidungen befragt.
