@@ -4,6 +4,9 @@ Diese Steil in den Himmel ragenden Totempfähle sind bemalt und geschmückt.
 
 Es ist der Kultplatz einer Elfensiedlung:
 Anführerin: Frau,Elf,Krieger,Level 1,Hetero,Hispanic.
+Ausrüstung:  
+Wildhüterharnisch  
+Diese aus Fellen zusammengenähte Lederrüstung gewährt ihrem Träger +1 auf Agilität. (Schmiedewerk S. 2)
 
 Sie verehren den Wald der Totempfähle und bringen Ihm Opfer dar.
 Die Totempfählen werden Sie Beschützen:
