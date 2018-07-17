@@ -11,7 +11,14 @@ Die Sie aber nur in höchster Not anrufen, es gibt auch immer wieder Gerüchte d
 
 Es gibt hier einen Riss der in einen Rift führt, die Neandertaler bekommen Gold und Waffen und Schmuck für Menschenopfer, meist Kinder die Sie in den Schacht werfen, sollten die Abenteurer sich dumm anstellen landen Sie im Schacht.
 
-
+In diesem Gebiet ist eine einzelne Söldnerin unterwegs:
+Frau,Zwerg,Fährtenleser,Level 5,Hetero,Caucasian
+Sie hat von dem Rift gehört in dem es Schätze geben soll.
+Sie besitzt:  
+Söldnertreu  
+Diese mit blauen Stoffrändern gesäumte
+Kettenrüstung gewährt ihrem Träger +1
+auf Schlagen.
 Im Gebiet gibt es einen Heilquelle die um 2 Figuren aus grauem Verwitterten Stein steht, Keydan und Zenya, siehe Glossary.
 
 
