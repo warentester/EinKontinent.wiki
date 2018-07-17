@@ -65,7 +65,14 @@ Geheimnis: - Ist eine adelige, und hat ziemlich viel Gold dabei, hat Ihren ungel
 
 3) Neueröffnung einer großen Backstube in der Stadt
   
-4) Ein Mann,Zwerg,Fährtenleser,Level 4,Hetero,Hispanic, gerbt gerade ein Kuhfell, es stinkt ziemlich erbärmlich und sieht sehr anstrengend aus, er wird das Fell später zu einem Mantel verarbeiten, die Charaktere können ins Gespräch kommen, wenn Sie Gold haben kann er Ihnen einen bronzene Gewandfibel verkaufen die er gefunden hat, Sie hat 2 Pfeile als Emblem und ist Magisch, er denkt sie könnte etwas wert sein, weiß es aber nicht, mit Ihr kann man 1x am Tag 5LP und bekommt für 5 Runden +2 auf Schießen. heilen.
+4) Ein Mann,Zwerg,Fährtenleser,Level 4,Hetero,Hispanic, gerbt gerade ein Kuhfell, es stinkt ziemlich erbärmlich und sieht sehr anstrengend aus, er wird das Fell später zu einem Mantel verarbeiten, die Charaktere können ins Gespräch kommen, wenn Sie Gold haben kann er Ihnen einen bronzene Gewandfibel verkaufen die er gefunden hat, Sie hat 2 Pfeile als Emblem und ist Magisch, er denkt sie könnte etwas wert sein, weiß es aber nicht, mit Ihr kann man 1x am Tag 5LP und bekommt für 5 Runden +2 auf Schießen. heilen.  
+
+5) Es gibt einen Händler Frau,Mensch,Heiler,Level 6,Hetero,Asian , dieser besitzt:
+Schurkenwehr
+Diese mit unzähligen Stoffransen
+durchwirkte Kettenrüstung gewährt
+ihrem Träger +1 auf Geschick. (2.000 GM) (Schmiedewerk S. 2) 
+Daneben die meiste Standardausrüstung
 
 **Umlandschau:**  
 H4:   
