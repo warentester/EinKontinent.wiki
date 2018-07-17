@@ -11,6 +11,9 @@ Bauer Soltan,
 Mensch, Mann, weiß, Level 1 Krieger, Straigth,
 Er hat keine Probleme jedem der es hören will von der Höhle zu erzählen.
 
+In dem Gebiet ist eine reisender Oger-Magus unterwegs mit seinen 2 Oger Beschützern.
+Der Oger, Mann, Level 2, Hetero, Caucasian, trägt eine Robe der Macht.
+
  
 
 Die Höhle:
