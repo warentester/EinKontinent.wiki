@@ -18,7 +18,8 @@ Sie besitzt:
 Söldnertreu  
 Diese mit blauen Stoffrändern gesäumte
 Kettenrüstung gewährt ihrem Träger +1
-auf Schlagen.
+auf Schlagen.  
+
 Im Gebiet gibt es einen Heilquelle die um 2 Figuren aus grauem Verwitterten Stein steht, Keydan und Zenya, siehe Glossary.
 
 
