@@ -7,6 +7,10 @@ Dieses Spezialgebiet hat Level 12+
 Level 14, 14, 13 
 Die 3 Besitzen 3 Glaskelche der Beschwörung und sind extrem an weiteren interessiret
 https://github.com/warentester/EinKontinent/wiki/Schl%C3%BCssel---Items-mit-Zusammenh%C3%A4ngen
+
+In der Schatzkammer findet sich:
+Rüstung des Schützen 
+Diese mit dunkelgrünen Stoffrändern gesäumte Kettenrüstung gewährt ihrem Träger +1 auf Schiessen (Schmiedewerk S.2)
  
 Um den See leben X1 Isle of Dread 21. S. 13 Troglodytes, in einem Erdloch, die Elementare mögen Sie nicht besonders aber unternehmen auch nichts gegen Sie
 Mann,Troglodytes,Fährtenleser,Level 1,Hetero,Asian, als Anführer:
