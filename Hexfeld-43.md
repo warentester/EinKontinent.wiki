@@ -18,7 +18,7 @@ Frau,Ork,Krieger,Level 6,Hetero,Asian,
 
 Einer der Zwerge besitzt die Rüstung des Spähers:
 Rüstung des Spähers
-Dieses mit braunen Lederpolstern verstärkte Kettenrüstung gewährt seinem Träger +1 auf Agilität.
+Dieses mit braunen Lederpolstern verstärkte Kettenrüstung gewährt seinem Träger +1 auf Agilität. (Schmiedewerk S. 2)
 
 Ist damit unterwegs gewesen und verunglückt.
 Sie sollen ein Kind 
