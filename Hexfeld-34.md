@@ -16,3 +16,8 @@ Geheimnis:
 Wenn eine Truppe sich zeigt den göttlichen Pleiosaur zu töten würden die Leute sie feiern aber auch fürchten, das Glaubenssystem kommt ins Wanken.
 
 Die riesige Muschel gibt es wirklich auf dem Grund des Sees, ist aber ein Gefängnis für eine Dämonenfürstin, es kann mit dem Muschelohring geöffnet werden. Die Fürstin ist nach kurzer Ruhephase extrem mächtig (Level 20) und sehr rachsüchtig und Besitzergreifend. 
+
+Es treibt sich hier ein Halbdämon herum der die 
+Rüstung des Löwen
+Eine Plattenrüstung mit goldenen Löwenköpfen als Schulterpanzer, die keinen Malus auf Laufen verursacht. (Schmiedewerk S. 2) besitzt 
+Mann, Hispanic, Er ist ein Krieger Level 6, der immer wieder versucth eine Truppe zusammenzustellen die den Pleiosaur versucht zu töten, die Priesterin der Muschel hat Ihm eine Absage erteilt und Ihn verstoßen, nun treibt er sich am Rande des Dorfes herum.
