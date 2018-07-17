@@ -1,6 +1,9 @@
 In dieser dichter werdenen Waldgegend befindet sich ein kleines steinernes Dorf von Zwergen
 Anführerin:
 Frau,Zwerg,Krieger,Level 1,Hetero,Asian,
+Ausrüstung:  
+Rüstung des Kriegers
+Diese mit goldenen Verzierungen versehene Plattenrüstung gewährt ihrem Träger +1 auf Körper. (Schmiedewerk S. 2)
 Das Dorf ist auf den verschütteten Überresten einer Dämonenfeste errichtet, die Trümmer wurden zu Häusern verbaut, viel ist unter der Erde:  
 Die Zwerge leben hauptsächlich von vielen Insekten die sich mit höchster Fertigkeit züchten, Heuschrecken, fette Maden,   aber auch als besondere Delikatesse Hornissen.   
 Außerdem haben Sie eine erfolgreiche Zucht von Seidenraupen.  
