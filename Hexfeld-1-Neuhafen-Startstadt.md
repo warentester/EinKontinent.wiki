@@ -2,15 +2,39 @@ Neuhafen:
 Stadtkraft -2
 
 
-Vorstand: Fiona Dämmerschwinge:
-
+Vorstand: Fiona Dämmerschwinge, Mensch, Späher, Level 6, Caucasian, Homosexuell, Werte Dungeonslayers_Monster:
+Aussehen: Klein 150cm , drahtig, schwarze dicke Haare und eisblaue Augen, 
+Geheimnis:
 Ihre beiden Eltern sind Vampire, durch eine Dämon dazu gemacht.
+Sie benötigt frisches Tierblut damit die Eltern bei Kräften bleiben und nicht durchdrehen, wenn die Charaktere sich umsehen spricht Sie sie an.
+Sie hat Ärger mit dem Minenbesitzerzwerg und warnt die Charaktere von Ihnen. 
+Sie ist immer an der Erforschung der Gebiete um die Stadt interessiert und daran als erste davon zu erfahren. 
+Sie ist jung und idealistisch aber auch in der Klemme mit der Dämonenfürstin, dieser Zwiespalt sollte zu sehen sein. 
+Sie hat gerne Spaß und ein Auge auf schöne und Starke Frauen.
 
 
 Thalos: Chef der Stadtwache
+Mann, Mensch, Späher Level 4, Hetero, Caucasian
+Aussehen: Groß, 3 Zöpfe im Bart, Straßenköterblond, lange Narbe über die Stirn (von Tulyien dem Räuberhauptmann der Ihn nicht getötet hat) 
+Verhalten: Zurückhaltend überlegend, freundlich, 
+Geheimnis: 
+- Verliebt in Fiona aber er hat schon mitgekriegt dass er keine Chance hat.
+- Sein Bruder, der später auftauchen kann, ist ein Krimineller
+
+Ist an Informationen über Tulyien sehr interessiert und macht sich Sorgen dass die Stadt angegriffen wird
+Ist auch daran Interessiert warum die Sache mit den neuen Wachen so eskaliert ist und warum diese nichts konnten
 
 
-Der rostige Nagel:
+
+
+
+Der rostige Nagel:  
+Die einzige Kneipe am Ort.  
+Hier gibt es selbstgebrauten Schnaps und kleine Speisen, alles in einer gedrängten aber gemütlichen Atmosphäre. Geführt wird der Laden von Gru, einem Ork-Mann der nur noch einen abgebrochenen Hauer besitzt, der andere ist komplett verschwunden. Um den Hals des Orks baumelt ein achteckiger blauer Stein mit Glyphen. 
+Gru: Mann,Ork,Krieger,Level 8,Hetero,Hispanic
+Gru hält sich aus den meisten Sachen raus, er handelt jedoch mit Informationen so Ihm welche zugesteckt werden.  
+
+
 
 Geführt von einem Ork mit blauen achteckigen Stein mit Glyphen
 
