@@ -25,28 +25,20 @@ Ist an Informationen über Tulyien sehr interessiert und macht sich Sorgen dass 
 Ist auch daran Interessiert warum die Sache mit den neuen Wachen so eskaliert ist und warum diese nichts konnten
 
 
-
-
-
 Der rostige Nagel:  
 Die einzige Kneipe am Ort.  
 Hier gibt es selbstgebrauten Schnaps und kleine Speisen, alles in einer gedrängten aber gemütlichen Atmosphäre. Geführt wird der Laden von Gru, einem Ork-Mann der nur noch einen abgebrochenen Hauer besitzt, der andere ist komplett verschwunden. Um den Hals des Orks baumelt ein achteckiger blauer Stein mit Glyphen. 
 Gru: Mann,Ork,Krieger,Level 8,Hetero,Hispanic
 Gru hält sich aus den meisten Sachen raus, er handelt jedoch mit Informationen so Ihm welche zugesteckt werden.  
 
-
-
-Geführt von einem Ork mit blauen achteckigen Stein mit Glyphen
-
-
 Kara:
-
 Abenteurerin die gestorben ist durch schlecht gebrannten Alkohol des Köhlers der auch den rostigen Nagel versorgt.
-
 Sie wollte groß hinaus und hat Abenteurer anheuren lassen um mit Ihr eine Organisation zu gründen.
 
 Elisa die Grobschmiedin, war mit Kara zusammen.
-Hätte gerne die Kette zurück die Sie Kara gegeben hat.
+Frau,Mensch,Fährtenleser,Level 3,Homo,Asian, trägt eine feine Silberkette die einst Kara gehört hat mit der Sie zusammen war.
+Sie trägt ihre langen braunen lockigen Haare unter einem Tuch da Sie als Schmiedin nicht will dass Sie verbrennen.
+
 
 In der Stadt gibt es den Goldminenbesitzer Erat, Level 2, männlich, Zwerg, Hetero, der gut für Sklaven zahlt.
 
