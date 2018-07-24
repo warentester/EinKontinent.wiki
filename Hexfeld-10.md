@@ -16,7 +16,8 @@ Die Wege sind gepflastert und in einem schlechten Zustand, trotzdem ist es duetl
 Zufallstabelle für Abseits
 1) AGI+BEW um nicht böse hängenzubleiben und nicht 4 Schaden zu bekommen (Kör + Härte dagegen)
 2) Giftige Schlange ist aufgestöbert und greift an  
-3) Aufgeschrecktes Korkodil  
+3) Aufgeschrecktes Korkodil
+4) Schar kleiner Vögel  
 5) Goldstück im Sumpf  
 6) Vermoderte Leiche  
 7) Schlingpflanze die angreift, Halbintelligent  
