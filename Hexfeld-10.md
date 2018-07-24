@@ -10,6 +10,30 @@ In der Anlage gibt es als magischen Gegenstand ein tragbaren Loch, das aber auch
 
 Hier wächst ein Baum mit blauen Blüten, diese wirken wie die Lebkuchen aus Zantalus.pdf, S.2, wenn man diese verspeist 
 
+0) Der gesamte extrem nasse und verwilderte Garten ist von einer 1,20 hohen Steinmauer umgeben welche immer wieder löcher aufweißt, sollte man sich Tagsüber nähern hat man einen kompletten Einblick auf den Garten keine der Punkte ist verdeckt, einzig in der Nacht ist ein Fog of War nötig.
+
+Die Wege sind gepflastert und in einem schlechten Zustand, trotzdem ist es duetlich angenehmer auf den Wagen zu laufen als im ziemlich modrigen sumpfigen Teil abseits davon  
+Zufallstabelle für Abseits
+1) AGI+BEW um nicht böse hängenzubleiben und nicht 4 Schaden zu bekommen (Kör + Härte dagegen)
+2) Giftige Schlange ist aufgestöbert und greift an  
+3) Aufgeschrecktes Korkodil  
+5) Goldstück im Sumpf  
+6) Vermoderte Leiche  
+7) Schlingpflanze die angreift, Halbintelligent  
+8) Blauleuchtender Vogel der aufsteigt  
+9) Psychodelische Pilze  
+10) Sumpfloch in dem der Charakter einsinkt und befreit werden muss  
+11) Babykrokodil das um Hilfe ruft  
+12) Versunkene Statue  
+13) Alte Waffen (1 auf w20 Magisch)  
+14) Stein zu einem Rift mit Glyphen  
+15) Moorfresser, ein Riesenameisenlöwe und die Falle dazu, nur für Kreaturen die sich hierhin verirren  
+16) Schmuckstück  
+17) Glaskelch der Beschwörung  
+18) Verborgener Rift-Eingang  
+19) 1w4 Riesenratten  
+20) Edelstein 50 GM  
+
 
 
 Sumpfbewohner  
