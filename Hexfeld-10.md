@@ -18,9 +18,16 @@ Geheimnis:
 Verehren Zeyna in einer mütterlichen Form, aber trotzdem Badass, Schwarzmagierinnen Schamanen sind vorhanden, auch Skelette die aus Ihren Ahnen gefertigt wurden und nicht Böse sind Beschützend sind, Matriachat, 
 
 Das Dorf:
-Anführerin: Ataya, Frau, Mensch, Schwarzmagier, Level 3, Asiatisches Gesichtszüge: hat nur einen langen Schwarzen Zopf am Hinterkopf, auf Ihren Handinnenflächen sind Totenköpfe tätowiert. einfaches Braunes Gewand.
+Anführerin: Ataya, Frau, Mensch, Schwarzmagier, Level 3, hetero, Asiatisches Gesichtszüge: hat nur einen langen Schwarzen Zopf am Hinterkopf, auf Ihren Handinnenflächen sind Totenköpfe tätowiert. einfaches Braunes Gewand.
 
-54 Bewohner des Dorfs:
+54 Bewohner des Dorfs, alles Menschen, alle Asiaten, alle Steinzeit-Look,  
+Unteranführer:
+Mann,Fährtenleser,Level 6,Hetero, 
+Der Militärische Führer der Gruppe, ziemlich alt im Gegensatz zu den anderen:  
+
+Frau,Spruchmagier,Level 5,Hetero,  
+Ist im ständigen Streit mit Ataya, wer die bessere Anführerin ist, und Ihre Schwester, sobald sich eine Gelegenheit bietet wird Sie aufbegehren. 
+
 Mann,Fährtenleser,Level 3,Hetero,  
 Mann,Fährtenleser,Level 1,Hetero,  
 Frau,Schwarmzagier,Level 2,Hetero,  
@@ -51,7 +58,6 @@ Frau,Fährtenleser,Level 1,Hetero,
 Frau,Krieger,Level 3,Hetero,  
 Mann,Krieger,Level 1,Hetero,  
 Mann,Fährtenleser,Level 1,Bi,  
-Mann,Fährtenleser,Level 6,Hetero,  
 Mann,Krieger,Level 1,Hetero,  
 Mann,Krieger,Level 3,Hetero,  
 Mann,Fährtenleser,Level 5,Hetero,  
@@ -64,7 +70,6 @@ Frau,Krieger,Level 5,Hetero,
 Frau,Krieger,Level 1,Hetero,  
 Mann,Fährtenleser,Level 1,Hetero,  
 Mann,Krieger,Level 1,Hetero,  
-Frau,Spruchmagier,Level 5,Hetero,  
 Frau,Krieger,Level 2,Hetero,  
 Frau,Krieger,Level 1,Hetero,  
 Frau,Krieger,Level 1,Hetero,  
@@ -74,3 +79,9 @@ Mann,Fährtenleser,Level 1,Asexuell,
 Frau,Krieger,Level 1,Asexuell,  
 Mann,Fährtenleser,Level 1,Hetero,  
 Frau,Krieger,Level 1,Hetero,  
+
+Geheimnisse:
+- Die Leute sind sehr an den neuen Technologien interessiert, jedoch haben Sie wenig anzubieten, es ist eine matriachale Herschergesellschaft, die Schwestern sind Anführerin von Zeynas Gnaden, daran wird nicht gerüttelt. 
+- große Reisvorräte und Fischfang in dem überschwämmten Sumpfgebieten was durchaus helfen kann,  
+- Mißtrauisch gegenüber den Fremden  
+- Warnen von den Krokodilen
