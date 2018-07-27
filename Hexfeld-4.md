@@ -11,5 +11,9 @@ Das Haus auf dem Hügel, mit etwas Glück oder nach der Anfrage was es hier gibt
 Herrenhaus Style, alte magische Bücher aber zerfallen, Wabernde Blutflecke die sich bewegen, Gedankenvergiftendes Cthuluoides Chaos, zerstörerisch, im Keller befindet sich eine Dimeonsionsriss der nur notdürftig verschlossen ist, es ist kein Rift sondern ein Zugang zum Chaos selbst, sollte er geöffnet werden (Magie Bannen etc, wird massiv mehr "Chaos-Energie" Austreten die sich in Wahnsinn und Cthuluh Style Wesen äußert 
 
 In diesem Gebiet hat der Räuber Tuylien auch sein Lager:
-Siehe: Dungeon2Go1.pdf, die Truppe ist jedoch eine andere.
+Siehe: Dungeon2Go1.pdf, die Truppe ist jedoch eine andere.  
+
+Es gibt hier den Absturz eines Alten Fantasyraumschiffes, die mechanischen Wesen dort sowie degenierte Ableger der Reisenden von dort, es gibt hier auch ganze andere Flora und Faune die im Radios der "Verstrahlten" Gegend wächst, was für normale Wesen nicht sonderlich gesund ist.
+
+
 
