@@ -27,5 +27,6 @@ Mann,Elf,Krieger,Level 4,Hetero,Hispanic,
 Geheimnis:
 - Zahlen Abgaben an Tulyien, 
 - Wären an einer Übername der Mühle nicht abgeneigt,
-- 
+- Wenn die Charaktere stärker sind werden die Knottleys vesuchen Sie vorsichtig richtung Tulyien zu lenken, gegen Ihn
+
 
