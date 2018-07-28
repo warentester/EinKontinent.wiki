@@ -7,7 +7,7 @@ Seiner Frau Carlina Frau,Mensch,Level 2,Hetero,Caucasian,
 Sie haben 4 Kinder im Alter von 18 bis 1 und sind oberflächlich das Muster der hart arbeitenden Bauern.  
 Geheimnis: Das erste Kind, ein Mädchen(Frau, Fährtenleser,Level 1,Hetero, Caucasian,), ist aus erster Ehe, es hat einen schweren Stand deswegen, den Vater erinnert Sie an seine erste Frau, die Mutter hasst Sie und hat nun die Lüge erfunden dass Sie eine Hexe ist, die Charaktere werden mit Gewalt und Erniedrigung konfrontiert sollten Sie direkten Kontakt mit den Rickwolds haben: + Handlungsmaschine.   
 
-Bauer Soltan,
+Bauer Soltan, groß, Glatze, Tätowierung 5 Zackiger STern,
 Mensch, Mann, weiß, Level 1 Krieger, Straigth,
 Er hat keine Probleme jedem der es hören will von der Höhle zu erzählen.
 
