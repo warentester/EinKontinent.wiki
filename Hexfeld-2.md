@@ -20,7 +20,7 @@ Jailyn Knottley, Die Anführerin
 Frau,Mensch,Fährtenleser,Level 2,Hetero,Black,
 hat den größten Hof hier, bereits mit großen Äckern, Rinder, Schweine, Ziegen, alles was dazugehört, entsprechend die größte Partnerin und Konkurrentin des Müllers, ist für Fiona Dämmerschwinge wichtig
 Wenn im Gespräch wird Sie Geld bzw. Waren dafür bieten, dass die Charaktere der Wildschweinplage Herr werden, was natürlich schwierig ist, aber die Jagd danach wird belohnt, vor allem "pro Familie" 
-1 Kind, 
+1 Kind, Ypolitana, 
 Heiler,Level 4,Hetero,Black/Hispanic/Human/Elf, um die 17, erfolgreiche Heilerin, Zaubersprüche: Geben und Nehmen(4), Heilende Hand(1), Flackern(2), Halt(2), Dufnote(2), Giftschutz(2)
 Vater:
 Mann,Elf,Krieger,Level 4,Hetero,Hispanic,
