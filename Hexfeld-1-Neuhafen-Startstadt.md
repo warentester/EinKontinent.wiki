@@ -75,7 +75,7 @@ Gerüchte nac
 Random Encouters:
 1) Bettler, Ork, Lvl 2 Krieger, einäugig, ein Bein, Caucasian, nur ein Arm, Es gibt Sie, Dämonen, furchtbare Wesen, die Spass am Töten haben, sie lauern auf euch, eine Kleine Spende" Hintergrund: Er hat es in einen Rift geschafft, in H7, dort ist ein großer Brunnen in den man sich ablassen kann und Dort unten ein Eingang, sie waren zu 12t, er ist der einzige der Überlebt hat, ein goldener Würfel mit Runen übersäht, er hat den Würfel, aber er warnt jeden davor die Türe wieder zu öffnen, wenn jemand es doch will will der Ork dass seine Kameraden ehrenvoll bestattet werden und er ein Auskommen hat, natürlich kann man Ihm den Würfel wegnehmen.  
 
-2) Ein fröhlicher Musikant Frau,Mensch,Späher, Level 1, Straight, Black, fragt ob die Charaktere nicht einen Drink ausgeben für ein Lied, will wissen wie es Ihnen so ergeht und fragt nach Möglichkeiten abseits von harter Arbeit, sie will die Welt sehen, ist eine Henchman Option / Zweitcharakter.
+2) Ein fröhlicher Musikant Frau,Mensch, Antaja, ,Späher, Level 1, Straight, Black, fragt ob die Charaktere nicht einen Drink ausgeben für ein Lied, will wissen wie es Ihnen so ergeht und fragt nach Möglichkeiten abseits von harter Arbeit, sie will die Welt sehen, ist eine Henchman Option / Zweitcharakter.
 Geheimnis: - Ist eine adelige, und hat ziemlich viel Gold dabei, hat Ihren ungeliebten Mann verlassen der schlecht zu Ihr war, es gibt sicher ein Kopfgeld wenn man sie zurückbringt.
 - Hat Heimsuchungen eines Riftdämons um Sie zu Ihm zu führen, könnte entsprechend nützlich sein  
 
