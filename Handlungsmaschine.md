@@ -10,4 +10,5 @@ Jeden Spielabend:
 - Die Feen aus H3 wissen jetzt dass es Menschen gibt, bei 1-2 auf w20 beschließen Sie dass es sich A lohnt vorbeizuschauen und B dass sie den Menschen nochmal offiziell klar machen dass der Eichenhain taboo ist, weitere Begegnungen werden diesen Wert erhöhen, Jenica die Rift Dämonin findet das sicher nicht so gut, wichtig, zwischen Beschluss also Erscheinen und dass Sie in Neuhafen sind vergeht Zeit:
 - Der Honignachschub aus der Höhle in H8 ist versiegt, in 18 Tagen wird ein Stoßtrupp von H11 erscheinen um nachzufragen was hier los war.
 - Die Orkfrau mit der Dämonenmade ist von Jenica der Dämonen zu einem Dämon umgezüchtet worden, die Orks aus Ihrem Dorf kommen in 14 Tagen um nachzufragen ob Sie jemand gesehen hat.
+- In 2 Tagen wird das Chaos-Element den Garten korumpiert haben bzw. die Wesen entweder in Besitz genommen oder vertrieben haben, danach geht es in H2 weiter.
 
