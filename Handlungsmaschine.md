@@ -1,6 +1,6 @@
 Jeden Spielabend:
 - https://github.com/warentester/EinKontinent/wiki/Hafenstadt---Neuhafen die Mine würfeln 1 auf W20 dass auf einen Rift-Dämonen-Tempel gestoßen wird, nochmal auf 1 auf W20 dass sich der Dämon direkt daraus befreit.
-- Verarmung / Drama des Teils der Bauern die Ihre Ladung verloren haben, (50/50 Chance pro Spielabend ab 30 Tage nach den Ereignissen) Aktuell Tag 10, natürlich wird das unbemerkt passieren wenn niemand was schaut.
+- Verarmung / Drama des Teils der Bauern die Ihre Ladung verloren haben, (50/50 Chance pro Spielabend ab 30 Tage nach den Ereignissen) Aktuell Tag 12, natürlich wird das unbemerkt passieren wenn niemand was schaut.
 - Attack of the Dämonenmaden H2 1 auf w20 dass jemand infiziert wird pro Spielabend.
 - Vampire benötigen Blut -> Eine offene Anschuldigung bei 1 auf w 20 pro Spielabend
 - Jenica die Rift Dämonin attackiert den Tempel der Mutter und verwendet den Körper des Priesters Menschenpriesters (Level 1, Späher, Mann) als Opfer um einen Dienerdämon zu beschwören, das wird sie in Ihrem Lair machen, ggf. nimmt Sie die Vampire als Verstärkung. 2 auf W20 diese Chance steigt jeden Spielabend um 1
