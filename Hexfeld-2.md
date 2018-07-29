@@ -30,7 +30,11 @@ Geheimnis:
 - Wenn die Charaktere stärker sind werden die Knottleys vesuchen Sie vorsichtig richtung Tulyien zu lenken, gegen Ihn
 - Sprechen die Wildschweinplage an 
 
-Insgesamt 17 Schweine, 4 Keiler Kategorie, 13 Jungschweine:
+Insgesamt 17 Schweine, 4 Keiler Kategorie, 13 Jungschweine:  
+Die Schweine befinden sich in einem Wäldchen, ausgearbeitet in Roll20  
+
+Es gib ein Waldstück, nicht weit von den Schweinen in der sich ein 1m großer Steinpilz befindet.
+Er ist intelligent kann aber nicht mit Menschen kommunizieren, berührt man Ihn pulsiert er auf, wrid er ernsthaft angegrifften hat er Sporen und kann Pilzlinge rufe (1w4 Ratten) pro Runde bis der Pilz selber tot ist.
 
 
 
