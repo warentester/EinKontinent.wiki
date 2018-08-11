@@ -26,7 +26,7 @@ Ist auch daran Interessiert warum die Sache mit den neuen Wachen so eskaliert is
 
 
 Der rostige Nagel:  
-Die einzige Kneipe am Ort.  
+Die einzige Kneipe am Ort.  Geführt von guresch 
 Hier gibt es selbstgebrauten Schnaps und kleine Speisen, alles in einer gedrängten aber gemütlichen Atmosphäre. Geführt wird der Laden von Gru, einem Ork-Mann der nur noch einen abgebrochenen Hauer besitzt, der andere ist komplett verschwunden. Um den Hals des Orks baumelt ein achteckiger blauer Stein mit Glyphen. 
 Gru: Mann,Ork,Krieger,Level 8,Hetero,Hispanic
 Gru hält sich aus den meisten Sachen raus, er handelt jedoch mit Informationen so Ihm welche zugesteckt werden.  
