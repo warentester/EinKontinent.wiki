@@ -23,7 +23,7 @@ Wenn im Gespräch wird Sie Geld bzw. Waren dafür bieten, dass die Charaktere de
 1 Kind, Ypolitana, 
 Heiler,Level 4,Hetero,Black/Hispanic/Human/Elf, um die 17, erfolgreiche Heilerin, Zaubersprüche: Geben und Nehmen(4), Heilende Hand(1), Flackern(2), Halt(2), Dufnote(2), Giftschutz(2)
 Vater:
-Mann,Elf,Krieger,Level 4,Hetero,Hispanic,
+Kado Mann,Elf,Krieger,Level 4,Hetero,Hispanic,
 Geheimnis:
 - Zahlen Abgaben an Tulyien, 
 - Wären an einer Übername der Mühle nicht abgeneigt,
