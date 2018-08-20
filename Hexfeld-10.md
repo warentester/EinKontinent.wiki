@@ -12,6 +12,11 @@ Hier wächst ein Baum mit blauen Blüten, diese wirken wie die Lebkuchen aus Zan
 
 0) Der gesamte extrem nasse und verwilderte Garten ist von einer 1,20 hohen Steinmauer umgeben welche immer wieder löcher aufweißt, sollte man sich Tagsüber nähern hat man einen kompletten Einblick auf den Garten keine der Punkte ist verdeckt, einzig in der Nacht ist ein Fog of War nötig.
 
+1) Ein Steinweg, einzelne lockere Pflastersteine dazwischen Wildblumen, in der Mitte dieses Wegabschnittes findet ihr eine große Blutlache mit dunklem getrockneten zähflüssigen Blut (Krokodilblut) außerdem verbranntes Blumen. Am Wegesrand befindet sich ein Bonsai in einer irdenen Schale, zieht man den Bonsai aus dem Gefäß wächst der Baum zur Baumgröße an, berührt man den Baum mit der Schale ist er wieder in der Schale, in der Schale befindet sich ein Schutring +1  
+
+2)
+
+
 Die Chaoskreatur:
 - Magier: Level 10+ -> Level 10 
 Mann, Elfische Züge, Hispanic Level 10, über und über mit Runen die eingritzt sind, Augen aus schwarzen Brennenden Feuer:
