@@ -12,6 +12,19 @@ Hier wächst ein Baum mit blauen Blüten, diese wirken wie die Lebkuchen aus Zan
 
 0) Der gesamte extrem nasse und verwilderte Garten ist von einer 1,20 hohen Steinmauer umgeben welche immer wieder löcher aufweißt, sollte man sich Tagsüber nähern hat man einen kompletten Einblick auf den Garten keine der Punkte ist verdeckt, einzig in der Nacht ist ein Fog of War nötig.
 
+Die Chaoskreatur:
+- Magier: Level 10+ -> Level 10 
+Mann, Elfische Züge, Hispanic Level 10, über und über mit Runen die eingritzt sind, Augen aus schwarzen Brennenden Feuer:
+Eine Hand die eine Bärenpranke ist, Beine die aus Metall zu bestehen scheinen
+
+- Agenda:
+Glauben an seinen Chaosgott verbreiten die Chaospunkte aufbrechen, diese sind nicht mit den Rifts zu vergleichen.
+Er hat eine Rasputinische  Art. 
+
+Werte:
+
+
+
 Die Wege sind gepflastert und in einem schlechten Zustand, trotzdem ist es duetlich angenehmer auf den Wagen zu laufen als im ziemlich modrigen sumpfigen Teil abseits davon  
 Zufallstabelle für Abseits
 1) AGI+BEW um nicht böse hängenzubleiben und nicht 4 Schaden zu bekommen (Kör + Härte dagegen)
