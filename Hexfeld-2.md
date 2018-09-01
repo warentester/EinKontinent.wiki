@@ -37,4 +37,6 @@ Es gib ein Waldstück, nicht weit von den Schweinen in der sich ein 1m großer S
 Er ist intelligent kann aber nicht mit Menschen kommunizieren, berührt man Ihn pulsiert er auf, wrid er ernsthaft angegrifften hat er Sporen und kann Pilzlinge rufe (1w4 Ratten) pro Runde bis der Pilz selber tot ist.
 
 
+Große Blutlache mit Dämonenblut am Wegesrand.
+
 
