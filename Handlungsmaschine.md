@@ -11,4 +11,5 @@ Jeden Spielabend:
 - Die Orkfrau mit der Dämonenmade ist von Jenica der Dämonen zu einem Dämon umgezüchtet worden, die Orks aus Ihrem Dorf kommen in 11 Tagen um nachzufragen ob Sie jemand gesehen hat.
 - In -1 Tagen wird das Chaos-Element den Garten korumpiert haben bzw. die Wesen entweder in Besitz genommen oder vertrieben haben, danach geht es in H2 weiter. -> Muss hier Anpassen
 - Das Fest der Brauerei hat gut funktioniert, die Leute sind gut drauf, das Geschäft brummt, wenn angesprochen wird die Besitzerin der Brauerei die Leute losschicken um neue Absatzmärkte anzubieten, Mithilfe beim Anbei des neuen Hopfens, Auch Schutz, weiterhin gegen unverschämt wenig Geld in Abenteurerdimensionen
+- 1 - 5 dass die Vergangenheit des Metzgers Kajan aufgedeckt wird, sieh Stadt Neuhafen.
 
