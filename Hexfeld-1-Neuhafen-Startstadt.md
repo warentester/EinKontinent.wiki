@@ -93,6 +93,7 @@ Daneben die meiste Standardausrüstung
 6) Es gibt eine neue Schlachterei / Metzgerei in der Stadt geführt von:
 Kajan Zwerg,Mensch,Fährtenleser,Level 4,Hetero,Asian
 Geheimnisse: Hat im alten reich 4 Männer getötet und zu Wurst verarbeitet, diese Männer haben zuvor seine Familie getötet, Mafia mäßg, 1 - 5 dass die Charaktere das wissen oder 1 - 5 dass ein Dorfbewohner es weiß, Kajan hat sich dann abgesetzt und macht hier ein neues Geschäft auf, wie soll man mit Ihm verfahren.
+- Kajan liefert Blut an die Vampire, Fiona kennen nämlich sein Geheimnis, hier ist er in der Zwickmühle und ist deswegen mürrisch, sieht er eine Gelegenheit die Bürgermeisterin loszuwerden wird er Sie ergreifen.
 
 
 
