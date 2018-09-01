@@ -19,6 +19,8 @@ Es gibt ein Blutrache Problem, bei der Jagd vor Jahren hat ein Wolfsork einen El
 Die Wolfsork kennen einen alten Grabplatz an dem Dinge liegen, gefährlich, weil Geister, aber die Charaktere haben doch keine Angst ?, Es handelt sich um einen Brunnen mit Gaben an die Götter, ca 1/5 Meter tief, 1w2 magische Gegenstände und 3w20 Silbermünzen, neben verrotteteten Dingen  
 Die Elfen haben einen Kristallschädel den Sie auch als Gott verehren, wenn die Charaktere helfen dürfen Sie Ihn berühren und werden So große Macht erlangen (Gibt 1x Zauberspruch Level3+50% Chance weiter, nur für Magier).
 
+Es gibt hier eine halbverschüttete Höhle in der eine der Runensteine zu finden war, jetzt Reste.
+
 
 
 
