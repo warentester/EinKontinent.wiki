@@ -90,6 +90,12 @@ durchwirkte Kettenrüstung gewährt
 ihrem Träger +1 auf Geschick. (2.000 GM) (Schmiedewerk S. 2) 
 Daneben die meiste Standardausrüstung
 
+6) Es gibt eine neue Schlachterei / Metzgerei in der Stadt geführt von:
+Kajan Zwerg,Mensch,Fährtenleser,Level 4,Hetero,Asian
+Geheimnisse: Hat im alten reich 4 Männer getötet und zu Wurst verarbeitet, diese Männer haben zuvor seine Familie getötet, Mafia mäßg, 1 - 5 dass die Charaktere das wissen oder 1 - 5 dass ein Dorfbewohner es weiß, Kajan hat sich dann abgesetzt und macht hier ein neues Geschäft auf, wie soll man mit Ihm verfahren.
+
+
+
 **Umlandschau:**  
 H4:   
 Allgemein: Es gibt eine Mühle von Ciaven betrieben, Ciaven und die Bauern mögen sich nicht besonders, Geheim: Ich habe gehört es hat etwas mit Tulyien zu tu
