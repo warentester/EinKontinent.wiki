@@ -12,4 +12,6 @@ Jeden Spielabend:
 - In -1 Tagen wird das Chaos-Element den Garten korumpiert haben bzw. die Wesen entweder in Besitz genommen oder vertrieben haben, danach geht es in H2 weiter. -> Muss hier Anpassen
 - Das Fest der Brauerei hat gut funktioniert, die Leute sind gut drauf, das Geschäft brummt, wenn angesprochen wird die Besitzerin der Brauerei die Leute losschicken um neue Absatzmärkte anzubieten, Mithilfe beim Anbei des neuen Hopfens, Auch Schutz, weiterhin gegen unverschämt wenig Geld in Abenteurerdimensionen
 - 1 - 5 dass die Vergangenheit des Metzgers Kajan aufgedeckt wird, sieh Stadt Neuhafen.
+- 1 - 3 Die Kunde der Räuber von H6 um Belgor dringt nach Neuhafen durch
+- 1 - 3 Tulyien reicht es Konkuzrenz zu haben und erobert Begors Feste
 
