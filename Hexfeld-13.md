@@ -61,6 +61,9 @@ Wenn sich die Charaktere die Zeit nehmen, der Wurm braucht jeweils etwa eine Stu
 
 9) In diesem Gebiet hat sich ein Luchs verirrt der von der finsteren Aura des Orts ziemlich nervös ist und eigentlich schnell wieder verschwinden will. Kampf oder Zähmen, beides ist hier möglich. 
 
+10) In diesem großen Raum finden sich keine schwarzen wurzeln mehr, auf dem Boden könnt ihr ein Stück Straße aus festen Steinquadern entdecken das die Höhle durchmisst und in der Wand endet. Ihr seht 2 Menschengroße Statuen ein Elf in Magierrobe der einer Frau mit asiatischen Gesichtszügen und zwei Dolchen Gegenübersteht (Keydan und Zeyna) beide Figurn schimmern leicht auch wenn der Stein schon gelitten hat, zu Füßen der Frau ist eine Schale in der 10 Silbermünzen liegen
+
+
 
 
 
