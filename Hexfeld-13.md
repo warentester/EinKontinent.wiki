@@ -61,7 +61,19 @@ Wenn sich die Charaktere die Zeit nehmen, der Wurm braucht jeweils etwa eine Stu
 
 9) In diesem Gebiet hat sich ein Luchs verirrt der von der finsteren Aura des Orts ziemlich nervös ist und eigentlich schnell wieder verschwinden will. Kampf oder Zähmen, beides ist hier möglich. 
 
-10) In diesem großen Raum finden sich keine schwarzen wurzeln mehr, auf dem Boden könnt ihr ein Stück Straße aus festen Steinquadern entdecken das die Höhle durchmisst und in der Wand endet. Ihr seht 2 Menschengroße Statuen ein Elf in Magierrobe der einer Frau mit asiatischen Gesichtszügen und zwei Dolchen Gegenübersteht (Keydan und Zeyna) beide Figurn schimmern leicht auch wenn der Stein schon gelitten hat, zu Füßen der Frau ist eine Schale in der 10 Silbermünzen liegen
+10) In diesem großen Raum finden sich keine schwarzen wurzeln mehr, auf dem Boden könnt ihr ein Stück Straße aus festen Steinquadern entdecken das die Höhle durchmisst und in der Wand endet. Ihr seht 2 Menschengroße Statuen ein Elf in Magierrobe der einer Frau mit asiatischen Gesichtszügen und zwei Dolchen Gegenübersteht (Keydan und Zeyna) beide Figurn schimmern leicht auch wenn der Stein schon gelitten hat, zu Füßen der Frau ist eine Schale in der 10 Silbermünzen liegen, in einer Schale gegenüber der Figur eine Schale mit 2 roten Pillen (Heiltränke)
+
+11) Während sich der Gang hie weiter windet seht ihr am Rand eine bronzene Büste einer Frau mit sehr hohen Kopf, die Augen schief gestellt wei bei Asiaten, doch noch mehr, die Ohren Spitz wie bei Elfen doch noch mehr, keine Haare, die Augen strahlend blau leuchtend, und doch keine Edelsteine sondern intensive Farbe (Rift Dämonin, Nofretete)  
+
+Im Boden eingelassen (Raum muss bewusst durchsucht werden) findet sich eine Steinplatte mit einem Messingring, die Steinplatte lässt sich nur mit einer Kraftanstrengung von 60 öffnen, dann geht es Steil bergab in ein Aladinartiges Gelände.
+
+Am Rand des Gangs ist ein alter knorriger Baum, nähert man sich in löst sich dieser und eine knorrige Holzgestalt mit Ranken und Ästen schlägt auf die Charaktere ein (Nussknackergolem	http://dungeonslayers.net/download/Zantalus.pdf	Seite 7)
+
+
+
+
+
+
 
 
 
