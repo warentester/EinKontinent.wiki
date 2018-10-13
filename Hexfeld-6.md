@@ -70,4 +70,9 @@ Magische Waffe(1)
 Zaubertrick(1)  
 
 
+In diesem Gebiet haben sich ebenfalls die Räuber von Lykafernen niedergelassen die die Gegend anfangen zu Terrorisieren, es handelt sich um eine Abspaltung der Räuber von Tulyien Der Dungeon dazu:
+http://dungeonslayers.net/download/Dungeon2Go1.pdf
+
+
+
 
