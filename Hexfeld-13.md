@@ -59,7 +59,7 @@ Im Raum verteilt findet ihr halbverrottetet Äpfel in denen Fingerdicke Wurmlarv
 Wenn sich die Charaktere die Zeit nehmen, der Wurm braucht jeweils etwa eine Stunde sich von den Schmerzen zu regenrieren die die Arkanen Symbole verursachen wird er Bilder projezieren, dass er ein Diener von Kija, der Herrin mit den 8 Händen ist, Gnadenvolle Herrscherin des Landes und von einer Bösen Magierin hier eingesperrt wurde, das alles geschieht mittels Bilder und kann nur Bruchstücke liefern. Wenn die Charaktere sich gegen Ihn wenden wird er die Zombies auf Sie hetzen. Wenn Sie Ihm helfen wollen befiehlt er dass Sie im Osten die Schwarze Flamme löschen um Ihn zu befreien. Er wird sich Dankbar zeigen, Wissen, Schätze, Macht.
 
 
-9) 
+9) In diesem Gebiet hat sich ein Luchs verirrt der von der finsteren Aura des Orts ziemlich nervös ist und eigentlich schnell wieder verschwinden will. Kampf oder Zähmen, beides ist hier möglich. 
 
 
 
