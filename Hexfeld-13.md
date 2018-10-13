@@ -24,23 +24,26 @@ Es gibt hier eine halbverschüttete Höhle in der eine der Runensteine zu finden
 Die Höhle:  
 0) Ihr seid in einer kleinen Höhle die nach wenig Besonderem aussieht, ein paar Tierknochen, Wurzeln, ein leichter Fäkaliengeruch, aber was euch auffällt ist dass der Boden ziemlich aufgewühlt aussieht, beim untersuchen dessen und etwas freilegen bricht der Boden plötzlich unter euch zusammen und ihr fallt etwa einen halben Meter tief und könnt ein Hölensystem erkennen, dabei seht ihr wie schmal und eng alles ist, die Höhle scheint aus Wurzeln und Erde zu bestehen, wer weiß wie lange Sie hält und wie stabil sie ist, aber der Weg in die Dunkelheit ist der einzige Gang der sich hier bietet.  
   
-1) Der Gang direkt vor euch wird von Baumwurzeln gehalten, ihr seht ebenfalls die getrockneten Häute von etwas Schlangeartigen daneben einen Rundschild auf dem dem eine Frau mit zwei Dolchen abgebildet ist, (Zeyna)
+1) Der Gang direkt vor euch wird von Baumwurzeln gehalten, ihr seht ebenfalls die getrockneten Häute von etwas Schlangeartigen daneben einen Rundschild auf dem dem eine Frau mit zwei Dolchen abgebildet ist, (Zeyna), auf dem Rundschild ist getrocknetes Blut
 
-2) in diesem etwas breiteren Bereich hat sich ein riesen Maulwurf breit gemacht, die Dämonische Präsenz hat Ihm 2 Wurmtentakel (eigentständige Angriffe niedriger Wert) wachsen lassen, der Maulwurf versucht zu fliehen wenn er auf 50% seiner LK ist, wenn das passiert reißen sich die Würmer los und kämpfen als eigenständige Wesen weiter, der Maulwurf stirbt dadurch elendig. In einer Ecke findet sich ein Helm mit menschlichen männlichen Schädel.  
+2) in diesem etwas breiteren Bereich hat sich ein riesen Maulwurf breit gemacht, die Dämonische Präsenz hat Ihm 2 Wurmtentakel (eigentständige Angriffe niedriger Wert) wachsen lassen, der Maulwurf versucht zu fliehen wenn er auf 50% seiner LK ist, wenn das passiert reißen sich die Würmer los und kämpfen als eigenständige Wesen weiter, der Maulwurf stirbt dadurch elendig. In einer Ecke findet sich ein Helm mit menschlichen männlichen Schädel, außerdem ein einzelner schwarzer alter Stiefel  
 
-3) die Gänge links und rechts sind mit grünem Glibber verhangen, wenn man ihn mit der Hand wegziehen will erhält man einen Angriff mit Stärke 10, in Kontakt mit Feuer gibt es einen kleinen Feuerball, Durchmesser 3 Meter mit Angriff 12, mit Stangen etc lässt sich eine ein Durchgang basteln. In der Mitte des Raumes sind ettliche Knochen von Tieren wie Hasen etc die auf dem Boden liegen. In diesem Raum hängen von der Decke Tentakel die zu einem Wurmartigen Wesen gehört und angreifen, wenn der Wurm 50% Schaden bekommen hat ziehen sich die Tentakel zurück, der Wurm ist in 3 Meter Höhe also ggf. ein Problem, wird er weiter beharkt greift er wieder an. Die Tentakel enthalten zusäztlich ein Lähmungsgift. 
+3) die Gänge links und rechts sind mit grünem Glibber verhangen, wenn man ihn mit der Hand wegziehen will erhält man einen Angriff mit Stärke 10, in Kontakt mit Feuer gibt es einen kleinen Feuerball, Durchmesser 3 Meter mit Angriff 12, mit Stangen etc lässt sich eine ein Durchgang basteln. In der Mitte des Raumes sind ettliche Knochen von Tieren wie Hasen etc die auf dem Boden liegen. In diesem Raum hängen von der Decke Tentakel die zu einem Wurmartigen Wesen gehört und angreifen, wenn der Wurm 50% Schaden bekommen hat ziehen sich die Tentakel zurück, der Wurm ist in 3 Meter Höhe also ggf. ein Problem, wird er weiter beharkt greift er wieder an. Die Tentakel enthalten zusäztlich ein Lähmungsgift.
+in einer Wand steckt ein einfacher Dolch zerbrochen mit einem kleinen Jadestein (Wert 5 GM) 
 
 4) Ein gewundener Gang, auf dem Gang hat ihr das schwarze Zähe flüssigkeit, ein Erdöl Schleim Gemisch, es riecht verfault, modrig, an der ersten Ecke steht eine fast zwei meter hohe große gelbe Pflanze, mit einem großen Kelch, in dem Kelch schwimmt die Flüssigkeit und wird in intervallen davon ausgegeossen in dem sich der Kelche nach unten neigt.
 Die Pflanze kann problemlös zerstört werden, geschieht das sieht man wie sich eine schattenartige Gestalt von der Pflanze erhebt, der Schattenriss von einer Frau über 2 Meter groß die Gestalt wie ein Ork mit einer mächtigen Rüstung (In wirklichkeit die Haut) die sich bedankt und befiehlt Ihr Ihr Herz zu geben. Wenn die Charaktere nur an der Pflanze vorbeigehen hört man ein "zerstört.. die Pflanze.. mein Gefängnis per telepathischer Eingebung"
 
-5) Von Hier beginnend seht ihr an den Wänden schwarze Wurzeln die sich fest in das Erdreich graben und von denen immer wieder dunkelblaue Lichtimpulse ausgehen. Zerstört man die Wurzeln hört man ein helles aufquiecken und die Symbionten setzen sich in Bewegung. 
+5) Von Hier beginnend seht ihr an den Wänden schwarze Wurzeln die sich fest in das Erdreich graben und von denen immer wieder dunkelblaue Lichtimpulse ausgehen. Zerstört man die Wurzeln hört man ein helles aufquiecken und die Symbionten setzen sich in Bewegung, an der Wand lehnt eine Spitzhacke aus Stein deren Stihl zerbrochen ist
 
-6) die Wurzeln verdichten sich genau wie die Impulse schneller werden zu scheinen. Im Gang stehen 2 Wächster Symbionten, es handetl sich um "Zombies" nur dass in Ihrem Brustkorb Würmer sind und sie an den Wurzeln hängen und sie "aufgeladen" werden, sie können sich für einen Kampf jedoch problemlos selbständig bewegen. Jeder Symbiont hat einen "Selbstzerstörerischen Angriff" dazu muss er 3 Runden aufladen, geschieht dies greift er mit einem Blitzstrahl an (Angriff 20) 
+6) die Wurzeln verdichten sich genau wie die Impulse schneller werden zu scheinen. Im Gang stehen 2 Wächser Symbionten, es handetl sich um "Zombies" nur dass in Ihrem Brustkorb Würmer sind und sie an den Wurzeln hängen und sie "aufgeladen" werden, sie können sich für einen Kampf jedoch problemlos selbständig bewegen. Jeder Symbiont hat einen "Selbstzerstörerischen Angriff" dazu muss er 3 Runden aufladen, geschieht dies greift er mit einem Blitzstrahl an (Angriff 20) 
 1 Zombie, Mann Zwerg
 2 Zombie, Mann Mensch
 
 Während die Rüstungen und Waffen zerstört sind liegen auf dem Boden verteilt 11 Goldmünzen:
 Außerdem ein Trank, magisch
+
+Im Boden eingelassen (Raum muss bewusst durchsucht werden) findet sich eine Steinplatte mit einem Messingring, die Steinplatte lässt sich nur mit einer Kraftanstrengung von 60 öffnen, dann geht es Steil bergab in ein Aladinartiges Gelände.
 
 7) als Ihr euch durch den kleiner Gang gezwängt habt seht ihr vor euch schwarze Pulsierende Wurzeln und ebenfalls 2 Zombies:
 1 Zombie: Frau, Elf
@@ -48,7 +51,15 @@ Außerdem ein Trank, magisch
 
 die Elfenfrau hat goldene Zähne (wert 10 GM)
 
-8) Schon von weitem hört ihr ein kratzen und schlagen,ein keuchen und ächzen, ihr seht 15 Zombies in deren Brust allesamt kleine Würmer sind die Zombies sind alle mit Wurzeln verbunden die sie mit sich zu schleppen scheinen. Die Zombies graben mit ihren händen und mit äußerst primitiven Werkzeugen wie halben Baumstämmen den Boden auf. Im Boden selbst liegt ein großer Steinerner Wurm, etwa 7 Meter lang, sich windenden äußerst langasm, so als versuche er selber freizu kommen, gleichzeitig wirkt es so als würde die Erde selbst versuchen Ihn festzuhalten, es fällt euch auf dass  Decke und Wände nicht einfach nur als Lehm sind sondern hier gebrannter Ziegel ist, diese sind mit Runen bedeckt, alles ist überwuchert von den Wurzeln. (Schutzformeln die nicht einfach zerstört werden können). Sobald die Charaktere sich zeigen bekommen sie einen sehr massive PSI - Botschaft "Freeeihhhheeiiittt... helft mir... Behlohnung........" dann Schmerzen, als ob die Verbidung durch Magie unterbrochen wurde.
+Aus der Wand wächst eine kleine Weißfichte (Bonsai)
+
+8) Schon von weitem hört ihr ein Kratzen und schlagen,ein keuchen und ächzen, ihr seht 15 Zombies in deren Brust allesamt kleine Würmer sind die Zombies sind alle mit Wurzeln verbunden die sie mit sich zu schleppen scheinen. Die Zombies graben mit ihren händen und mit äußerst primitiven Werkzeugen wie halben Baumstämmen den Boden auf. Im Boden selbst liegt ein großer Steinerner Wurm, etwa 7 Meter lang, sich windenden äußerst langasm, so als versuche er selber freizu kommen, gleichzeitig wirkt es so als würde die Erde selbst versuchen Ihn festzuhalten, es fällt euch auf dass  Decke und Wände nicht einfach nur als Lehm sind sondern hier gebrannter Ziegel ist, diese sind mit Runen bedeckt, alles ist überwuchert von den Wurzeln. (Schutzformeln die nicht einfach zerstört werden können). Sobald die Charaktere sich zeigen bekommen sie einen sehr massive PSI - Botschaft "Freeeihhhheeiiittt... helft mir... Behlohnung........" dann Schmerzen, als ob die Verbidung durch Magie unterbrochen wurde.
+Im Raum verteilt findet ihr halbverrottetet Äpfel in denen Fingerdicke Wurmlarven sind die sich darin winden (und leicht getötet werden können)
+
+Wenn sich die Charaktere die Zeit nehmen, der Wurm braucht jeweils etwa eine Stunde sich von den Schmerzen zu regenrieren die die Arkanen Symbole verursachen wird er Bilder projezieren, dass er ein Diener von Kija, der Herrin mit den 8 Händen ist, Gnadenvolle Herrscherin des Landes und von einer Bösen Magierin hier eingesperrt wurde, das alles geschieht mittels Bilder und kann nur Bruchstücke liefern. Wenn die Charaktere sich gegen Ihn wenden wird er die Zombies auf Sie hetzen. Wenn Sie Ihm helfen wollen befiehlt er dass Sie im Osten die Schwarze Flamme löschen um Ihn zu befreien. Er wird sich Dankbar zeigen, Wissen, Schätze, Macht.
+
+
+9) 
 
 
 
