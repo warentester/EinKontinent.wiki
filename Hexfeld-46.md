@@ -12,3 +12,9 @@ Robe des Heilers
 Eine weisse Robe, die ihrem Träger +1 auf Heilzauber gewährt.
 (Schmiedwerk S. 7)
 
+In diesem Gebiet gibt es auch einen Schlangenkult:
+http://dungeonslayers.net/download/Dungeon2Go3.pdf
+Die Kultisten und die Nashörner sind verfeiendet, gehen sich jedoch meistens aus dem Weg statt offenen Krieg anzufangen.
+Sobald die Nashörner Ihren Gott befreit haben werden Sie die Schlangenkultisten gnadenlos jagen.
+
+
