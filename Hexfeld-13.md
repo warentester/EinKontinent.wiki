@@ -69,6 +69,17 @@ Im Boden eingelassen (Raum muss bewusst durchsucht werden) findet sich eine Stei
 
 Am Rand des Gangs ist ein alter knorriger Baum, nähert man sich in löst sich dieser und eine knorrige Holzgestalt mit Ranken und Ästen schlägt auf die Charaktere ein (Nussknackergolem	http://dungeonslayers.net/download/Zantalus.pdf	Seite 7)
 
+12) Der Gang fällt steilt ab, am Anfang davon ist eine kleine Quelle aus der Wasser gurgelt und den Boden hinabläuft, überall am Boden hat sich Moos gebildet das schwach rötlich phosphoriszierend leuchtet, die Wände dieses Gangabschnittes sind mit grellen Farben bedeckt die ineinander übergehen im Fackelschein und dem rötlichen Licht wirkt es gespennstisch, der Wurm hat sich hier einen Kunsttunnel erschaffen er genießt es das Bild anzusehen das er selbst angefertigt hat, am Ende des Ganges inst ein Pentagram, darin ein niederer Dämon der immer wieder versucht das Pentagram zu verlassen, seine Augen sehen Wahnsinnig aus, er schreit jedes mal vor Schmerz auf, das Problem ist, man kommt nicht wirklich vorbei ohne das Pentagram zu betreten. 
+
+13) An den Wänden der Kammer sind überall Wurzeln und Ranken, alles ist grün, der Boden ist feucht von frischen Moos, im Zentrum der Kammer ist ein großer lilaner Stein der langsam Pulsiert, zwischen den Blättern der Kammer könnt Ihr 3 Zombies sehen die an diesen hängen. Es sieht aus als würden Sie aus den Pflanzen herauswachsen. Als Ihr euch nähert gibt es ein leises Stöhnen der Zombies, wenn man sie Angreift oder den Stein berührt reißen Sie sich los (1 Runde) und greifen dann an. Am Rand der Kammer ist ein kleiner Tisch auf dem 3 Handäxte liegen.
+
+14) Im breitere Geschwungene Gang sieht man ein totes Wildschwein mit aufgerissenen Bauch, als ob Klauen es zerfetzt hätten, außerdem den Torso eines Zombies daneben, es geht ein ziemlicher Verwesungsgeruch davon aus. Am Ende des Gangs sieht man Abbauspuren, als ob Hände weiter in den Lehm gegriffen hätten um den Gang weiter zu verlängern. 40 Mannstunden legen den Weg zu Kammer 15 frei. Auf dem Boden liegt ein Leinenrucksack mit 6 Fackeln, vielleicht 10 Jahre alt.
+
+15) Betritt man 15 kann von von dort aus den Himmel sehen, es ist ein schmales Loch, auf dem Grund hat sich regenwasser gesammelt. Hier findet sich ein einfaches Regal mit einem Buch mit 4 Zaubersprüchen: 4x Level 1, dazu 1x Schurkenwehr ( http://dungeonslayers.net/download/DSSchmiedewerk.pdf Seite 2), ein Fass Wein (zu Essig geworden) und Steinhartes Brot und Käse, dazu ein Käfig mit Hühnerskeletten, es handelte sich hier um den Rückzugsraum eines Magiers mit Fliegenfähigkeit. 
+Auf dem Boden liegt ein Bärenfell das sehr gelitten hat früher aber sicher sehr bequem und war. Unter dem Fell findet sich 50 Goldmünzen in den Lehmboden gedrückt
+
+16)
+
 
 
 
