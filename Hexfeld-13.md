@@ -78,7 +78,19 @@ Am Rand des Gangs ist ein alter knorriger Baum, nähert man sich in löst sich d
 15) Betritt man 15 kann von von dort aus den Himmel sehen, es ist ein schmales Loch, auf dem Grund hat sich regenwasser gesammelt. Hier findet sich ein einfaches Regal mit einem Buch mit 4 Zaubersprüchen: 4x Level 1, dazu 1x Schurkenwehr ( http://dungeonslayers.net/download/DSSchmiedewerk.pdf Seite 2), ein Fass Wein (zu Essig geworden) und Steinhartes Brot und Käse, dazu ein Käfig mit Hühnerskeletten, es handelte sich hier um den Rückzugsraum eines Magiers mit Fliegenfähigkeit. 
 Auf dem Boden liegt ein Bärenfell das sehr gelitten hat früher aber sicher sehr bequem und war. Unter dem Fell findet sich 50 Goldmünzen in den Lehmboden gedrückt
 
-16)
+16) der sehr schmale Gang vor euch ist mit Staub und Dreck bedeckt es riecht leicht verbrant, am Boden sind dünne Seile gespannt, werden diese ausgelöst Fallen von der Decke Brandmomben (Schlagen 15, jede weitere Runde bis gelöscht Schlagen 5) der zweite Effeckt dieser Bomben ist dass das Feuer nicht einfach verlöscht, es brennt einen Tag weiter, mit Aufwand (Erde in größerer Menge z.B.) kann man es löschen. Ziel des Konstrukturs war es die Leute abzuschrecken und zu entnerven sollten Sie nicht tot sein. In der Mitte des Ganges findet ihr einen verbrannten Sack, Erbsen oder ein anderes Gemüse war wohl darin.
+
+17) In diesem schmalen Gang finden sich 4 hölzerne Figuren von einem Mensch (Frau, dunkle Haut) , einem Zwerg (Frau, Asiatisch), einem Elf(Frau Asiatisch) und einem Ork(Frau, Schwarz), alle 4 haben nur einen Lendenschurz an und Knien, Ihre Arme sind zu einer Schale geformt, in der Schale liegen skelettierte Insekten. Durch eine LehmWand hat sich eine Schwarzumle den Weg gebahnt, sie hat seltsam blaue Blüten (12 Stück) die eine magische Aura ausstrahlen, isst man eine bekommt man temporär 2 LP, über das Maximum, nach 10 Runden verfliegt die Wirkung.
+
+18) Das ehemalige Schlafzimmer des Wurms:   
+Man sieht einen riesigen Diwan aus roter Seide mit goldbestickten Bommeln der jedoch komplett aufgeschlitzt wurde, daneben 10 Glasschalen mit resen von Flüssigkeit die alle umgestoßen wurden. Ein großes Bild wild bespritzt mit Farben (Jackson Pollock) in dem ein großes Loch ist.
+Ein Menschenskelett, Mann und ein Goblinskelett, Mann beide haben nur Lendenschürze an, daneben große Hölzerne Palmwedel, alles sehr zerfressen und zerlöchert
+1 Steintafel zerbrochen, massiv, aber leicht wieder zusammenzusetzten (Zombies Beschwörn der Zauber), setzt man ihn zusammen hört man ein feines Lachen (Männerstimme), "Du willst der neue Zombiemeister sein, wie wäre es mit etwas Dämonologie", dann erscheinen 3 Niedere Dämonen, wenn der Kampf gewonnen ist kommt ein "Gar nicht mal so schlecht gefolgt von einem lachen" 
+Im Raum war eine Weißfichte diese ist zerbrochen und zerstört.
+
+Auf einem Podest steht eine goldene Schlangenstatue (500 GM) (2 KG schwer)
+
+Durchsucht man den Raum intensiv (Ansage) findet man in einer Wand ein versteckte Schublade mit der Robe des Denkers, Zwergengroß (http://dungeonslayers.net/download/DSSchmiedewerk.pdf Seite 2)
 
 
 
