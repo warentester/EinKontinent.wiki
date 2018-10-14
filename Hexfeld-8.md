@@ -13,11 +13,16 @@ Er hat keine Probleme jedem der es hören will von der Höhle zu erzählen.
 
 In dem Gebiet ist eine reisender Oger-Magus unterwegs mit seinen 2 Oger Beschützern.
 Der Oger, Mann, Level 2, Hetero, Caucasian, Name: Forag, trägt eine Robe der Macht (http://dungeonslayers.net/download/DSSchmiedewerk.pdf Seite 2)
+Zauber: Magische Waffe Level 1
+Verteidigung (Level 4, kann noch nicht gelernt werden)
+
+Der Oger ist auf der Suche nach Wissen und kommt von einem Ogerstamm, es sind seine Lehrjahre, aber da Oger Magi selten sind hat er zwei Begleiter bekommen, er ist nicht direkt unfreundlich, hält sich aber für ziemlich überlegen und ist sehr bestimmend.
 .
 
 1. Oger Beschützer: Mann, Black, 
 2. Oger Beschützer: Frau, Caucasian  
 S. 118
+
 
  
 
