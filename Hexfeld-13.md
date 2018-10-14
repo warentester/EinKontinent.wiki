@@ -92,6 +92,17 @@ Auf einem Podest steht eine goldene Schlangenstatue (500 GM) (2 KG schwer)
 
 Durchsucht man den Raum intensiv (Ansage) findet man in einer Wand ein versteckte Schublade mit der Robe des Denkers, Zwergengroß (http://dungeonslayers.net/download/DSSchmiedewerk.pdf Seite 2)
 
+19) Die Wände des Gangs sind aufgerissen so als eine große Explosion hier stattgefunden hätte, man sieht immer noch ein schwaches grünes Leuchten. Auf dem Boden liegen unzählige grüne Glassplitter, der Raum ist von einer Restmagie erfasst und gleichzeitig habt ihr ein ungutes Gefühl, Schlagen 3 Pro Runde die man hier ist ohne Rüstung (Atomare Verstrahlung) Im Gang liegt eine (verstrahlte) Eisentruhe die aufgbrochen wurde, nichts ist mehr darin.
+Am Ende von 19 ist eine Türe die jedoch aus den Angeln geborsten ist.
+
+20) der Raum besteht aus weißen feinen Marmor, Boden und Wände, eine Wand ist jedoch Rußgeschwärzt, an den Wänden stehen römische liegesofas mit kleinen Tischchen davor, jedoch sind die meisten umgestoßen, An einer Wand ist ein Bild einer Frau, Schwarz, die 8 Arme hat, Sie hat lange zu rastas geflochtene haare und trägt ein langes weißes Gewand, Ihre Hände sind zu Gesten geformt, die Augen sind purprne 6 Ecke, das Bild der Frau ist 2 Meter groß, vom Gesicht kann man nicht mehr erkennen da er zerkratzt ist.
+
+Fast im Zentrum des Raums ist eine silberne Schale (wert 100 GM) in der eine Schwarze Flamme brennt.
+Tritt man an sie heran hört man eine Frauenstimme "Ich weiß nicht wer du Bist Kumpel und ich schätze mal du Bist einfach nur zur falschen Zeit am Falschen Ort, aber spiel nicht mit dem Feuer oder dir wird es schlecht ergehen, das ist deine einzige Warnung.. ach ja.. und nur für das Protokoll, das mit dem Bild war ich nicht sondern mein dummer Begleiter... kurz hört man eine männliche Stimmme .. "Hey..." dann plötzlich Stille.
+
+Beim ersten Löschversuch erscheinen zwei Niedere und ein höherer Dämon.
+
+ 
 
 
 
