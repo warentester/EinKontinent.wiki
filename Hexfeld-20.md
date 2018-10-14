@@ -15,7 +15,11 @@ und Ihrer Ausrüstung
 Geheimnis: Es sind unerfahrene Gefährten des Zwergenheldens die in einem Scharmützel umgekommen sind.
 
 Unweit von diesr Gruft findet sich ein zweiter Grufteingang  
-http://dungeonslayers.net/download/Dungeon2Go2.pdf
+http://dungeonslayers.net/download/Dungeon2Go2.pdf  
+ 
+Vor der Küste ist gerade ein Schiff auf Grund gelaufen, außerdem gibt es einen Leuchtturm:
+http://dungeonslayers.net/download/Dungeon2Go4.pdf
+
 
 
 
