@@ -6,6 +6,11 @@ Alkaza ist sehr mächtig und war früher sehr verehrt, heute ist er kaum bekannt
 K:  
 Keydan: Magier, Elf, Schwarze Haut, Schwarzmagier, eine prägende Gestallt die vor Jahrhunderten hier einiges angestellt hat. Der Magierturm in Hexfeld 6 gehört ihm.  
 https://github.com/warentester/EinKontinent/wiki/Hexfeld-6/_edit
+Keydan und Zeyna haben den Dämonenwurm in H13 gefangen genommen und man findet dort spuren. Das heißt sie haben einmal zusammengearbeitet.
+
+Kija:
+Dämonengöttin (existiert materiell, ähnlich wie ein griechischer Gott) hat 8 Arme, ist 2 Meter groß, schwarz, 8 Arme, hat 6eckige Irisse die Purpur sind, Dreadlocks, Magierin, aktuell auch verbannt
+
 
 
 M:
@@ -22,5 +27,5 @@ Utarien ist so groß wie das römische Reich, seine Hauptstadt Arcton ein Meltin
 
 Z:  
 Zeyna, mächtige Schwarzmagierin, hetero, mit Dämonenblut, asiatin, immer begleitet von Untoten Dienern, wird mit 2 Dolchen Dargestellt die myhthische Kräfte hatten, aus dem Zeitalter der Magier, Statue von Ihr im Dungeon von Hexfeld 8, wird noch verehrt, sie soll hart, ausschweifend aber immer mit einem Gerechtigkeitssinn gewesen sein.
- 
+Keydan und Zeyna haben den Dämonenwurm in H13 gefangen genommen und man findet dort spuren. Das heißt sie haben einmal zusammengearbeitet. 
 
