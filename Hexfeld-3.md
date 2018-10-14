@@ -14,6 +14,11 @@ In dem Gebiet ist ein schöner großer See, in Ihm lebt ein sehr großer Zittera
 aggresiv was sein Revier angeht, im See eine Klosterruine die aber größtenteils unter Wasser ist, beim See 
 Eine Siedlung von Zwergen, aber nur sehr wenige 2 Famlien 7 Personen:
 Frau,Mensch,Zwerg,Fährtenleser,Level 2,Hetero,Asian, Fischer, können vom Aal berichten, Kloster unter Wasser, haben hier auch einen kleinen Bauernhof, kennen nur den näheren Umkreis, 
+In der Siedlung gibt es ein Wirthaus und die passende Rattenplage dazu:
+http://dungeonslayers.net/download/Dungeon2Go5.pdf
+
+Entsprechend finden die Charaktere den Fremden toten hier auf der Straße
+
 Geheimnis:
 Haben einen sehr alten Ork mit dem Sie einst hierher gezogen sind, einen Seefahrer auf der Insel ausgesetzt als dieser Verrückt geworden ist und sie angegeriffen hat, einst war er ein guter Freund, aber dann hat er zu sehr dem Alkohol zugesprochen und immer mit seinen Flaschen gesprochen, von alten Zeiten, von mystischen Wesen.
 Zahlen Fischabgaben an den Herold des Drachens.
