@@ -26,10 +26,15 @@ Die Höhle:
   
 1) Der Gang direkt vor euch wird von Baumwurzeln gehalten, ihr seht ebenfalls die getrockneten Häute von etwas Schlangeartigen daneben einen Rundschild auf dem dem eine Frau mit zwei Dolchen abgebildet ist, (Zeyna), auf dem Rundschild ist getrocknetes Blut
 
-2) in diesem etwas breiteren Bereich hat sich ein riesen Maulwurf breit gemacht, die Dämonische Präsenz hat Ihm 2 Wurmtentakel (eigentständige Angriffe niedriger Wert) wachsen lassen, der Maulwurf versucht zu fliehen wenn er auf 50% seiner LK ist, wenn das passiert reißen sich die Würmer los und kämpfen als eigenständige Wesen weiter, der Maulwurf stirbt dadurch elendig. In einer Ecke findet sich ein Helm mit menschlichen männlichen Schädel, außerdem ein einzelner schwarzer alter Stiefel  
+2) in diesem etwas breiteren Bereich hat sich ein riesen Maulwurf breit gemacht, die Dämonische Präsenz hat Ihm 2 Wurmtentakel (eigentständige Angriffe niedriger Wert) wachsen lassen, der Maulwurf versucht zu fliehen wenn er auf 50% seiner LK ist, wenn das passiert reißen sich die Würmer los und kämpfen als eigenständige Wesen weiter, der Maulwurf stirbt dadurch elendig. In einer Ecke findet sich ein Helm mit menschlichen männlichen Schädel, außerdem ein einzelner schwarzer alter Stiefel
+**Dämonenmaulwurf**
+**2 Dämonenmaulwurf-Tentakel**
 
 3) die Gänge links und rechts sind mit grünem Glibber verhangen, wenn man ihn mit der Hand wegziehen will erhält man einen Angriff mit Stärke 10, in Kontakt mit Feuer gibt es einen kleinen Feuerball, Durchmesser 3 Meter mit Angriff 12, mit Stangen etc lässt sich eine ein Durchgang basteln. In der Mitte des Raumes sind ettliche Knochen von Tieren wie Hasen etc die auf dem Boden liegen. In diesem Raum hängen von der Decke Tentakel die zu einem Wurmartigen Wesen gehört und angreifen, wenn der Wurm 50% Schaden bekommen hat ziehen sich die Tentakel zurück, der Wurm ist in 3 Meter Höhe also ggf. ein Problem, wird er weiter beharkt greift er wieder an. Die Tentakel enthalten zusäztlich ein Lähmungsgift.
 in einer Wand steckt ein einfacher Dolch zerbrochen mit einem kleinen Jadestein (Wert 5 GM) 
+**2 Deckententakel**
+**Tentakeltorso**
+
 
 4) Ein gewundener Gang, auf dem Gang hat ihr das schwarze Zähe flüssigkeit, ein Erdöl Schleim Gemisch, es riecht verfault, modrig, an der ersten Ecke steht eine fast zwei meter hohe große gelbe Pflanze, mit einem großen Kelch, in dem Kelch schwimmt die Flüssigkeit und wird in intervallen davon ausgegeossen in dem sich der Kelche nach unten neigt.
 Die Pflanze kann problemlös zerstört werden, geschieht das sieht man wie sich eine schattenartige Gestalt von der Pflanze erhebt, der Schattenriss von einer Frau über 2 Meter groß die Gestalt wie ein Ork mit einer mächtigen Rüstung (In wirklichkeit die Haut) die sich bedankt und befiehlt Ihr Ihr Herz zu geben. Wenn die Charaktere nur an der Pflanze vorbeigehen hört man ein "zerstört.. die Pflanze.. mein Gefängnis per telepathischer Eingebung"
@@ -37,17 +42,17 @@ Die Pflanze kann problemlös zerstört werden, geschieht das sieht man wie sich 
 5) Von Hier beginnend seht ihr an den Wänden schwarze Wurzeln die sich fest in das Erdreich graben und von denen immer wieder dunkelblaue Lichtimpulse ausgehen. Zerstört man die Wurzeln hört man ein helles aufquiecken und die Symbionten setzen sich in Bewegung, an der Wand lehnt eine Spitzhacke aus Stein deren Stihl zerbrochen ist
 
 6) die Wurzeln verdichten sich genau wie die Impulse schneller werden zu scheinen. Im Gang stehen 2 Wächser Symbionten, es handetl sich um "Zombies" nur dass in Ihrem Brustkorb Würmer sind und sie an den Wurzeln hängen und sie "aufgeladen" werden, sie können sich für einen Kampf jedoch problemlos selbständig bewegen. Jeder Symbiont hat einen "Selbstzerstörerischen Angriff" dazu muss er 3 Runden aufladen, geschieht dies greift er mit einem Blitzstrahl an (Angriff 20) 
-1 Zombie, Mann Zwerg
-2 Zombie, Mann Mensch
+1 Zombie, Mann Zwerg, PA+1, S. 125 GRW
+2 Zombie, Mann Mensch, S.125 GRW
 
 Während die Rüstungen und Waffen zerstört sind liegen auf dem Boden verteilt 11 Goldmünzen:
-Außerdem ein Trank, magisch
+Außerdem ein Trank, magisch, Wachsamkeitstrank
 
 Im Boden eingelassen (Raum muss bewusst durchsucht werden) findet sich eine Steinplatte mit einem Messingring, die Steinplatte lässt sich nur mit einer Kraftanstrengung von 60 öffnen, dann geht es Steil bergab in ein Aladinartiges Gelände.
 
 7) als Ihr euch durch den kleiner Gang gezwängt habt seht ihr vor euch schwarze Pulsierende Wurzeln und ebenfalls 2 Zombies:
-1 Zombie: Frau, Elf
-2 Zomibe, Frau, Mensch
+1 Zombie: Frau, Elf, GRW S.125
+2 Zombie, Frau, Mensch, GRW S.125
 
 die Elfenfrau hat goldene Zähne (wert 10 GM)
 
@@ -60,18 +65,23 @@ Wenn sich die Charaktere die Zeit nehmen, der Wurm braucht jeweils etwa eine Stu
 
 
 9) In diesem Gebiet hat sich ein Luchs verirrt der von der finsteren Aura des Orts ziemlich nervös ist und eigentlich schnell wieder verschwinden will. Kampf oder Zähmen, beides ist hier möglich. 
+**Luchs**
 
 10) In diesem großen Raum finden sich keine schwarzen wurzeln mehr, auf dem Boden könnt ihr ein Stück Straße aus festen Steinquadern entdecken das die Höhle durchmisst und in der Wand endet. Ihr seht 2 Menschengroße Statuen ein Elf in Magierrobe der einer Frau mit asiatischen Gesichtszügen und zwei Dolchen Gegenübersteht (Keydan und Zeyna) beide Figurn schimmern leicht auch wenn der Stein schon gelitten hat, zu Füßen der Frau ist eine Schale in der 10 Silbermünzen liegen, in einer Schale gegenüber der Figur eine Schale mit 2 roten Pillen (Heiltränke)
 
-11) Während sich der Gang hie weiter windet seht ihr am Rand eine bronzene Büste einer Frau mit sehr hohen Kopf, die Augen schief gestellt wei bei Asiaten, doch noch mehr, die Ohren Spitz wie bei Elfen doch noch mehr, keine Haare, die Augen strahlend blau leuchtend, und doch keine Edelsteine sondern intensive Farbe (Rift Dämonin, Nofretete)  
+11) Während sich der Gang hier weiter windet seht ihr am Rand eine bronzene Büste einer Frau mit sehr hohen Kopf, die Augen schief gestellt wei bei Asiaten, doch noch mehr, die Ohren Spitz wie bei Elfen doch noch mehr, keine Haare, die Augen strahlend blau leuchtend, und doch keine Edelsteine sondern intensive Farbe (Rift Dämonin, Nofretete)  
 
 Im Boden eingelassen (Raum muss bewusst durchsucht werden) findet sich eine Steinplatte mit einem Messingring, die Steinplatte lässt sich nur mit einer Kraftanstrengung von 60 öffnen, dann geht es Steil bergab in ein Aladinartiges Gelände.
 
 Am Rand des Gangs ist ein alter knorriger Baum, nähert man sich in löst sich dieser und eine knorrige Holzgestalt mit Ranken und Ästen schlägt auf die Charaktere ein (Nussknackergolem	http://dungeonslayers.net/download/Zantalus.pdf	Seite 7)
 
-12) Der Gang fällt steilt ab, am Anfang davon ist eine kleine Quelle aus der Wasser gurgelt und den Boden hinabläuft, überall am Boden hat sich Moos gebildet das schwach rötlich phosphoriszierend leuchtet, die Wände dieses Gangabschnittes sind mit grellen Farben bedeckt die ineinander übergehen im Fackelschein und dem rötlichen Licht wirkt es gespennstisch, der Wurm hat sich hier einen Kunsttunnel erschaffen er genießt es das Bild anzusehen das er selbst angefertigt hat, am Ende des Ganges inst ein Pentagram, darin ein niederer Dämon der immer wieder versucht das Pentagram zu verlassen, seine Augen sehen Wahnsinnig aus, er schreit jedes mal vor Schmerz auf, das Problem ist, man kommt nicht wirklich vorbei ohne das Pentagram zu betreten. 
+12) Der Gang fällt steilt ab, am Anfang davon ist eine kleine Quelle aus der Wasser gurgelt und den Boden hinabläuft, überall am Boden hat sich Moos gebildet das schwach rötlich phosphoriszierend leuchtet, die Wände dieses Gangabschnittes sind mit grellen Farben bedeckt die ineinander übergehen im Fackelschein und dem rötlichen Licht wirkt es gespennstisch, der Wurm hat sich hier einen Kunsttunnel erschaffen er genießt es das Bild anzusehen das er selbst angefertigt hat, am Ende des Ganges inst ein Pentagram, darin ein niederer Dämon der immer wieder versucht das Pentagram zu verlassen, seine Augen sehen Wahnsinnig aus, er schreit jedes mal vor Schmerz auf, das Problem ist, man kommt nicht wirklich vorbei ohne das Pentagram zu betreten.
+**Niederer Dämon S.107**
 
 13) An den Wänden der Kammer sind überall Wurzeln und Ranken, alles ist grün, der Boden ist feucht von frischen Moos, im Zentrum der Kammer ist ein großer lilaner Stein der langsam Pulsiert, zwischen den Blättern der Kammer könnt Ihr 3 Zombies sehen die an diesen hängen. Es sieht aus als würden Sie aus den Pflanzen herauswachsen. Als Ihr euch nähert gibt es ein leises Stöhnen der Zombies, wenn man sie Angreift oder den Stein berührt reißen Sie sich los (1 Runde) und greifen dann an. Am Rand der Kammer ist ein kleiner Tisch auf dem 3 Handäxte liegen.
+1 Zombie: Frau, Mensch, GRW S.125
+2 Zombie: Mann Goblin, GRW S.125
+3 Zombie: Mann, Zwerg, GRW S.125
 
 14) Im breitere Geschwungene Gang sieht man ein totes Wildschwein mit aufgerissenen Bauch, als ob Klauen es zerfetzt hätten, außerdem den Torso eines Zombies daneben, es geht ein ziemlicher Verwesungsgeruch davon aus. Am Ende des Gangs sieht man Abbauspuren, als ob Hände weiter in den Lehm gegriffen hätten um den Gang weiter zu verlängern. 40 Mannstunden legen den Weg zu Kammer 15 frei. Auf dem Boden liegt ein Leinenrucksack mit 6 Fackeln, vielleicht 10 Jahre alt.
 
@@ -87,6 +97,7 @@ Man sieht einen riesigen Diwan aus roter Seide mit goldbestickten Bommeln der je
 Ein Menschenskelett, Mann und ein Goblinskelett, Mann beide haben nur Lendenschürze an, daneben große Hölzerne Palmwedel, alles sehr zerfressen und zerlöchert
 1 Steintafel zerbrochen, massiv, aber leicht wieder zusammenzusetzten (Zombies Beschwörn der Zauber), setzt man ihn zusammen hört man ein feines Lachen (Männerstimme), "Du willst der neue Zombiemeister sein, wie wäre es mit etwas Dämonologie", dann erscheinen 3 Niedere Dämonen, wenn der Kampf gewonnen ist kommt ein "Gar nicht mal so schlecht gefolgt von einem lachen" 
 Im Raum war eine Weißfichte diese ist zerbrochen und zerstört.
+**Niederer Dämon S.107**
 
 Auf einem Podest steht eine goldene Schlangenstatue (500 GM) (2 KG schwer)
 
@@ -101,6 +112,9 @@ Fast im Zentrum des Raums ist eine silberne Schale (wert 100 GM) in der eine Sch
 Tritt man an sie heran hört man eine Frauenstimme "Ich weiß nicht wer du Bist Kumpel und ich schätze mal du Bist einfach nur zur falschen Zeit am Falschen Ort, aber spiel nicht mit dem Feuer oder dir wird es schlecht ergehen, das ist deine einzige Warnung.. ach ja.. und nur für das Protokoll, das mit dem Bild war ich nicht sondern mein dummer Begleiter... kurz hört man eine männliche Stimmme .. "Hey..." dann plötzlich Stille.
 
 Beim ersten Löschversuch erscheinen zwei Niedere und ein höherer Dämon.
+2 Niederer Dämon S. 107
+1 Hoher Dämon S. 107
+
 
  
 
