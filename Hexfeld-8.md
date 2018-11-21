@@ -89,6 +89,13 @@ Seite 127 Handbuch
 
 Gräbt man in der Höhle wird ein Grab offenbart bei aktiver Nachfrage, findet man das Skelett eines Zwergen, seine Rüstung ist zerstört, aber er hat eine beutel mit 53 antiken Goldmünzen, dazu ein Kurzbogen (Immertreff), raubt man den Zwerg aus wird er sich nach 10 Zeitenheiten erholt haben und die Charaktere heimsuchen, je nachdem wie Sie sich verhalten haben.
 
+In dem Gebiet haben die Bauern Krokodile Gesichtet, nun geht ziemlich die Angst um.
+Entweder die Charaktere lösen beim Auftreten das Krokodil-Problem oder es wird an die Stadt weitergegeben und so ggf. wieder an die Charaktere:
+
+Die Krokodile mit der Level 1 Krokodilmagierin und den 7 geflüchteten Krokodilen und den Krokodilbabies (Ratten) haben sich in einem kleinen Wäldchen niedergelassen mit einem kleinen Weiher in dem Sie Fischen, jedoch sind Sie ihrer Lebensgrundlagen beraut und müssen überlegen was Sie nun machen. Die Krokodilmagieren, Arjana erzählt von dem schönen Anwesen und davon dort schlimme Dinge vor sich gehen die alles bedrohen. Auch davon dass viele Ihres Volkes geötet oder zu Sklaven des Bösen gemacht wurden. Die Krokodile sind als **Waldechsen** zu finden. Das Gebiet wird von 2 Waldechsen kontrolliert. Die Krokodile, doch etwas skrupellos haben vor einen der Bauernhöfe zu überfallen (auch das wird passieren wenn die Charaktere nichts tun)
+
+
+
 **Umlandschau**
 H3:  
 Allgemein: Da gibt es einen großen See, Uncommon: Ich glaube da leben auch Leute
