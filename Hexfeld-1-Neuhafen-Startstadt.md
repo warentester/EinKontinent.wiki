@@ -115,6 +115,8 @@ H8:
 Allgemein: Die Rickwolds sind gute Bauern dort, Geheimnis: Irgendwas stimmt aber nicht mit Ihrer Tochter, sie soll eine Böse Hexe sein
 Uncommon: Soltan erzählte etwas von einer Höhle
 
+Es gibt Gerüchte dass Krokodile hier gesichtet wurden und die Gegend unsicher machen sollen.
+
 H10:  
 Allgemein: Sumpfiges ekliges Land da gibt es nichts
 Geheim: Da sollen sich seltsame Kreaturen rumtreiben, und auch ein Haus ist da
