@@ -6,4 +6,7 @@ Hier ist ein 500 Mann Orkdorf, Bauern, Krieger, Ork ist also hier nur eine Color
 
 Der Steuereintreiber und Dorfvorsteher ist eine Trollin, Name: Abeth
 Frau,Troll,Krieger,Level 7,Hetero,Hispanic,
+Sie besitzt 
+24 Pillen, Heilen 2LK	http://dungeonslayers.net/download/Dungeon2Go8.pdf	1
+
 
