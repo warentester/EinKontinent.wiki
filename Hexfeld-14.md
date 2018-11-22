@@ -19,7 +19,9 @@ Frau,Fährtenleser,Level 1,Homo,Caucasian,
 Zentral in der Schmiede ist eine 4 Meter große Rüstunng mit Schwert die bedrohlich so wirkt als könnte Sie zum Leben erwachen.
 
 Sie kämpfen gegen einen alten Fluch, ein (halb)intellegentes Artefakt das seine untoten  Truppen/Konstrukte immer wieder losschickt die Schmiede zu erobern um die Rüstung an sich zu reißen so dass Sie als Körper für das Artefekt dient.
-Das Artefakt ist gut versteckt in einem Toten Baumstumpf.
+Das Artefakt ist gut versteckt in einem Toten Baumstumpf
+Zur Verteidigung des Artefakts sind 4 Schützenstatuen aufgebaut.  
+Schützenstatue	http://dungeonslayers.net/download/Dungeon2Go7.pdf	1	135
 Geheimnis: Neben den Untoten Truppen hat sie auch einen Zwergenstamm versklavt die das Artefakt nur zu gerne loswerden würden und dessen Anführer:
 Mann,Zwerg,Krieger,Level 1,Hetero,Hispanic, aber Ihre Kinder gefangen hält.
 Die Zwerge halten das Artefakt für einen bösen Gott.
