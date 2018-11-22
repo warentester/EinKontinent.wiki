@@ -1,4 +1,4 @@
-Ganz gezeichnet von der Präsenz aus Hexfel 38 befindet sich hier ein Moor.
+Ganz gezeichnet von der Präsenz aus Hexfeld 38 befindet sich hier ein Moor.
 
 In diesem befinden sich Moorleichen auf die die Charaktere stoßen können, es ist gefährlich sich im Moor zu bewegen, immer wieder droht man einzusinken.  
 
@@ -9,7 +9,10 @@ Durch das Moor laufen große Hirsche mit hufen Wie Schneeschuhen so dass Sie nic
 Es findet sich ein Hügelgrab in dem 
 Frau,Zwerg,Krieger,Level 3,Trans,Caucasian,
 aufgebahrt wird, in der Grabkammer finden sich gezeichnete Raben, sollte die Leiche bewergt werden springen die Raben von den Wänden und greifen die Charaktere an. 
+Als Grabbeilage gibt es 
+Langbogen +3 mit Fieser Schuss I	http://dungeonslayers.net/download/Dungeon2Go7.pdf	1
 
-Im Moor finden die Charaktere ein nest mit bunten Eiern:
+
+Im Moor finden die Charaktere ein Best mit bunten Eiern:
 http://dungeonslayers.net/download/RundundBunt.pdf
 
