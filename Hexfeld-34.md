@@ -20,4 +20,12 @@ Die riesige Muschel gibt es wirklich auf dem Grund des Sees, ist aber ein Gefän
 Es treibt sich hier ein Halbdämon herum der die 
 Rüstung des Löwen
 Eine Plattenrüstung mit goldenen Löwenköpfen als Schulterpanzer, die keinen Malus auf Laufen verursacht. (Schmiedewerk S. 2) besitzt 
-Mann, Hispanic, Er ist ein Krieger Level 6, der immer wieder versucth eine Truppe zusammenzustellen die den Pleiosaur versucht zu töten, die Priesterin der Muschel hat Ihm eine Absage erteilt und Ihn verstoßen, nun treibt er sich am Rande des Dorfes herum.
+Mann, Hispanic, Er ist ein Krieger Level 6, der immer wieder versucth eine Truppe zusammenzustellen die den Pleiosaur versucht zu töten, die Priesterin der Muschel hat Ihm eine Absage erteilt und Ihn verstoßen, nun treibt er sich am Rande des Dorfes herum.  
+
+Es gibt einen Turm von Feuermagieren die sich ganz der Magie des Feuers verschrieben haben.
+Der Anführer 
+Mann,Mensch,Heiler,Level 2,Hetero,Caucasian
+trägt die Flammenkette  
+Flammenkette (Feuermagier +III	http://dungeonslayers.net/download/Dungeon2Go7.pdf	1
+Hier kann man sich zum Magier ausbilden lassen, aber es ist mit Kosten und einem strengen Mönchtum verbunden, dazu kann man auch Akolyth werden um "nur" Lesen und Schreiben zu lernen.
+Es gibt einen Kult um die brennende Flamme.
