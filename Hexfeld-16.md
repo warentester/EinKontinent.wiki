@@ -1,7 +1,10 @@
 Dieses Stück ist recht kultiviert.  
   
 Hier ist ein Dorf von Einheimischen angeführt von  
-Frau,Zwerg,Krieger,Level 1,Bi,Caucasian,
+Frau,Zwerg,Krieger,Level 1,Bi,Caucasian,  
+Augsgestatet mit   
+Krummschwert, Verletzen I, Schattenlanze, mag. +3	http://dungeonslayers.net/download/Dungeon2Go7.pdf	1
+
 
 Die Zwerge hier sind als Viehirten von Ziegen und Schafen sehr erfolgreich.  
 Außerdem haben Sie große Manjokfelder und bauen Limetten an.  
