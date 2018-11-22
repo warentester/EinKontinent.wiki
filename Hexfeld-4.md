@@ -79,4 +79,9 @@ Wenn man den Raum verlässt werden die Bewegungen hektischer, verlässt man den 
 
 19) der Weinkeller hier ist alles verstaubt, die Flaschen sind zerbrochen oder längt nicht mehr gut, in einem kleinen Extra Regal entdeckt ihr jedoch 10 Heiltränke, .. daneben ein paar Glyphen und eine Warnung "Nehmt euch mutige Abenteurer, der Ort ist verloren, befreit niemals das Chaos oder es ist der Untergang, und seht in die Dachkammer dort ist der Anfang, das Ende und der Schlüssel" - Ajazara, Freie Magierin, Gebieterin von Xontosch, Trägerin des Steines von K'ah
 
-16) 
+
+Die Charaktere können ein Hügelgrab finden, ein einfacher Eingang und darin ein gang, dann eine Schwere Grabplatte, magisch geschützt, es muss zunächst ein Magie Bannen gewirkt werden, dann mit Stärke 80 oder durch gute Erklärungen gehoben werden.
+Dann stößgt man auf den Untoten 
+Remanton – Epischer Gegner	http://dungeonslayers.net/download/Dungeon2Go7.pdf	1	852
+Mann,2,5 meter großer Elf, Bi,Caucasian
+
