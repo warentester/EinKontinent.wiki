@@ -8,6 +8,9 @@ Diese Rüstung aus Wolfspelz verleiht ihrem Träger +1 auf Geschick. Ein ausgeno
 
 Sie wissen um die Insel, das ist Ihnen aber zu gefährlich. 
 Die Ansamlung ist sehr gemischt und Intakt, hier gibt es verschiedene Rassen, Bordelle, Glücksspiel, Alkohol, aber auch Waffen und Magier.
+Eine Magier: Frau,Zwerg,Level 1  
+besitzt das Lexikon, (Bildung +I)
+Lexikon (Bildung +I) 	http://dungeonslayers.net/download/Dungeon2Go8.pdf	1
 Es herrscht ein starkes, the Winner takes it all, entsprechend werden auch die umliegenden Gebiete terrorisiert.
 
 In diesem Gebiet gibt es einen Torbogen der ins Nichts zu führen scheint und in einem der Bögen ist eine Einlassung für den Adlerkopf.
