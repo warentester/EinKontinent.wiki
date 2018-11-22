@@ -88,6 +88,8 @@ Schurkenwehr
 Diese mit unzähligen Stoffransen
 durchwirkte Kettenrüstung gewährt
 ihrem Träger +1 auf Geschick. (2.000 GM) (Schmiedewerk S. 2) 
+Heilstecken (Fürsorger +III)	http://dungeonslayers.net/download/Dungeon2Go7.pdf	1
+
 Daneben die meiste Standardausrüstung
 
 6) Es gibt eine neue Schlachterei / Metzgerei in der Stadt geführt von:
