@@ -10,3 +10,5 @@ Frau,HeilerinLevel 2,Homo,Asia, zurückgezogen. Ihr Stamm kam nicht damit klar d
 Sie besitzt:
 Robe des Denkers
 Diese graue Robe verleiht +1 auf Verstand.
+
+In dem Gebiet lebt eine Pyrohyrda in Ihrem Lair, sie hat eine kleine Gruppe von Menschen um sich geschart die sie als Gottheit anbeten.
