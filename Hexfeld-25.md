@@ -13,6 +13,10 @@ Im Wald hausen 4 Monsterspinnen, Zantalus.pdf S. 7
 
 Es gibt einen alten Turm in dem eine Großsippe von Minotauren lebt, die Minotauren führen dort ein Casino zu dem die Leute aus den anderen Hexes kommen.
 
+Hier ist der 
+http://dungeonslayers.net/download/Dungeon2Go9.pdf
+Räuberische Goblins, und Monsterspinnen
+
 
 
 
