@@ -57,7 +57,8 @@ Der Tempel der Mutter Priesters Menschenpriesters (Level 1, Späher, Mann, Heter
 Tempel-Grafik: 
 H:\Dungeonslayers\maps\foul-temple.jpg  
 Wenn er mit den Charakteren spricht wird Barden sich daran interessiert zeigen die Ureinwohner zu missionieren und die Charaktere bitten Ihn zu Ihnen zu bringen.
-Hat den Zauber Licht auf einer Schriftrolle
+Hat den Zauber Licht auf einer Schriftrolle  
+Geheimnis: Wurde hierher strafversetzt nachdem er im Streit versehentlich einen Mitbruder erschlagen hat, ist normalerweise sehr zurückhaltend, kann aber sehr aufbrausend und dann gewalttätig werden.
 
 
 
