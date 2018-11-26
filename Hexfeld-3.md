@@ -24,3 +24,5 @@ Haben einen sehr alten Ork mit dem Sie einst hierher gezogen sind, einen Seefahr
 Zahlen Fischabgaben an den Herold des Drachens.
   
 In dem Hexfeld treibt sich ein Riesiger Wolf Herum, Level 10 Wolf, gefährlich und aggresiv, der böse Bruder des Schattenwolfs, bösartige Intelligenz.
+
+Hier befindet sich auch ein Pilzkreis mit Screaming Fungus
