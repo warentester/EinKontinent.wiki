@@ -2,6 +2,7 @@ Hier in den Wäldern haben sich 3 kleine Goblindörfer geformt
 
 1. Anführer:  
 Mann,Goblin,Krieger,Level 8,Hetero,Black,
+Langschwert +1
 
 2. Anfüher:  
 Mann,Goblin,Heiler,Level 1,Hetero,Caucasian  
