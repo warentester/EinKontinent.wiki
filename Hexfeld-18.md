@@ -1,6 +1,10 @@
 Hier finden sich alte zurückgelassene Meerwassergärten / Salinen und die dazugehörigen Gebäude. 
 In dem Gebäude haust ein Ork namens der Rote Falke mit seiner Bande.
-Der Ork, Mann und seine Gruppe sind Jäger und Sammler, ausgestoßene und nicht einfach Böse oder so. Sie wissen dass es in der Anlage halb überflutete Tunnel gibt in denen noch Schätze aber auch gefahren sind, außerdem haben Sie schon etwas geborgen. 
+Der Ork, Mann und seine Gruppe sind Jäger und Sammler, ausgestoßene und nicht einfach Böse oder so. Sie wissen dass es in der Anlage halb überflutete Tunnel gibt in denen noch Schätze aber auch gefahren sind, außerdem haben Sie schon etwas geborgen.   
+In den Tunneln findet man:
+Schriftrolle mit Giftschutz, Magie identifizieren, Lichtpfeil und Vetreiben	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
+
 
 Ebenfalls in diesem Gebiet sind ein paar einfache Bauern angeführt von
 Mann,Mensch,Fährtenleser,Level 1,Hetero,Asian  
