@@ -1,4 +1,7 @@
-In der waldigen Landschaft findet sich ein größerer See, im See selber ist im Zentrum eine riesige permanente Wasserhose, diese ist über die Baumwipfel hinaus zu sehen.  Es ist schwer die Wasserhose zu durchtdringen, im Zentrum der Wasserhose ist der Palast von 3 Wasserelementarmännern, Brüder, die hier ein ruhiges Leben führen, allerdings ziehen Sie auch immer mal wieder los um Sich zu nehmen was sie wollen, Gold, Schmuckstücke, Frauen, alle 3 sind Hetero.
+In der waldigen Landschaft findet sich ein größerer See, im See selber ist im Zentrum eine riesige permanente Wasserhose, diese ist über die Baumwipfel hinaus zu sehen.  Es ist schwer die Wasserhose zu durchtdringen, im Zentrum der Wasserhose ist der Palast von 3 Wasserelementarmännern, Brüder, die hier ein ruhiges Leben führen, allerdings ziehen Sie auch immer mal wieder los um Sich zu nehmen was sie wollen, Gold, Schmuckstücke, Frauen, alle 3 sind Hetero.  
+Einer der Brüder trägt  
+Schutzring +2	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
 
 Sie haben einen Palast dort der ganz im Zeichen des Wassers ist.
 Die 3 wurden einst im Kampf zwischen den Dämonen und den Menschen beschworen, haben aber schon bald genug davon, die Knochen Ihrer Beschwörer finden sich als Kunstwerk im Palast.
