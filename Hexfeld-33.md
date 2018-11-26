@@ -13,11 +13,14 @@ Rüstung des Schützen
 Diese mit dunkelgrünen Stoffrändern gesäumte Kettenrüstung gewährt ihrem Träger +1 auf Schiessen (Schmiedewerk S.2)
  
 Um den See leben X1 Isle of Dread 21. S. 13 Troglodytes, in einem Erdloch, die Elementare mögen Sie nicht besonders aber unternehmen auch nichts gegen Sie
-Mann,Troglodytes,Fährtenleser,Level 1,Hetero,Asian, als Anführer:
+Mann,Troglodytes,Fährtenleser,Level 1,Hetero,Asian, als Anführer:  
+Er besitzt: Schwarze Perlenkette AU+1	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
 Die echsen würden zu gerne die Elementarburg stürmen, aber Sie wissen dass Sie nicht mächtig genug sind.
 Sie sind Jäger und Sammler, Menschen sind für Sie ebenso Beute wie Wild, gegensich sind Sie streng, Kinder die sie nicht durchbringen können werden gefressen. Aber ist das wirklich unmenschlicher als dass der ganze Stamm verhungert. 
 Geheimnis: Eine Frau will Ihr Kind nicht opfern und gibt es den Charakteren / setzt es aus.
 Geheiminis: Die Gruppe kann gesprengt werden mit guten Argumenten und so eine andere Lebensweise Einzug halten.
+
 
 Es gibt hier einen Baum mit schwarzen Äpfeln (3w6) magisch:  
 Schwarze Pille, +1 auf alles im Kampf	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
