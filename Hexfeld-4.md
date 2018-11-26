@@ -10,10 +10,12 @@ Wird von den Räubern bedroht und erpresst, deswegen betrügt er die Bauern um a
 Das Haus auf dem Hügel, mit etwas Glück oder nach der Anfrage was es hier gibt weißt der Müller auf das Haus hin, es ist, groß, alt, Finster, eine ungute Aura, es spukt da, er würde nicht hingehen.
 Herrenhaus Style, alte magische Bücher aber zerfallen, Wabernde Blutflecke die sich bewegen, Gedankenvergiftendes Cthuluoides Chaos, zerstörerisch, im Keller befindet sich eine Dimeonsionsriss der nur notdürftig verschlossen ist, es ist kein Rift sondern ein Zugang zum Chaos selbst, sollte er geöffnet werden (Magie Bannen etc, wird massiv mehr "Chaos-Energie" Austreten die sich in Wahnsinn und Cthuluh Style Wesen äußert 
 
+Hier treiben sich viele Chaosfetzen herum vor denen man sich in Acht nehmen muss.
+
 In diesem Gebiet hat der Räuber Tuylien auch sein Lager:
 Siehe: Dungeon2Go1.pdf, die Truppe ist jedoch eine andere.  
 
-Es gibt hier den Absturz eines Alten Fantasyraumschiffes, die mechanischen Wesen dort sowie degenierte Ableger der Reisenden von dort, es gibt hier auch ganze andere Flora und Faune die im Radios der "Verstrahlten" Gegend wächst, was für normale Wesen nicht sonderlich gesund ist.
+Es gibt hier den Absturz eines Alten Fantasyraumschiffes, die mechanischen Wesen dort sowie degenierte Ableger der Reisenden von dort, es gibt hier auch ganze andere Flora und Faune die im Radius der "Verstrahlten" Gegend wächst, was für normale Wesen nicht sonderlich gesund ist.
 
 Das Horror-Herrenhaus:
 Von nachdem man durch ein Wäldchen getreten ist wird es sichtbar, eine halbabgrannte düstere Ruine, der eine Teil völlig abgebrannt und so betretbar ein kleiner Teil noch intakt, auf der linken Seite ein etwa 6m Hoher Turm eingegliedert ins Herrenhaus.  
