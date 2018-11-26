@@ -1,7 +1,8 @@
 Hier ist der Müller mit seiner Mühle
 
 Müller:
-Ciaven, Elf, Mann, Level 1, Späher, Hetero, Black
+Ciaven, Elf, Mann, Level 1, Späher, Hetero, Black  
+Besitzt einen Heiltrank
 
 Geheimnisse:
 Wird von den Räubern bedroht und erpresst, deswegen betrügt er die Bauern um an die extra Rationen zu bekommen.
