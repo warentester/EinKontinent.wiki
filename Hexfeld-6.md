@@ -1,6 +1,9 @@
 Bekannt:
 Hier haben sich die Bauern der Schiffsfahrt hauptsächlich niedergelassen.
 Vor allem auch die jenigen die einen großen Teil Ihres Hab und Gutes verloren haben und es besonders schwer haben werden.
+Einer der Bauern hat gefunden:  
+Magische Goldkette LK+4	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
 
 Das Land ist gut und Fruchtbar.
 
