@@ -9,4 +9,6 @@ Frau,Troll,Krieger,Level 7,Hetero,Hispanic,
 Sie besitzt 
 24 Pillen, Heilen 2LK	http://dungeonslayers.net/download/Dungeon2Go8.pdf	1
 
+Hier treiben sich wilde Owlbears herum.
+
 
