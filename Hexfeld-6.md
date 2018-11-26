@@ -71,7 +71,9 @@ Zaubertrick(1)
 
 
 In diesem Gebiet haben sich ebenfalls die Räuber von Lykafernen niedergelassen die die Gegend anfangen zu Terrorisieren, es handelt sich um eine Abspaltung der Räuber von Tulyien Der Dungeon dazu:
-http://dungeonslayers.net/download/Dungeon2Go1.pdf
+http://dungeonslayers.net/download/Dungeon2Go1.pdf  
+
+Am nördlichen Rand ist ein Hobgoblin Dorf, dieses ist um einen großen Magischen Baum gebaut den sie als Gott verehren und der gegen Kämpft der die Natur oder seine Hobgoblin Kinder angreift. Die Hobgoblins haben große Hühnerställe.
 
 
 
