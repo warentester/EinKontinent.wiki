@@ -8,11 +8,14 @@ Durch das Moor laufen große Hirsche mit hufen Wie Schneeschuhen so dass Sie nic
 
 Es findet sich ein Hügelgrab in dem 
 Frau,Zwerg,Krieger,Level 3,Trans,Caucasian,
-aufgebahrt wird, in der Grabkammer finden sich gezeichnete Raben, sollte die Leiche bewergt werden springen die Raben von den Wänden und greifen die Charaktere an. 
+aufgebahrt wird, in der Grabkammer finden sich gezeichnete Raben, sollte die Leiche bewegt werden springen die Raben von den Wänden und greifen die Charaktere an. 
 Als Grabbeilage gibt es 
 Langbogen +3 mit Fieser Schuss I	http://dungeonslayers.net/download/Dungeon2Go7.pdf	1
 
 
 Im Moor finden die Charaktere ein Best mit bunten Eiern:
 http://dungeonslayers.net/download/RundundBunt.pdf
+
+Hier ist ein Dorf mit von Lizard-Man (Savages) die hier ein äußerst primitives Leben führen.
+Sie verschleppen immer wieder Menschen die sie als Sklaven halten und zur Zwangsprostitution zwingen.
 
