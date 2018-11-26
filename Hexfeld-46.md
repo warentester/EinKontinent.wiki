@@ -12,7 +12,9 @@ Robe des Heilers
 Eine weisse Robe, die ihrem Träger +1 auf Heilzauber gewährt.
 (Schmiedwerk S. 7)  
 Im Turm befindet es sich irgendwo:  
-Gelber Trank, W20 Rd. St+6	http://dungeonslayers.net/download/Dungeon2Go8.pdf	1
+Gelber Trank, W20 Rd. St+6	http://dungeonslayers.net/download/Dungeon2Go8.pdf	1  
+Ebenfalls ein Zauberwechslertrank http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
 
 
 In diesem Gebiet gibt es auch einen Schlangenkult:
