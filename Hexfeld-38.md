@@ -19,3 +19,4 @@ http://dungeonslayers.net/download/RundundBunt.pdf
 Hier ist ein Dorf mit von Lizard-Man (Savages) die hier ein äußerst primitives Leben führen.
 Sie verschleppen immer wieder Menschen die sie als Sklaven halten und zur Zwangsprostitution zwingen.
 
+Es gibt einen Bau von Werraten hier
