@@ -15,7 +15,9 @@ Hier treiben sich viele **Chaosfetzen** herum vor denen man sich in Acht nehmen 
 In diesem Gebiet hat der Räuber Tuylien auch sein Lager:
 Siehe: Dungeon2Go1.pdf, die Truppe ist jedoch eine andere.  
 
-Es gibt hier den Absturz eines Alten Fantasyraumschiffes, die mechanischen Wesen dort sowie degenierte Ableger der Reisenden von dort, es gibt hier auch ganze andere Flora und Faune die im Radius der "Verstrahlten" Gegend wächst, was für normale Wesen nicht sonderlich gesund ist.
+Es gibt hier den Absturz eines Alten Fantasyraumschiffes, die mechanischen Wesen dort sowie degenierte Ableger der Reisenden von dort, es gibt hier auch ganze andere Flora und Faune die im Radius der "Verstrahlten" Gegend wächst, was für normale Wesen nicht sonderlich gesund ist.  
+
+In diesem Gebiet finden sich einige Mechanische Räumer
 
 Das Horror-Herrenhaus:
 Von nachdem man durch ein Wäldchen getreten ist wird es sichtbar, eine halbabgrannte düstere Ruine, der eine Teil völlig abgebrannt und so betretbar ein kleiner Teil noch intakt, auf der linken Seite ein etwa 6m Hoher Turm eingegliedert ins Herrenhaus.  
