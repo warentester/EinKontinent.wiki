@@ -20,6 +20,8 @@ Es ist wie in X1 Isle of Dready 1. Gold Vein S. 14 eine Goldmine zu tage getrete
 Die Regionalmächte werden sich schon bald darum reißen.
 Das Auftreten der Goldmine könnte auch den Streit rund um die Dörfer nochmals verschärfen.   
 
+In einem Tiefen Waldabschnitt ist hier ein großes Nest von Vampire Bats
+
 
 
 
