@@ -1,4 +1,4 @@
-In der waldigen Landschaft findet sich ein größerer See, im See selber ist im Zentrum eine riesige permanente Wasserhose, diese ist über die Baumwipfel hinaus zu sehen.  Es ist schwer die Wasserhose zu durchtdringen, im Zentrum der Wasserhose ist der Palast von 3 Wasserelementarmännern, Brüdren, die hier ein ruhiges Leben führen, allerdings ziehen Sie auch immer mal wieder los um Sich zu nehmen was sie wollen, Gold, Schmuckstücke, Frauen, alle 3 sind Hetero.
+In der waldigen Landschaft findet sich ein größerer See, im See selber ist im Zentrum eine riesige permanente Wasserhose, diese ist über die Baumwipfel hinaus zu sehen.  Es ist schwer die Wasserhose zu durchtdringen, im Zentrum der Wasserhose ist der Palast von 3 Wasserelementarmännern, Brüder, die hier ein ruhiges Leben führen, allerdings ziehen Sie auch immer mal wieder los um Sich zu nehmen was sie wollen, Gold, Schmuckstücke, Frauen, alle 3 sind Hetero.
 
 Sie haben einen Palast dort der ganz im Zeichen des Wassers ist.
 Die 3 wurden einst im Kampf zwischen den Dämonen und den Menschen beschworen, haben aber schon bald genug davon, die Knochen Ihrer Beschwörer finden sich als Kunstwerk im Palast.
@@ -18,3 +18,7 @@ Die echsen würden zu gerne die Elementarburg stürmen, aber Sie wissen dass Sie
 Sie sind Jäger und Sammler, Menschen sind für Sie ebenso Beute wie Wild, gegensich sind Sie streng, Kinder die sie nicht durchbringen können werden gefressen. Aber ist das wirklich unmenschlicher als dass der ganze Stamm verhungert. 
 Geheimnis: Eine Frau will Ihr Kind nicht opfern und gibt es den Charakteren / setzt es aus.
 Geheiminis: Die Gruppe kann gesprengt werden mit guten Argumenten und so eine andere Lebensweise Einzug halten.
+
+Es gibt hier einen Baum mit schwarzen Äpfeln (3w6) magisch:  
+Schwarze Pille, +1 auf alles im Kampf	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
