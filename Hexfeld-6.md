@@ -53,7 +53,8 @@ In der Wanne leben zwei gebunde Elementar die für Wasser und Feuer sorgen könn
 Alle Wesen hier haben +3 auf Level:
 
 10)Einfacher Steingang, im hinteren Bereich ist ein Skelett das immer nur sagt "Ihr kommt nicht vorbei" wenn die Charaktere den Gang betreten schießt Feuer Angriff 15 auf jeden zu der dort ist, das Skelett lacht dazu
-Skelett: Level 6, Male, Zwerg, große Axt,  
+Skelett: Level 6, Male, Zwerg, große Axt,  Schutzring +1	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
 
 11) Gästezimmer  
 Ehemals luxuriöse Zimmer, jetzt alles sehr heruntergekommen. In 11b befinden sich 4 normale Ratten
