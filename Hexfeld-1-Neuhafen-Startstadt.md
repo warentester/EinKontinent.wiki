@@ -53,7 +53,12 @@ Jonah der Köhler:
 
 Brennt auch Alkohol, wird von Tulyien dem Räuberhauptmann bedroht:  
 
-Der Tempel der Mutter Priesters Menschenpriesters (Level 1, Späher, Mann), Name Barden  
+Der Tempel der Mutter Priesters Menschenpriesters (Level 1, Späher, Mann, Hetero,Black), Name Barden  
+Tempel-Grafik: 
+H:\Dungeonslayers\maps\foul-temple.jpg  
+Wenn er mit den Charakteren spricht wird Barden sich daran interessiert zeigen die Ureinwohner zu missionieren und die Charaktere bitten Ihn zu Ihnen zu bringen.
+
+
 
 Jenica die Riftdämonin, lebt unter dem Haus der Dämmerschwinges, 
 Hat einen Dienerdämon aus der Orkfrau die von der Dämonenmade befallen war.
