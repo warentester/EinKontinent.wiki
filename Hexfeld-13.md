@@ -8,6 +8,8 @@ Wird es untersucht ist es stark magisch, aber ohne erkennbare Fähigkeit, es ist
 Zwei verfeindete Stämme:
 Angeführt von:
 Mann,Elf,Fährtenleser,Level 2,Hetero,Caucasian,
+Besitzt: Elfenköcher, herausgezogener Pfeil WB+1 für eine Runde	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
 gegen:
 
 Mann,Wolfork,Fährtenleser,Level 2,Hetero,Black,
