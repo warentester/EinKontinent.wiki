@@ -22,6 +22,9 @@ Diese sind als Sklaven und Diener der Piratenstadt, sich mit Ihnen anzulegen hei
 Es gibt sicher Goblins die man zum Aufstand motivieren kann.
 
 In diesem Gebiet gibt es eine alte Grabstätte mit Gruften aus dem Zeitalter der Dämonen, hier zu plündern kann sowohl lohnend als auch sehr gefährlich sein, die Dämonengeister sind sicher nicht erfreut wenn Ihre Ruhe gestört wird.
+In der Grabstätte findet sich  
+Zauberstab, Feuerstrahl	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
 
 
 
