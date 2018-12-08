@@ -71,8 +71,28 @@ Opferrituale, Schädel von Tieren und Feinden zu Füßen des Schädels als Opfer
 
 gegen:
 
-Mann,Wolfork,Fährtenleser,Level 2,Hetero,Black,
+Mann,Wolfork,Fährtenleser,Level 2,Hetero,Black Name: Artadis,
 Wolfsmensch bedeutet hier Orks mit Wolfsköpfen.
+Mann,Schwarmzagier,Level 2,Hetero,Caucasian, ein junger interessierter Ork der sich den Weg zur Magie selber beigebracht hat und dafür von den Orks bewundert aber auch argwöhnisch beeugt wird.
+Zauber: 
+Stufe 1:  
+Feuerstrahl, Öffnen
+Stufe 2:  
+Duftnote
+
+Stammeskultur:
+Sie haben einen halb zerstörten Steinkreis (Stonehenge).
+Dieser Ritualplatz ist den Orks heilig.
+Jede Sonnensonnwende wenn das Licht auf einen kleine polierte Stelle fällt und von dort in das Zentrum des Kreises reflektiert ist die Wahl des Anführers gekommen.
+Jeder der sich für würdig hält wirft seine Axt in den Kreis.
+Derjenige der am besten trifft wird Anführer.
+Dies ist dem jungen Artadis gelungen. 
+Ältere Orks sehen das nicht gerne aber noch hält er die Macht zusammen.
+Frau,Fährtenleser,Level 6,Hetero,Black, deutlich älter hält Ihre Hand schützend über Ihn, ist in Ihn verliebt.
+Leider erwidert er (noch) nicht Ihre Liebe.
+Im Steinkreis werden halb parlamentarisch alle Dinge besprochen, der Anführer ist also mehr ein Bürgermeister als dass er ein alleiniger Herscher ist.
+
+
 Stammesgröße: 25 Wolfksorks:
 
 Frau,Fährtenleser,Level 2,Hetero,Hispanic,  
