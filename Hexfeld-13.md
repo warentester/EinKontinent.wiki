@@ -22,8 +22,8 @@ Durchsicht, Niesanfall
 Stufe 4:  
 Flackern  
 Stufe 5:  
-Blenden, Verwirren
-Stufe 6:
+Blenden, Verwirren  
+Stufe 6:  
 Schattenpfeil, Spionage
 
 
@@ -62,11 +62,22 @@ Mann,Fährtenleser,Level 1,Hetero,Caucasian,
 Es sind immer wieder Leute unterwegs jagen, also nie alle Leute im Dorf.
 
 
-Besonderheiten im Dorf:
+Besonderheiten des Stammes Dorf:
 Schädeltatoos auf der Brust.
 Der Schädel gibt Ihnen Superiorität, sie sind das Auserwählte Volk.
 Der Schädel spricht zu den Häuptlingen und Schamanen.
 Opferrituale, Schädel von Tieren und Feinden zu Füßen des Schädels als Opfergabe präsentiert.
+
+Karte des Dorfs:
+Roll20 Hexfeld13 Das Dorf der Elfen
+1) Wohnhaus
+2) Wohnhaus
+3) Haus des Anführers
+4) Brunnen mit Tränke
+5) Wohnhaus des Schamenen
+6) Wohnhaus
+7) Stall mit Schweinen und Hühnern
+8) Kreis mit Schädeln übersäht, auf einem aus Knochen geschnitzten Gestell ist ein Kristallschädel
 
 
 gegen:
