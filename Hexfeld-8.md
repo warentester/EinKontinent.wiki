@@ -21,8 +21,10 @@ Der Oger ist auf der Suche nach Wissen und kommt von einem Ogerstamm, es sind se
 
 1. Oger Beschützer: Mann, Black, 
 2. Oger Beschützer: Frau, Caucasian  
-S. 118
+S. 118 Dungeonslayers
 
+die Charaktere finden einen abgehenden Weg tiefer in ein Waldstück hinein, folgt man dem ganzen kommt man zu einem etwa 40 x 40m großen See, sehr dunkles Wasser umgeben von schweren Trauerweiden, alles hat hier eine etwas bedrückende Stimmung. Am Rand des Sees ist ein kleiner steinerner Pavillion, in Ihm findet sich eine angelaufene Goldmünze, greift man danach glaubt man im See weiteres Gold glitzern zu sehen. 
+Die Charaktere werden von gefräßigen Nixen begutachtet, sollten Sie sich ins Wasser wagen werden Sie angegriffen, (Charaktere -4 auf alle Aktionen da schwimmend) das haben die Nixen nicht, sonst wie Goblins.
 
  
 
