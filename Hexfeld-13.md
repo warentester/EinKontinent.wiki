@@ -7,8 +7,51 @@ Wird es untersucht ist es stark magisch, aber ohne erkennbare Fähigkeit, es ist
 
 Zwei verfeindete Stämme:
 Angeführt von:
-Mann,Elf,Fährtenleser,Level 2,Hetero,Caucasian,
+Mann,Elf,Fährtenleser,Level 2,Hetero,Caucasian Name: Lorian, noch Jung, sein Vater ist nach langer Krankheit gestorben:
 Besitzt: Elfenköcher, herausgezogener Pfeil WB+1 für eine Runde	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
+
+Der Spruchmagier ist der Schamane und rechte Hand.
+Frau,Krieger,Level 6,Hetero,Hispanic, 
+Mann,Krieger,Level 5,Bi,Black,
+Sind die Unteranführer können sich aber nicht leiden.
+
+Stammgröße:
+25 Personen:
+Frau,Fährtenleser,Level 1,Hetero,Hispanic,  
+Frau,Fährtenleser,Level 2,Hetero,Hispanic,  
+Frau,Krieger,Level 1,Hetero,Asian,  
+Mann,Spruchmagier,Level 6,Asexuell,Black,  
+Frau,Fährtenleser,Level 2,Hetero,Hispanic,  
+Mann,Fährtenleser,Level 1,Hetero,Asian,  
+Mann,Fährtenleser,Level 1,Hetero,Black,  
+Frau,Spruchmagier,Level 2,Hetero,Hispanic,  
+Frau,Fährtenleser,Level 2,Hetero,Asian,  
+Mann,Krieger,Level 1,Bi,Hispanic,  
+Frau,Fährtenleser,Level 5,Hetero,Asian,  
+Frau,Krieger,Level 1,Hetero,Hispanic,  
+Mann,Fährtenleser,Level 3,Hetero,Black,  
+Mann,Krieger,Level 5,Bi,Black,  
+Mann,Fährtenleser,Level 2,Hetero,Black,  
+Frau,Fährtenleser,Level 1,Hetero,Caucasian,  
+Mann,Krieger,Level 2,Bi,Caucasian,  
+Mann,Fährtenleser,Level 1,Trans,Asian,  
+Mann,Fährtenleser,Level 1,Hetero,Hispanic,  
+Frau,Fährtenleser,Level 1,Hetero,Asian,  
+Frau,Fährtenleser,Level 1,Hetero,Caucasian,  
+Frau,Krieger,Level 6,Hetero,Hispanic,  
+Mann,Krieger,Level 2,Bi,Black,  
+Frau,Fährtenleser,Level 1,Hetero,Caucasian,  
+Mann,Fährtenleser,Level 1,Hetero,Caucasian,  
+
+Es sind immer wieder Leute unterwegs jagen, also nie alle Leute im Dorf.
+
+
+Besonderheiten im Dorf:
+Schädeltatoos auf der Brust.
+Der Schädel gibt Ihnen Superiorität, sie sind das Auserwählte Volk.
+Der Schädel spricht zu den Häuptlingen und Schamanen.
+Opferrituale, Schädel von Tieren und Feinden zu Füßen des Schädels als Opfergabe präsentiert.
+
 
 gegen:
 
