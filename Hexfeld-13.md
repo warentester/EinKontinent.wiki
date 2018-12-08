@@ -10,7 +10,23 @@ Angeführt von:
 Mann,Elf,Fährtenleser,Level 2,Hetero,Caucasian Name: Lorian, noch Jung, sein Vater ist nach langer Krankheit gestorben:
 Besitzt: Elfenköcher, herausgezogener Pfeil WB+1 für eine Runde	http://dungeonslayers.net/download/Dungeon2Go9.pdf	1
 
-Der Spruchmagier ist der Schamane und rechte Hand.
+Der Spruchmagier ist der Schamane und rechte Hand.  
+Zaubersprüche
+Stufe 1:  
+Magie entdecken/identifizieren
+Feuerstrahl
+Stufe 2:
+Giftschutz, Lauschen  
+Stufe 3:
+Durchsicht, Niesanfall  
+Stufe 4:  
+Flackern  
+Stufe 5:  
+Blenden, Verwirren
+Stufe 6:
+Schattenpfeil, Spionage
+
+
 Frau,Krieger,Level 6,Hetero,Hispanic, 
 Mann,Krieger,Level 5,Bi,Black,
 Sind die Unteranführer können sich aber nicht leiden.
@@ -57,6 +73,34 @@ gegen:
 
 Mann,Wolfork,Fährtenleser,Level 2,Hetero,Black,
 Wolfsmensch bedeutet hier Orks mit Wolfsköpfen.
+Stammesgröße: 25 Wolfksorks:
+
+Frau,Fährtenleser,Level 2,Hetero,Hispanic,  
+Frau,Krieger,Level 1,Bi,Hispanic,  
+Frau,Fährtenleser,Level 6,Hetero,Black,  
+Mann,Krieger,Level 5,Hetero,Hispanic,  
+Frau,Fährtenleser,Level 1,Hetero,Hispanic,  
+Frau,Krieger,Level 1,Hetero,Hispanic,  
+Mann,Krieger,Level 2,Hetero,Asian,  
+Mann,Krieger,Level 3,Hetero,Black,  
+Mann,Fährtenleser,Level 1,Asexuell,Black,  
+Frau,Krieger,Level 1,Hetero,Hispanic,  
+Mann,Fährtenleser,Level 1,Hetero,Hispanic,  
+Mann,Krieger,Level 1,Asexuell,Black,  
+Frau,Krieger,Level 2,Hetero,Asian,  
+Mann,Schwarmzagier,Level 2,Hetero,Caucasian,  
+Mann,Fährtenleser,Level 1,Hetero,Caucasian,  
+Mann,Fährtenleser,Level 1,Hetero,Asian,  
+Frau,Krieger,Level 1,Hetero,Black,  
+Mann,Krieger,Level 3,Hetero,Asian,  
+Mann,Fährtenleser,Level 1,Hetero,Caucasian,  
+Mann,Krieger,Level 5,Bi,Asian,  
+Mann,Fährtenleser,Level 1,Hetero,Hispanic,  
+Frau,Fährtenleser,Level 1,Hetero,Asian,  
+Frau,Krieger,Level 1,Hetero,Black,  
+Frau,Krieger,Level 1,Bi,Hispanic,  
+Frau,Fährtenleser,Level 1,Asexuell,Black,  
+
 
 Beide Gruppen sind sehr klein und haben kleinere Hütten, 
 Beide sind Jäger und Sammler, mit Festen Wohnsitz, 
