@@ -109,6 +109,11 @@ Jasmin:
 7) eine Ziegenhirtin bricht auf mit Ihren 8 Ziegen
 Frau,Mensch,Krieger,Level 2,Hetero,Black,
 
+Heute 8.12 -> 17.7 Im Spiel:
+Erat der Minenbesitzer lädt zu einem Tanz und einem großen Würfelabend ein der nach der Arbeit den Leuten Spaß bringen soll.
+Einsatz: 1 Goldstück
+Schnaps von Jonah dem Köhler umsonst und schöne Animierdamen werden anwesend sein (verarmte Bauern)
+Wann: In einer Woche.
 
 
 **Umlandschau:**  
