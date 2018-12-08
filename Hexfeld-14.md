@@ -28,3 +28,5 @@ Die Zwerge halten das Artefakt für einen bösen Gott.
 
 Im Sumpf gibt es größere natürlicher Zuckerrohrfelder.
 
+In dem Sumpf gibt es ein intelligentes Eichhörnchen das Heilnüsse herbeizaubern kann.
+
