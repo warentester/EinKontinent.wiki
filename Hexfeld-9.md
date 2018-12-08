@@ -22,3 +22,9 @@ Es gibt dort 5 Transformationsscheiben die jemanden verwandeln können, es wird 
 Level 15+   
 In der Kammer gibt es Aufzeichnungen dazu.
 
+Hier befindet sich auch 
+http://dungeonslayers.net/download/Dungeon2Go10.pdf
+
+Die Orks haben sich von dem Orkdorf abgespalten und berauben dieses.
+
+
