@@ -143,6 +143,11 @@ Schurkenwehr	http://dungeonslayers.net/download/DSSchmiedewerk.pdf	2
 Bewacht wird er von  von einem rachsüchtigen Geist  
 Dungeonslayers S. 123  
 
+Es gibt in dem Gebiet einen großen weißen Torbogen der ins Nichts zu führen scheint aus strahlenden Weißen Marmor,
+Der Ort hat eine magische Aura.
+1 - auf w20 dass ein hochgerüsteter Expeditionstrup (G.I. Joe / Stargate SG-1 Equivalent durch das Portal kommt)
+ 
+
 Die Elfen haben einen Kristallschädel den Sie auch als Gott verehren, wenn die Charaktere helfen dürfen Sie Ihn berühren und werden So große Macht erlangen (Gibt 1x Zauberspruch Level3+50% Chance weiter, nur für Magier).
 
 Es gibt hier eine halbverschüttete Höhle in der eine der Runensteine zu finden war, jetzt Reste.
