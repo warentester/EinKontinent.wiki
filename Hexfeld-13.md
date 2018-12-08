@@ -136,7 +136,13 @@ Frau,Fährtenleser,Level 1,Asexuell,Black,
 Beide Gruppen sind sehr klein und haben kleinere Hütten, 
 Beide sind Jäger und Sammler, mit Festen Wohnsitz, 
 Es gibt ein Blutrache Problem, bei der Jagd vor Jahren hat ein Wolfsork einen Elfen im Kampf um einen Hirsch getötet und seitdem gibt es immer wieder Streit und Tote, die Charaktere können hier vermitteln oder auch eine Gruppe zum Sieg führen. Verschiedene Dinge werden angeboten:
-Die Wolfsork kennen einen alten Grabplatz an dem Dinge liegen, gefährlich, weil Geister, aber die Charaktere haben doch keine Angst ?, Es handelt sich um einen Brunnen mit Gaben an die Götter, ca 1/5 Meter tief, 1w2 magische Gegenstände und 3w20 Silbermünzen, neben verrotteteten Dingen  
+Die Wolfsork kennen einen alten Grabplatz an dem Dinge liegen, gefährlich, weil Geister, aber die Charaktere haben doch keine Angst ?, Es handelt sich um einen Brunnen mit Gaben an die Götter, ca 1/5 Meter tief, 
+
+1w2 magische Gegenstände und 17 Silbermünzen, neben verrotteteten Dingen 
+Schurkenwehr	http://dungeonslayers.net/download/DSSchmiedewerk.pdf	2
+Bewacht wird er von  von einem rachsüchtigen Geist  
+Dungeonslayers S. 123  
+
 Die Elfen haben einen Kristallschädel den Sie auch als Gott verehren, wenn die Charaktere helfen dürfen Sie Ihn berühren und werden So große Macht erlangen (Gibt 1x Zauberspruch Level3+50% Chance weiter, nur für Magier).
 
 Es gibt hier eine halbverschüttete Höhle in der eine der Runensteine zu finden war, jetzt Reste.
