@@ -9,7 +9,10 @@ Es gibt hier außerdem einen Kult um eine Goldene Gans:
 Ein etwa 5 Meter großes Heiligtum, die Gans gilt als die Beschüterin des Ortes und ist ein mächtiger Geist den man nicht herausfordern sollte.  
 
 Angeführt wird der Kult von  
-Mann,Mensch,Fährtenleser,Level 1,Hetero,Caucasian  
+Mann,Mensch,Fährtenleser,Level 1,Hetero,Caucasian 
+Besitzt 
+Magischer Ring: Schießen / Zielzauber +1	http://dungeonslayers.net/download/Dungeon2Go10.pdf	1
+
 
 Es gibt immer wieder Konflikte zwischen den Beiden.  
 
