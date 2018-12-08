@@ -10,3 +10,7 @@ In diesem Gebiet gibt es 2. Treant Forest X1 Isle of Dread S. 14, diese mögen d
 
 Hier gibt es die Pyramide des Schreckens, eingesunken:
 http://dungeonslayers.net/download/Dungeon2Go7.pdf
+
+Ein wandernder verrückter Magier ist gerade in dieses Gebiet gewandert:
+Kardos http://dungeonslayers.net/download/Dungeon2Go10.pdf
+
